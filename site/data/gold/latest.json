@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "fetched_at": "2026-11-29 01:51",
+  "date": "2026-11-29",
+  "fetched_at": "2026-11-30 02:22",
   "gold": 3681.1,
   "gold_chg": 0.0,
   "ma20": 3824.12,
@@ -135,7 +135,7 @@
       "tip": 105.67
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "gold": 3681.1,
       "gold_chg": 0.0,
       "dxy": 104.04,
@@ -148,7 +148,7 @@
     "last_change": "2026-09-16 加息 25bp",
     "next_label": "10/27–28 议息会议",
     "next_date": "2026-10-28",
-    "days_to_next": -31,
+    "days_to_next": -32,
     "upcoming": [
       {
         "date": "2026-10-28",
@@ -161,10 +161,10 @@
         "dot_plot": true
       }
     ],
-    "zq_price": 96.12,
-    "zq_implied_rate": 3.88,
-    "market_bp_vs_current": -12.0,
-    "market_expectation": "市场预期降息 12bp",
+    "zq_price": 95.86,
+    "zq_implied_rate": 4.14,
+    "market_bp_vs_current": 14.0,
+    "market_expectation": "市场预期加息 14bp",
     "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   },
   "geopolitics": {
@@ -175,16 +175,16 @@
     "updated": "2026-09-28",
     "events": [
       {
-        "date": "2026-11-22",
-        "text": "Opinion | Iran Doubles Down on Its Nuclear Ambitions",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWEpBTXAyTE1ncTBsTl9xamdsVXlUTjdYWFl6Z3lBa19iWmhPVzYtamxaZEY3MWp0ZXpxYzA0ZW96QkFjVEpSRGVmUUFCRGVHNnhIMndyd0VwVWNqQjhhVTd0NGNFMTJJZFRXbDBrOHVSeklDelkxSDJQdlNCbDY3Wlp0d0JTUQ?oc=5",
-        "src": "WSJ"
+        "date": "2026-11-29",
+        "text": "Israeli Reserve Colonel Warns More US Strikes on Iran Could Make Tehran Want the Bomb Even More",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVRZU3ZRYUk2QXRrckxhb2tWOC1CQ0hGWV9RdmYzbFNRT2p6SVo2bnlxc2lOVmdrdnQza256X1NPR0hWa2dDdElZbjJkUGxLdU83dWRQcktlWXlHbDl4RnM5MmVVNmpiZkswZEpQU0RxcFBYeXJ6Q0dvQWZ2cVIwVEduekJqVHZTaVNhdnZmekZPbTYwWVQzMWtMMl96enliUXk0?oc=5",
+        "src": "Military.com"
       },
       {
-        "date": "2026-11-25",
-        "text": "What Trump should do next about Iran",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVW9kOUVYOU9ZUkVFaEM1OTV2WGVfeVhYNTFFOVg4QkJycEZrV0w3VmVHSUNPSW14alU0V3dKVTBUSGdCUEthdmo2MnR4b3ItdW1adUYteTRQQXl5bmZSdFJlUUlrNkxuNHhsdGtaT1hJSHNZTU1VRU9EclZjV2h2bE9GS1NlQXM?oc=5",
-        "src": "Atlantic Council"
+        "date": "2026-11-23",
+        "text": "Iran nuclear deal negotiations (2025–26) | United States, Trump, Obama, Snapback Sanctions, Program, & Weapons",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2NWxEcFBnMHJpcm92bE15UDFGMWNCcklxZUxlcVR6T0FfUjlYUjdjSm5KSGI3eS0tcEFNNjNRaXA0bUc5eXBKQmpUZEFQNjhpSmtscWYtTkZpU1VWNXJVSlJ0SUJFeHg4dm1LN3dLa2s?oc=5",
+        "src": "Britannica"
       },
       {
         "date": "2026-11-23",
@@ -205,10 +205,10 @@
         "src": "Reuters"
       },
       {
-        "date": "2026-11-21",
-        "text": "Iran says held talks with Qatari mediators, urges US to accept conditions",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWHFKUDdNZFRCLWtBLVdXaXJicmtVTFVoMFM2anB6VnA2dER4bHhWTVROaDdpWFhTeUpZYUJRWnZjYzc1b3g1WC1TcTJnZk5EdXpULTRwRFJRMGJRYmRKTzlzd1FiazJrSlNGRHNuUktRRjNaLTBTWlJScGhkeHJMTnYxdUdlcVRJOHZmWFdFeE1fUnlhMHB5MnM1SzcxaTdrWnRiT1BFbktpcmhSemw3anQ1R23SAboBQVVfeXFMT01MTmVjb1NOQWlBR3ZTRUhUU203dVZZSVljRnUwcGhWSUtiQkFOOFdsQjduS0tSVkN0VUtIVDc5NTJ4b21UbVVXWEp2SmdXTFZpbHB1X3FvM3ZHZ2piWURGTU45anA0M3VDOTJiaXh6ZTNZVFhlSlhlTjBoS0FFWjY0NDJ4V04zSUFwcVVORTJqQ083RjAtdmtCanZUMWQxNzgwak5NSWxwMWx5eVZGWHlWODhIM1R4Uzln?oc=5",
-        "src": "Al Jazeera"
+        "date": "2026-11-29",
+        "text": "Key takeaways from the 14-point memorandum of understanding between US, Iran - ABC News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV0JvcU4zV3c4MHE0N1B4R0pfM2luakY0Z3hXVnRrYTJJVnJnWjJpTEQtYjZqVHVpWUFjd3BNVVRuelVzYkdEOERLR0pkUzQwRDJjTXE1STdHNXM2RVdJVUhrTnVTNWVrSTBkdUk4UnRpNFVvejF3c1V1UWlHakw4M0xlRmc5Q2t1TVVMdTFDSllvV2dOTTJSZFFybHB4SlZyLWhWM3NB0gGrAUFVX3lxTE1KZVRsT3NjbnhWMEo5Z21uN0lFOVdSb0hhTHl5UXlzdFJMX25NdTY5Y3NOQnNmN2lFVlpHQWZFbElTSkhHb0xNNHNuS1hicGhIZXg2cG9ZX3M5bFZYaHBjMWYwYjVYc1Q3SWpTZ2J3eWFTd1dnc1Y2NDVKTDlQNG9qVlprYVJvaWljcFRZQnpfUk5CMy1yVmk0WjhadUZDUlBPVWtUTDU1UVBsbw?oc=5",
+        "src": "Breaking News, Latest News and Videos"
       }
     ],
     "gold_impact": "双重作用：局势升级→避险买盘利多黄金；但同时油价飙升→通胀预期→美联储更难降息→利空黄金。当前谈判窗口期，油价波动会直接传导到金价。",
@@ -218,5 +218,5 @@
   },
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-11-28"
+  "ai_date": "2026-11-29"
 }

@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "copper": 5.612,
   "copper_chg": 3.2851753013711127,
   "ma20": 5.962775,
@@ -55,8 +55,45 @@
     }
   ],
   "score": 0,
-  "news": [],
+  "news": [
+    {
+      "date": "2026-11-26",
+      "text": "U.S. Copper Stockpiles Swell as Supply Outside the U.S. Runs Tight",
+      "src": "StoneX",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZWVPdVJJUWcyQjdfbDhKWTZqdXRRMVhHN1BVU2kwWnJkcGMzUVVkV2MzNi1IUVl0RWFGcFpwWmZSV29OekkyWW1CcnJQQm9WMlFGLWhJR2xaMjg5QnJnckpBWGpUOUo0eVltNUhCaDB6V1FseHpkdlJaZHotdnlRZl9pbDB2TWRfMUFiUzdnbEN5dWZ0aFNMYk5fZTduNGNwTEE?oc=5"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Copper price sinks to 2026 low: risk and project economics lens for mine planners",
+      "src": "Geomechanics.io",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORFNvNUN2cWxuSk4tWl95MEVJbmlHcHFyQ2ZHWUF6MjJIQWxhQVV6akhZVTVhU3BDZVc0d3Z5Wm1UZzhHUmdDakxIa2ZWUExKa3JkLURneUdLRm1PanRQZWw2ZlZBbXJPbW9SX0JLYzAxSGNXU1pOQ3FpaFdPdHVyWmxrS0kzVWhBbC1DLU5rZG9TcVNLQktEUFFXQ1dhdE1rMWFReFI2V0FKa09jaWJqdWI4QTliX0NNcFhlb193?oc=5"
+    },
+    {
+      "date": "2026-11-23",
+      "text": "Panama, First Quantum begin talks on giant copper mine’s reopening",
+      "src": "Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0NTNEVXMU13MWpIaGZaOWYyQlhWLVFyb25SVTlLcENLSzcwc3dUX01oOEpDbXhIdWxvUWxyTzJCR1NPamJNN2JySTFwRVdySk04S0tad3pocGZwZ0o4UGVFMGx0RF9BaGZDc0xwU0RlSzRrZGdjUUJVZWxXX0dfQ0dtc0pXU1pBU1NiQ1VmOEc4UQ?oc=5"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "World Copper Conference Asia 2026: Presentation - Financial Drivers of Copper",
+      "src": "StoneX",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZC1tYUxJMG1FampxQVg1dDNNeTBTU05yZERxSGxBQTR4QmhhSDhhSlJHSmVRVXZ6eTZBY3FCQ3EtTHN3RHBvY2Vvc0JzczBkLTM4U2RIeWFGWkhwaVJaVDBGbzg5V1dpV0FjVGg4bEZpMGNEdHRfVXIxeE5TdWFZZ1JEckFGSklFRW1heXBWVVVseTR4TFVKMHVKcEVVQzhDVWIzYVRqazZOcHhHbEtnSklaWQ?oc=5"
+    },
+    {
+      "date": "2026-11-24",
+      "text": "Weekly Base Metal Macroeconomic Update + World Copper Conference Asia",
+      "src": "StoneX",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmJzaVJLZF9qWlJwSVN5aUthNzMwMkNBVzIydjFNWEhCYWZ4cTB4UXA2OWxuNllhRVNDVFB2LTJ2aUNQaHFuYk9ZVDFEYVZiNi12S3ZEQ2dLaWpGOTlncHFnMGU3N0ZKQXNQTW56NWlUT25wUkxhUmFhbGs0NWNWSjJ0d0J4bDFBSWJaYlo0OWlwTENidlF4WjFDcHd4ZV9BVzBfVzJLYmw0bmVnaDUwR1JIVUh1bURS?oc=5"
+    },
+    {
+      "date": "2026-11-24",
+      "text": "Copper retreats after Nvidia-fuelled rally",
+      "src": "Business Recorder",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdlR6VW5ESmpGLWNwWHVGSkRDZDFTNElLWklvaU1uU2RQS1B6NTNzSDZYN3g4NHR6d3JUc29XUllMUVk5bWh0dm84cmhZaWdzeW1pVEFoZmFGbmwwNEJZa0xrVU11dWo5ODRsaTdWcmtHQzkxVUpLRFViLWgtX2RkZDBRczhJYWpadnfSAVZBVV95cUxOTDItWTVqS21SNEtRb055eFMza2dUR3RQR01IWG5LN2hXaXVvSmY0MVhQZHZuY01CbWFWUG9rY1RxYnRuNWlEX3U4RTBMRXl1cElNWGpnUQ?oc=5"
+    }
+  ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-11-28"
+  "ai_date": "2026-11-29"
 }
