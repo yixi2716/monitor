@@ -1,68 +1,68 @@
 {
-  "date": "2026-11-29",
-  "hs300": 4063.06,
-  "hs300_chg": 4.17,
+  "date": "2026-11-30",
+  "hs300": 4114.32,
+  "hs300_chg": 1.26,
   "med_etf": 0.388,
-  "med_etf_chg": 3.47,
+  "med_etf_chg": -0.26,
   "inn_etf": 0.796,
-  "inn_etf_chg": 5.43,
+  "inn_etf_chg": 1.26,
   "cxo_etf": 0.334,
-  "cxo_etf_chg": 5.03,
+  "cxo_etf_chg": 0.9,
   "tcm_etf": 0.88,
-  "tcm_etf_chg": 1.85,
+  "tcm_etf_chg": -0.34,
   "meddev_etf": 0.422,
-  "meddev_etf_chg": 4.71,
-  "vaccine_etf": 1.875,
-  "vaccine_etf_chg": 7.08,
+  "meddev_etf_chg": 1.42,
+  "vaccine_etf": 1.912,
+  "vaccine_etf_chg": 1.99,
   "hsi_health": 22694.77,
   "hsi_health_chg": 0.0,
   "hs_inn_etf": 1.176,
-  "hs_inn_etf_chg": 5.95,
-  "tnx": 4.94,
-  "usdcny": 6.664,
-  "excess": 0.0,
-  "north_money": 292528.66,
-  "north_date": "20261127",
+  "hs_inn_etf_chg": 2.04,
+  "tnx": 4.92,
+  "usdcny": 6.6418,
+  "excess": -1.52,
+  "north_money": 355167.18,
+  "north_date": "20261130",
   "news": [
     {
-      "date": "2026-11-29",
-      "text": "传承岐黄 砥砺前行 广西中医药大学再启新征程 - 新华社广西分社",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlV1dIVEpURjNlaWdhaUoxUUdTVnEzeEx4SlFZX3NCLXVMU1Etck9Lb29USGlud1p5dllhWVViRTl3eGNxZzFqMDBtQjluVjg4MWJBSjk2WVJ2LVpiYlFQZ0JBakdJRFE1M2lxekJwUGUtREc2UlZTYWVHTQ?oc=5"
+      "date": "2026-11-30",
+      "text": "国家医保局发布第二十三批智能监管“两库”规则和知识点 - 中国医药创新促进会",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KbHpfS3JyaVFsMV9kbGlYU0x4MEtPU25XYW9xTWx4Zk9iSmJia2lzeUxzbTc4LUlNYXhzMlgxbDZTZTl5dXgyeWNMZ0tkYnh0aHYzYWh4QjJoX2ZXa1FDeEZkT0VHbldoV0ZpQ3N3TlF1S2lkVEJRNnNR?oc=5"
     },
     {
-      "date": "2026-11-29",
-      "text": "第四届“中医药前沿交叉技术”博士后学术交流活动在漳州开幕 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpVVU5dlpxUGhhYWNiTHNjYTFCaVJQekdMWUYzVE42bVMwMFczZ2FpX1BfT2NwdVMwZWoxMmdHMlVmV2I2WFpvOFV6emhJeUx1bHlXMUUyQ3puQmxDeTRoUW14RVRUTlBL?oc=5"
+      "date": "2026-11-30",
+      "text": "“2026中国企业500强”出炉！多家医药企业上榜（附榜单） - 中国食品药品网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42N3dFbVVTMDJwMFQ3MFRlNmVfYXljTnFkVXNhbk5uTDNoM3J6MGJxU1pQRkFmckxEa2laNzBBNWhlSEdHVXNLN0ZlWkwzWG43eVN6ZkJ3RHdFUk1rQVVj?oc=5"
     },
     {
-      "date": "2026-11-29",
-      "text": "好医生攀西药业文建国：做强民族医药产业链，更好服务地方发展｜关注凉山第十次党代会 - 川观新闻",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UT2c4WXMtZ3phOVcyYUQydWVQMUN0RXVyemNuZXdLVnh2NTNsU2ZmRjdNeUJpQ25VY0JYbThZeVhQYnBac2pFSXdMMV9jQQ?oc=5"
+      "date": "2026-11-30",
+      "text": "走进北证50成份股系列活动——森萱医药专场成功举办 - 中国证券报",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHUWNRQkZTcmdERTJZLTM3V04xQUJWODZuc1BXNk05Nm5LZEdiN2ppWHY2dmRVMFI4b2JnT19SUXNzQ2F6RTk1dlBtLU1sLVFxSkF3MGNPRzRGb0F4dXhqR1dDOHRnMGZYR0cwT1RMQzlyQkppNUoySA?oc=5"
     },
     {
-      "date": "2026-11-29",
-      "text": "我校教师参加第四届中兽医药传承创新发展大会交流 - 四川农业大学新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16NzFGRmdrNXlacGVJRWJfdDA1em9Za3VWbi1nR2pKR0NNWmQ1bGFZOVdPUXVadHF0UGYyRkdvS3REbDN1dWExay13VzRpak5QTFJoODBBaU5iZw?oc=5"
+      "date": "2026-11-30",
+      "text": "解放调查|从餐巾纸上的分子式到五款原创新药：一家创新药企的上海生长样本 - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45SEtXT1pRWFhiNE54Q2hwZ2FtdkdYU09WcVYwc3pEazVPemNna2dST1BNMnRnMl9PWS1LcXlaSm9Gcl9wTU9wWGRtNU16SWhFcmhlMnF6TnlmUQ?oc=5"
     },
     {
-      "date": "2026-11-29",
-      "text": "广东中医药博物馆针灸馆提升开馆 - 广州日报新花城",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQczFQMmFwQVExZUJFV1lacWVxR25YOVVfRXNTSnhEc0dyckE5czBVVjBpbGlfSFJVMkRGVTBkY2E2aVR0c0NhZ1I4Z0hLT3dULUxaejEzdDVFM2lWTVNPdzlWX2V1VUEtWkc0amRSazBISjJfN05CeHpSeVhsakI0dUhES05pVkt6X3c?oc=5"
+      "date": "2026-11-30",
+      "text": "第十三批集采明天启动信息预填报，涉及54个品种115个品规 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSTFlSTjFVUTdrX0M1OEtlcnFNeWp2Z3dTekRwcmd1NVRXWWpoMzU0TVZBMzNvVU5Vcmg1ZEdXSGxJVWxEc1lKOFFYUC1ycHFQZTBfdG5GQnNIbHVkTmJSWg?oc=5"
     },
     {
-      "date": "2026-11-29",
-      "text": "怀化代表团参加2026香港国际中医药大会揽获多项合作成果 - 新湖南",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nbEl4b3FRclFIb0Z2QVA5UVZfQ1pNd0h3bHdGTXg0WG1taDFhYjVtak9ZQWN6S1QtVWc2OWhMRHhWSk5DdUd5VTFpdk4xNXVXc1B6bWxRY2Jvc2ZWa3RJ?oc=5"
+      "date": "2026-11-30",
+      "text": "中国（新疆）—中亚中心药房助国内医药企业“走出去” - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvRU1XUFByOEZvNVBid2VHaW9JTkpOc3o1cnBEaUFpMnhjV2hlQlJxQXJTTUpJZkdLUTlGbWxmQndMNFd4N25FcmRrM2NuakJOUzFkNTJxY215a1hDSUZKSnVOZVBJOHZC?oc=5"
     },
     {
-      "date": "2026-11-29",
-      "text": "“反向BD”交易额翻番 中国药企规模化承接海外管线 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfaXZ6N044cm9MVTI4QU1nRkMwNEFqbUpCcG1wM3ZkQ2MtZGtUUmxyYW1jblJvWnoyVS1CZ01vNWk2RThRZzExMEFmd0JBM3FFOU1QMWVIV19ocUZFVmlsRg?oc=5"
+      "date": "2026-11-30",
+      "text": "海内外审评同步推进，创新药板块或进入盈利兑现阶段，港股通创新药ETF易方达（159316）标的指数涨超3% - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42NDFSaHVLSl9jalBCak9majZNTjhRQXJ6Um5ieVBvaGJGN21uajZKUkJZZnUyUE5oaFJRUzlqbXprMTk1R0FVMw?oc=5"
     },
     {
-      "date": "2026-11-29",
-      "text": "到“市集”上了解广西壮瑶传统医药 - 光明网",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MYVBBRnUwZE84d0hTWkF5c21vYzAtOWgyR1JwNDNITUx6eUtxQ1VHN3hkRFk1TzA0TVFXTG5oN01xX2NNWU9EY3R3dkJsUHBBdXczMDEtTXRzb3lOM1BWR1JrZV9oQQ?oc=5"
+      "date": "2026-11-30",
+      "text": "深圳市医疗保障局关于执行国家组织消化介入类和省组织冠脉扩张球囊等四类医用耗材集采中选结果的通知 - 深圳政府在线",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FT05wZ0VzVUpkNHgzV1ktWHRKMHg1emZzcjFRTm5PV292YlZXMkhvRzdScmh2d3pJVjdhbWw4Wjl0UVBGZ0hxYXR2aVpCWWZwdkJUODB4Q2l3bFZCU3p0eG0zRmJpTF85Vy01aVJYMlpENFlCY1Rn?oc=5"
     }
   ],
   "ai_analysis": "",

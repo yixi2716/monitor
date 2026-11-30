@@ -1,19 +1,19 @@
 {
-  "date": "2026-11-27",
-  "hs300": 4063.06,
-  "hs300_chg": 4.17,
-  "solar_etf": 0.661,
-  "solar_etf_chg": 6.79,
-  "newenergy_etf": 1.875,
-  "newenergy_etf_chg": 7.08,
-  "storage_etf": 1.351,
-  "storage_etf_chg": 8.51,
-  "tnx": 4.94,
-  "usdcny": 6.664,
-  "excess": 2.62,
-  "dd_from_high": 0.4413,
-  "pb_ratio": 0.1333,
-  "turnover_ratio": 0.943,
+  "date": "2026-11-30",
+  "hs300": 4114.32,
+  "hs300_chg": 1.26,
+  "solar_etf": 0.678,
+  "solar_etf_chg": 2.57,
+  "newenergy_etf": 1.917,
+  "newenergy_etf_chg": 2.24,
+  "storage_etf": 1.397,
+  "storage_etf_chg": 3.4,
+  "tnx": 4.92,
+  "usdcny": 6.6418,
+  "excess": 1.31,
+  "dd_from_high": 0.4269,
+  "pb_ratio": 0.1,
+  "turnover_ratio": 0.995,
   "stocks": {
     "tongwei": {
       "close": null,
@@ -46,44 +46,44 @@
   },
   "news": [
     {
-      "date": "2026-11-29",
-      "text": "光伏价格趋势：组件均价0.78元/W！逆变器报价0.07元/W！大EPC分布式2.6元/W，集中式2.4元/W！本周5.9GW光伏招中标项目【光伏·周分析】 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wMnNBdU5kOU5nTjkyWE10MmNPWjZqV0g5QkduNHZpVnhydTlWN1NHZUhMUTZCYTlRMmwyckR1R1h3LUtwVXlWcEg4SWhEVmlxMWo0ZEt3ZFYxbDl4?oc=5"
+      "date": "2026-11-30",
+      "text": "华耀光电加强光伏标准建设，优化技术布局 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Vc0RQVWVXT2xubGU5LVJoTGFDajBDWXY4cTh2TUM5aWVldVpDLVRLNWVVTUpZRlUtOEp2a08wc2RSOUJQVDk1cFNsNEpPaTlIUnFJYnRoc2Zhb3pa?oc=5"
     },
     {
-      "date": "2026-11-29",
-      "text": "【早报】特朗普：对多晶硅及其衍生产品加征关税；美存储股再遭重挫；原油走强、黄金微跌；宇树科技发行价定了 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKOGZ6ejN0YWR3YkZWVXU3YndmcUwyUGF0WFFRc2xGRkhSUm5lTjNSbm9LZlo2Mmx0WklVdWxSOFMxYnRHZnVsYw?oc=5"
+      "date": "2026-11-30",
+      "text": "左手光伏 右手储能 四川乐山新能源产业发展不走寻常路 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5ZV9RVHk5QmFDX0cwVXhEaWVPZDduaWEtYmpLRDkxRUpxTGNsQ0lnTUhCWU5ISmpQSFJ2SFNKenBuR05rQjNNU2UtTjZoWHdpSEJscDJTSVpoQlJpX3JSMzY0MDJsWjB3SzAtekpXLXY?oc=5"
     },
     {
-      "date": "2026-11-29",
-      "text": "爆雷！光伏企业造假被罚 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMmd1cUVHMGliNDVFRkRJMlQyQ0VRRmZ4TFhFZkNuTC1nRVZIZnhkZ2RyVDlmdUVnSHM3NkFjWjdnYll4VkNOb3Y4M3lKYWFtSG1YM2M0a2ZQYWV4dm5LU3RZV0ZvMS1pZzdYUWdvbkppZXpFRVppVnU1SjRnZ3ByV2J4VkZMMHRq?oc=5"
+      "date": "2026-11-30",
+      "text": "从“规模领先”迈向“标准引领” 江苏省太阳能光伏标准化技术委员会成立59名委员汇聚“产学研用检”合力为光伏产业高质量发展筑牢“标准底座” - 教育在线- 职教频道 - 中国教育在线",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDaHNBZVhlaTB2aUlNVzQ4TUczSWdwczYwMWxaSHpJelp6d093MXVRcFdJQkhrWEh4bGQtRzNVQ0FUbE4xUWFsUmNFemIzX2tyemNaWU5RZG1BbWRISjh5N19kVUxfNFJscE02MXl1cw?oc=5"
     },
     {
-      "date": "2026-11-28",
-      "text": "陕西神木：光伏赋能兴产业 路网联通惠民生 - 中国科技网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaYkNFSVV0SUdhTDU4VERFUVQ0YmdudTlsOXEwWDVyMVJNNWRWaTI3OUhoOGRrMmJKY1YxYS1pVW9SbU42QjYwNnJ3ZzM0OEVFVTdLd0V6QzdKcE9KR0dRdUxiSDdTN0JYcHctMVVubk4?oc=5"
+      "date": "2026-11-30",
+      "text": "收购“黄了”！风电龙头“太空光伏”梦碎 - 同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrUy1UM0pEMlZFeE9OUDdkZmpiUE1lZFRuZFVpOV9JRnBfaUx6UTdpaDE2LXBHN1EyLXJzZW9PdHlYcUt4TUprZ29LVkw5cEdWV2lIdFdPbkJneXUzdFdBdFZn?oc=5"
     },
     {
-      "date": "2026-11-27",
-      "text": "记者手记丨给生活充上电：古巴社区光伏充电站见闻 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80dmRDSFZQODNNckEzX0FjN3dYT25xcjlMYllKcG85Z2R0MUhELXJvTzB4eUVyLWd4ZENBS1p1Y29lUms5WFh2OXd0Vkt3RzJ1QjNfS2NRNFFSUEcxZjJUdDF6SXdiR3VXRVJ6Q2dTaUtNcTFLM01lYnVPWFN6YkE?oc=5"
+      "date": "2026-11-30",
+      "text": "明阳智能终止太空光伏跨界收购：标的德华芯片连年亏损 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KTmtOZmhLR2c5ejZuamRaeU1qTmNjLWZ0RXEwRjYtMGRSREFYbWpOTDRKc3JnWFVxazNnTVRRUmNXWlgtRmtQVmdqTjZBdlNXYTRnQkNCdmUtVUhvLVltSg?oc=5"
     },
     {
-      "date": "2026-11-29",
-      "text": "投资超10亿！光伏设备企业下场投建电池项目 - 手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRRnBSWVpkZDBfR0F1ajdrWjBRVkdKZTU1OFZoREdXZm1tdjJVREgtYXpqdU1ZYUVnb0hTb3RfSEJ3SEZoYUx2STU0WnBaS2FpRndndF8zWjNDdW00OWlRNW0zU2d5NVJhYV9ybUJDNmVEUQ?oc=5"
+      "date": "2026-11-30",
+      "text": "光伏企业海外订单密集落地，光伏ETF华夏（515370）盘中表现强势 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90U1FvVzFxVERNa081cmx5YVN2ZjRfem9NbGJOQnB5SWgzNjNUaEJiS2plMmhnSUNUYUVCRk1McHNiY0FrRFFSb2FTM0NPRE5CbUZlMEUtM25vNjNQVy1nVGZKalN0UQ?oc=5"
     },
     {
-      "date": "2026-11-27",
-      "text": "光伏2026这一年：亏损周期里继续“反内卷”，集体押注储能、技术和AI - 钛媒体",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwYm1CZzZCWU9rb1B1OHpCUzAzMHhOSVZVZjBBZVktNndld3NKdW9rdkM1aVY3Snd3em9wZk5ZYjJENzg2M0FlQWpIWXY?oc=5"
+      "date": "2026-11-30",
+      "text": "5GW！江苏一光伏技改项目公示 - 世纪新能源网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kWll2Z3ZkVjFWOHJxcm9WYk5oRDRtOUVkTlVHU0EzRWI3aXZWT1lNVkduWkR4TGo1dGVZUjM5dllpSEw4R3dmR1g1VGp1UHBCVExBNQ?oc=5"
     },
     {
-      "date": "2026-11-29",
-      "text": "山东：探索“光伏+风电+生态养殖”多元协同 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYVY0MENVUGFRNUFyazdyTm0yMWNvN19Vc1hvM190R0twSXBxQjM2QXhZWmJZaTFaLUtpbnRlLVRJcHFlZ3dxWnlKaU1hNmpFcW1GdXF2YXNvU19yTHlOTFJZQlVlajcwSHlwOW94NzNqMGZ1RmNld2ZCSkNwMC1zT3ROZkJvMV9rUGRsZk4tdVhIYzJhb2lqUw?oc=5"
+      "date": "2026-11-30",
+      "text": "今日辟谣（2026年11月30日） - 新华报业网",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3ZmdOdGhjbWtVUV85b0NudDBSOHJyWllyZjF0WElVXy03aU5MYzRYLTN1blA2ZWxPdzlsMl9HWW81dGdJMzNMVDk0WUozWnJQaFBaaFg5VmV0TmRrN2Vxa0ZIQzVvRk5vTENZ?oc=5"
     }
   ],
   "ai_analysis": "",
