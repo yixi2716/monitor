@@ -1,60 +1,60 @@
 {
-  "date": "2026-11-30",
-  "copper": 5.546000003814697,
-  "copper_chg": 0.0,
-  "ma20": 5.847650003433228,
-  "ma50": 6.2775,
-  "dxy": 104.43,
-  "vix": 21.959999084472656,
-  "tnx": 4.922999858856201,
-  "wti": 82.51000213623047,
-  "cu_oil_ratio": 148.1859436656239,
-  "shfe_cu": 92620.0,
-  "shfe_cu_date": "2026-11-30",
-  "shfe_lme_ratio": 1.052,
+  "date": "2026-12-02",
+  "copper": 5.623,
+  "copper_chg": 0.5273978725306216,
+  "ma20": 5.832575,
+  "ma50": 6.294359999999999,
+  "dxy": 104.63600158691406,
+  "vix": 19.260000228881836,
+  "tnx": 5.053999900817871,
+  "wti": 87.18000030517578,
+  "cu_oil_ratio": 142.19520780689913,
+  "shfe_cu": 92590.0,
+  "shfe_cu_date": "2026-12-01",
+  "shfe_lme_ratio": 1.037,
   "lme_stock": null,
   "lme_stock_date": null,
-  "shfe_stock": 1921,
-  "shfe_stock_chg": -123,
-  "shfe_stock_date": "2026-11-30",
-  "lymy": 12.75,
-  "lymy_chg": 0.0,
-  "tl": 4.46,
-  "tl_chg": 0.0,
-  "jxt": 30.18,
-  "jxt_chg": 0.0,
-  "cper": 32.98,
+  "shfe_stock": 2020,
+  "shfe_stock_chg": 0,
+  "shfe_stock_date": "2026-12-02",
+  "lymy": 12.56,
+  "lymy_chg": 0.16,
+  "tl": 4.47,
+  "tl_chg": 0.45,
+  "jxt": 30.21,
+  "jxt_chg": 0.47,
+  "cper": 33.15,
   "cper_chg": 0.0,
-  "copx": 62.43,
+  "copx": 63.3,
   "copx_chg": 0.0,
   "signals": [
     {
       "name": "铜价低于MA20",
       "dir": "bear",
-      "text": "$5.55 < MA20 $5.85"
+      "text": "$5.62 < MA20 $5.83"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 104.43 > 103，压制铜价"
+      "text": "DXY 104.64 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 22.0"
+      "text": "VIX 19.3"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 148.2，工业景气预期强"
+      "text": "铜油比 142.2，工业景气预期强"
     },
     {
-      "name": "利率环境友好",
-      "dir": "bull",
-      "text": "10Y 4.92%"
+      "name": "实际利率高企",
+      "dir": "bear",
+      "text": "10Y 5.05%，压制金属估值"
     }
   ],
-  "score": 0,
+  "score": -2,
   "news": [
     {
       "date": "2026-11-26",
@@ -75,25 +75,25 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORFNvNUN2cWxuSk4tWl95MEVJbmlHcHFyQ2ZHWUF6MjJIQWxhQVV6akhZVTVhU3BDZVc0d3Z5Wm1UZzhHUmdDakxIa2ZWUExKa3JkLURneUdLRm1PanRQZWw2ZlZBbXJPbW9SX0JLYzAxSGNXU1pOQ3FpaFdPdHVyWmxrS0kzVWhBbC1DLU5rZG9TcVNLQktEUFFXQ1dhdE1rMWFReFI2V0FKa09jaWJqdWI4QTliX0NNcFhlb193?oc=5"
     },
     {
-      "date": "2026-11-24",
-      "text": "Weekly Base Metal Macroeconomic Update + World Copper Conference Asia",
-      "src": "StoneX",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmJzaVJLZF9qWlJwSVN5aUthNzMwMkNBVzIydjFNWEhCYWZ4cTB4UXA2OWxuNllhRVNDVFB2LTJ2aUNQaHFuYk9ZVDFEYVZiNi12S3ZEQ2dLaWpGOTlncHFnMGU3N0ZKQXNQTW56NWlUT25wUkxhUmFhbGs0NWNWSjJ0d0J4bDFBSWJaYlo0OWlwTENidlF4WjFDcHd4ZV9BVzBfVzJLYmw0bmVnaDUwR1JIVUh1bURS?oc=5"
-    },
-    {
-      "date": "2026-11-26",
-      "text": "Gold at $8,000 could signal dollar crisis: economist",
-      "src": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01Z29VRjNyOWxkbWR1dG5CbHNyT1ROUUFBOWFFcllJYjdES24tTDZXazVSMDVKdTBINHhubkF5bzVkYlJOdmJRZjJwT1RhTjdoSVJWa3RoUnQ2aHc0a0cxdWMtTmJadkFhZ0haZ1Q3aU5lSktTOHRnM0ZMTUJNUQ?oc=5"
-    },
-    {
       "date": "2026-11-26",
       "text": "Base Metals Weakness Is Masking Tight Physical Supply Underneath",
       "src": "StoneX",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVDlhM1BuYWdKVlJBN1NiQWtBLW9VQ3RmZzZQTGE0aWxlSmp1a2RTS0FyZW01ckQ2NDlOLTFNWmVtaG9GdUppTWR1MkZCVFJ2TDlYclhrc1R2VTJMekV1a2pLOWxJSnl5bHJvQ3FXbFh3aXhvTzlMdVhGNHg4c0I3VUx0QXZkMXFjdlhCOVJTZlRPVmVmMHNpMWZQa0VOb2dyMWRfMGJR?oc=5"
+    },
+    {
+      "date": "2026-11-27",
+      "text": "Copper Price Rebounds to US$5.58/lb as Asian Tightness Defies Dollar",
+      "src": "Discovery Alert",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0VObEVPeTU3UklMU0FvN0l1V2Q2VU96aE5YRzVtUk9KVVNGOVVfMjF1NGFGc1Y0ZzE5UDN5UC1JS19lSjEtanFpMm10UENNY0xMYzFCZUs5d2RvM1o1ZTVyRHg4R05lQ3ZBTE5BeEF3QUc1MWFYN2RmNklBMDViVlFuTDJONl9ES0E?oc=5"
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Gunmen kill 11 coal miners in Pakistan’s Balochistan",
+      "src": "Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3NkYVNXWjBzM25ROW5pdGZCODJXSmtQcXhtWEU3eGt4SEdVb3d0emVPRGU1SGV2S0lPZWVaT0ljQU96aHZyaVRORk14WkdvMndqeE9yWFNmWnU2cmIyN29rQ2Y0Qk1VbDNXRnN5dm9KbWVEdkRzbk1VaUo2WUZzRUR2Rkd0QQ?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-11-30"
+  "ai_date": "2026-12-02"
 }

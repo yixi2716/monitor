@@ -1,19 +1,19 @@
 {
-  "date": "2026-11-30",
-  "hs300": 4114.32,
-  "hs300_chg": 1.26,
-  "solar_etf": 0.678,
-  "solar_etf_chg": 2.57,
-  "newenergy_etf": 1.917,
-  "newenergy_etf_chg": 2.24,
-  "storage_etf": 1.397,
-  "storage_etf_chg": 3.4,
-  "tnx": 4.92,
-  "usdcny": 6.6418,
-  "excess": 1.31,
-  "dd_from_high": 0.4269,
+  "date": "2026-12-01",
+  "hs300": 4082.27,
+  "hs300_chg": -0.78,
+  "solar_etf": 0.664,
+  "solar_etf_chg": -2.06,
+  "newenergy_etf": 1.902,
+  "newenergy_etf_chg": -0.78,
+  "storage_etf": 1.376,
+  "storage_etf_chg": -1.5,
+  "tnx": 5.05,
+  "usdcny": 6.664,
+  "excess": -1.28,
+  "dd_from_high": 0.4387,
   "pb_ratio": 0.1,
-  "turnover_ratio": 0.995,
+  "turnover_ratio": 0.849,
   "stocks": {
     "tongwei": {
       "close": null,
@@ -46,44 +46,44 @@
   },
   "news": [
     {
-      "date": "2026-11-30",
-      "text": "华耀光电加强光伏标准建设，优化技术布局 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Vc0RQVWVXT2xubGU5LVJoTGFDajBDWXY4cTh2TUM5aWVldVpDLVRLNWVVTUpZRlUtOEp2a08wc2RSOUJQVDk1cFNsNEpPaTlIUnFJYnRoc2Zhb3pa?oc=5"
+      "date": "2026-12-02",
+      "text": "河北唐县光伏整片区域16兆瓦顺利并网带电 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4d1REb3huNXE4aElHcHNxam9GV0VrV3MxWGJWRVlCU1ZBakxnLTE5NmxtVDFFWENubFduaWxqa2pRMXgzNHg5d3BiWWpub0RTWEpVOE03RG95THhp?oc=5"
     },
     {
-      "date": "2026-11-30",
-      "text": "左手光伏 右手储能 四川乐山新能源产业发展不走寻常路 - 中国科技网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5ZV9RVHk5QmFDX0cwVXhEaWVPZDduaWEtYmpLRDkxRUpxTGNsQ0lnTUhCWU5ISmpQSFJ2SFNKenBuR05rQjNNU2UtTjZoWHdpSEJscDJTSVpoQlJpX3JSMzY0MDJsWjB3SzAtekpXLXY?oc=5"
+      "date": "2026-12-02",
+      "text": "青藏高原首个百万千瓦气电支撑光伏项目两年发电15.79亿千瓦时 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oaVpLMUxEa2VfTHpNaW9pV09nQzRvSEpZZjdlVjJZLVVnaHhjT0p4eFNnYTlxNU5hZVhUYUhzM3Q5Z1B1aU12V3RzR2R3SXRablNvZVdnd2QwRXZKY2x6STYtUjBocXRfT0JpdWhoZnREN19n?oc=5"
     },
     {
-      "date": "2026-11-30",
-      "text": "从“规模领先”迈向“标准引领” 江苏省太阳能光伏标准化技术委员会成立59名委员汇聚“产学研用检”合力为光伏产业高质量发展筑牢“标准底座” - 教育在线- 职教频道 - 中国教育在线",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDaHNBZVhlaTB2aUlNVzQ4TUczSWdwczYwMWxaSHpJelp6d093MXVRcFdJQkhrWEh4bGQtRzNVQ0FUbE4xUWFsUmNFemIzX2tyemNaWU5RZG1BbWRISjh5N19kVUxfNFJscE02MXl1cw?oc=5"
+      "date": "2026-12-02",
+      "text": "把金融五篇大文章写进光伏海洋与民生烟火 - 人民网",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96V1h2d284MlZycHBSbElGc0hHVFpHVGZ3OWdacGxjRWxvSmJBMkVnSEhVNDVMcklRRndreVJYSEhuaHJYb1laMXhKM3pua0FCV3JoY2N5XzQzdTFId3l4RS1DOEZsbk1DLUE?oc=5"
     },
     {
-      "date": "2026-11-30",
-      "text": "收购“黄了”！风电龙头“太空光伏”梦碎 - 同花顺财经",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrUy1UM0pEMlZFeE9OUDdkZmpiUE1lZFRuZFVpOV9JRnBfaUx6UTdpaDE2LXBHN1EyLXJzZW9PdHlYcUt4TUprZ29LVkw5cEdWV2lIdFdPbkJneXUzdFdBdFZn?oc=5"
+      "date": "2026-12-02",
+      "text": "英伟达与SpaceX联手建设太空算力基础设施，太空光伏概念火热，罗博特科涨近6%，光伏ETF汇添富(516290)指数涨近1%！太空光伏打开远期空间 - Jiemian.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80YmZ4NHJiY0xodF8ydUtsZEFKamdJeGFKUGRBX3NpZ2xEMGxobkVpeC1hS3lCd1RheE9PTnBmNEdCN3I0b2pUT0tRSzFkem9BU0lTdHVtQ0I?oc=5"
     },
     {
-      "date": "2026-11-30",
-      "text": "明阳智能终止太空光伏跨界收购：标的德华芯片连年亏损 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KTmtOZmhLR2c5ejZuamRaeU1qTmNjLWZ0RXEwRjYtMGRSREFYbWpOTDRKc3JnWFVxazNnTVRRUmNXWlgtRmtQVmdqTjZBdlNXYTRnQkNCdmUtVUhvLVltSg?oc=5"
+      "date": "2026-12-02",
+      "text": "甘肃古浪陇电入浙黄花滩2GW光伏防沙治沙总承包中标候选人公示 - 上海有色金属网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXNU9LbXdSck94RFlyMTJ6dVR0dF9SakZxT1R1LU81bmlDNVZCSVNmU0xKSGlTUHVONGVhQk14d2JkcHl4U3p0QkowU2ExQnh3eEFDcWJ0RG5SWVA2UDV2Y0Y5Qnl1R04tTG5PaWRfQTFlQQ?oc=5"
     },
     {
-      "date": "2026-11-30",
-      "text": "光伏企业海外订单密集落地，光伏ETF华夏（515370）盘中表现强势 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90U1FvVzFxVERNa081cmx5YVN2ZjRfem9NbGJOQnB5SWgzNjNUaEJiS2plMmhnSUNUYUVCRk1McHNiY0FrRFFSb2FTM0NPRE5CbUZlMEUtM25vNjNQVy1nVGZKalN0UQ?oc=5"
+      "date": "2026-12-02",
+      "text": "SpaceX采购百吉瓦级太阳能电池产线，太空光伏概念在产业与资本端同步升温 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnZJY0VERFUwTGtPZ1ZyX3RxeXo1djdfZnRGZGJMLTFnUkE2cjBNZUs2czdTd0d4LTNNVnkyY0tLVEs1cEZMUHBWRy1ETXJtU2xaYzJma0RlSmtZdmFhWXhQajJvNGtQdWpZdmRFX3JETVFHR1NvM2lCc2x6T1ZJTkozQkpOM2hBaVFMQg?oc=5"
     },
     {
-      "date": "2026-11-30",
-      "text": "5GW！江苏一光伏技改项目公示 - 世纪新能源网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kWll2Z3ZkVjFWOHJxcm9WYk5oRDRtOUVkTlVHU0EzRWI3aXZWT1lNVkduWkR4TGo1dGVZUjM5dllpSEw4R3dmR1g1VGp1UHBCVExBNQ?oc=5"
+      "date": "2026-12-01",
+      "text": "国家能源局就光伏发电利用率统计监测管理办法公开征求意见 - 中国能源新闻网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KOTc3bGVZOGFTZlpEYnFfa29heXlBX1VOYUhZZExsMUJjb3FOYnNOemItUWlhVmNQUklfbHRtY2hsaWROVHp5VXR4TjM0NFRBUl8yYUpSdWVkS1BoZWhzQ1dwMy1RSW54aTZ2Qkp0RXE?oc=5"
     },
     {
-      "date": "2026-11-30",
-      "text": "今日辟谣（2026年11月30日） - 新华报业网",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3ZmdOdGhjbWtVUV85b0NudDBSOHJyWllyZjF0WElVXy03aU5MYzRYLTN1blA2ZWxPdzlsMl9HWW81dGdJMzNMVDk0WUozWnJQaFBaaFg5VmV0TmRrN2Vxa0ZIQzVvRk5vTENZ?oc=5"
+      "date": "2026-12-02",
+      "text": "1个月内，隆基科技创新两次登上《人民日报》 - 能源发展网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JVXdDNXVCS1NWNG8yU3lnaXQ1RmczdE9KeEVxcjc5aGNUUC11cEF0UFFhS1dndWJhVEROZEU4M2ZDRWhWRjU1NkpGaTh1MEpXbnNKTnNKMjFUNVlVNmlkb2FlM0NKQjZk?oc=5"
     }
   ],
   "ai_analysis": "",

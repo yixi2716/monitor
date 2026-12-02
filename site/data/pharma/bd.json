@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "monthly_upfront": [
   {
    "month": "2026-09",
@@ -11,15 +11,21 @@
   "months": [
    {
     "month": "2026-10",
-    "count": 1,
+    "count": 4,
     "manual": false,
-    "auto_clues": 1
+    "auto_clues": 4
    },
    {
     "month": "2026-11",
-    "count": 32,
+    "count": 31,
     "manual": false,
-    "auto_clues": 32
+    "auto_clues": 31
+   },
+   {
+    "month": "2026-12",
+    "count": 5,
+    "manual": false,
+    "auto_clues": 5
    }
   ],
   "note": "count 为手工维护的官方计数(config/bd_manual.json)；无手工值时为近60天获批新闻线索数(高估情绪、非官方口径)"

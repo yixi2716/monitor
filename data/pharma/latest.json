@@ -1,68 +1,68 @@
 {
-  "date": "2026-11-30",
-  "hs300": 4114.32,
-  "hs300_chg": 1.26,
-  "med_etf": 0.388,
-  "med_etf_chg": -0.26,
-  "inn_etf": 0.796,
-  "inn_etf_chg": 1.26,
-  "cxo_etf": 0.334,
-  "cxo_etf_chg": 0.9,
-  "tcm_etf": 0.88,
-  "tcm_etf_chg": -0.34,
-  "meddev_etf": 0.422,
-  "meddev_etf_chg": 1.42,
-  "vaccine_etf": 1.912,
-  "vaccine_etf_chg": 1.99,
-  "hsi_health": 22694.77,
-  "hsi_health_chg": 0.0,
-  "hs_inn_etf": 1.176,
-  "hs_inn_etf_chg": 2.04,
-  "tnx": 4.92,
-  "usdcny": 6.6418,
-  "excess": -1.52,
-  "north_money": 355167.18,
-  "north_date": "20261130",
+  "date": "2026-12-02",
+  "hs300": 4076.09,
+  "hs300_chg": -0.78,
+  "med_etf": 0.38,
+  "med_etf_chg": -1.81,
+  "inn_etf": 0.793,
+  "inn_etf_chg": -1.61,
+  "cxo_etf": 0.33,
+  "cxo_etf_chg": -2.08,
+  "tcm_etf": 0.873,
+  "tcm_etf_chg": -0.46,
+  "meddev_etf": 0.421,
+  "meddev_etf_chg": -1.64,
+  "vaccine_etf": 1.893,
+  "vaccine_etf_chg": -1.25,
+  "hsi_health": 22628.68,
+  "hsi_health_chg": -0.76,
+  "hs_inn_etf": 1.213,
+  "hs_inn_etf_chg": 1.08,
+  "tnx": 5.05,
+  "usdcny": 6.6558,
+  "excess": -1.03,
+  "north_money": 269357.11,
+  "north_date": "20261201",
   "news": [
     {
-      "date": "2026-11-30",
-      "text": "国家医保局发布第二十三批智能监管“两库”规则和知识点 - 中国医药创新促进会",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KbHpfS3JyaVFsMV9kbGlYU0x4MEtPU25XYW9xTWx4Zk9iSmJia2lzeUxzbTc4LUlNYXhzMlgxbDZTZTl5dXgyeWNMZ0tkYnh0aHYzYWh4QjJoX2ZXa1FDeEZkT0VHbldoV0ZpQ3N3TlF1S2lkVEJRNnNR?oc=5"
+      "date": "2026-12-02",
+      "text": "麦科医药获批《药品生产许可证》（B证），MT1013商业化进程提速 - 新浪新闻_手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlT19OSUd3ZE10MGx0ZzE1VHBPRlpDelNyN0dxdXd0QndjWUpyR1FPekowUE1WcDdqOTMxNzMwNG5TOExsZkJFM0RycV9wN0VaT19lMDNjcGFSQ09JdzRYa1NNSUtfNkp4VzBEVC1CRnZtc1FIblE?oc=5"
     },
     {
-      "date": "2026-11-30",
-      "text": "“2026中国企业500强”出炉！多家医药企业上榜（附榜单） - 中国食品药品网",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42N3dFbVVTMDJwMFQ3MFRlNmVfYXljTnFkVXNhbk5uTDNoM3J6MGJxU1pQRkFmckxEa2laNzBBNWhlSEdHVXNLN0ZlWkwzWG43eVN6ZkJ3RHdFUk1rQVVj?oc=5"
+      "date": "2026-12-01",
+      "text": "第十三批集采启动前期工作 200亿元市场迎变 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcEVnTGtVSFM0QmxlZXpkNGNPWXJrUVg5cFlBdGhvcFgtNzljMTFQdUgtelJGUjYwMlFfTnRBaDdqM1JkaW5TR2hSWGxQMWV4Tk5JTVJNeVFOTkxrclJtcFZGVGg4TkxwUjZLQmlOdjN4a1h0RlZEeGVyWUNPOElkaXVSLU5UQQ?oc=5"
     },
     {
-      "date": "2026-11-30",
-      "text": "走进北证50成份股系列活动——森萱医药专场成功举办 - 中国证券报",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHUWNRQkZTcmdERTJZLTM3V04xQUJWODZuc1BXNk05Nm5LZEdiN2ppWHY2dmRVMFI4b2JnT19SUXNzQ2F6RTk1dlBtLU1sLVFxSkF3MGNPRzRGb0F4dXhqR1dDOHRnMGZYR0cwT1RMQzlyQkppNUoySA?oc=5"
+      "date": "2026-12-02",
+      "text": "11月私募调研近3000次 聚焦电子机械医药三大行业 - 经济参考报",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWsxTXBjckxTc0JxZ0QyVE1pNmlsakdCWjg4b2lxbUdXXy1ROWRGWjhvOFIwVk5oRm0tWWhYSlA0aWJRWGVERk1WdVR3STU3RWlyMzlILVFXYXJUM2xBMGdzbTRoUGdlcXZtMnlnTGMtWWZ0Y1poZmNKcXlNaG9YZg?oc=5"
     },
     {
-      "date": "2026-11-30",
-      "text": "解放调查|从餐巾纸上的分子式到五款原创新药：一家创新药企的上海生长样本 - 上观新闻",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45SEtXT1pRWFhiNE54Q2hwZ2FtdkdYU09WcVYwc3pEazVPemNna2dST1BNMnRnMl9PWS1LcXlaSm9Gcl9wTU9wWGRtNU16SWhFcmhlMnF6TnlmUQ?oc=5"
+      "date": "2026-12-02",
+      "text": "惠民县医疗保障局：集采药品进基层 打通惠民 “最后一公里” - 鲁网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kQ2VOOU0welpYYXhLeG5mNFJIRDNjb29ObVVmQzhmcWdWdmZyV19Wa0oxMkxoUGk1MjZqUmY3X3FERkFWdW9kLWdza2l0YkhCMjh2YVRndkhsZ0Q4ZFdRTUhFWi16UzZOMEl5ZA?oc=5"
     },
     {
-      "date": "2026-11-30",
-      "text": "第十三批集采明天启动信息预填报，涉及54个品种115个品规 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSTFlSTjFVUTdrX0M1OEtlcnFNeWp2Z3dTekRwcmd1NVRXWWpoMzU0TVZBMzNvVU5Vcmg1ZEdXSGxJVWxEc1lKOFFYUC1ycHFQZTBfdG5GQnNIbHVkTmJSWg?oc=5"
+      "date": "2026-12-02",
+      "text": "原复星医药高管，加入青峰医药 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT0JqSlJ4U0NKSHR1T2JTMzhYSk5hSS1JYzFuTmJob0NGVmJLYlpzQkRQUEVyVks2c2JobUNzNkhZUU9YUzRTSnNoOVctZ0FYSHBXM1NUaW14emkzdWl4d0hTc0otcDlIYWJmS0dqbk1VVDJxN3F0NWtyamIzY2tHNVNqTC1JZ0o2?oc=5"
     },
     {
-      "date": "2026-11-30",
-      "text": "中国（新疆）—中亚中心药房助国内医药企业“走出去” - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvRU1XUFByOEZvNVBid2VHaW9JTkpOc3o1cnBEaUFpMnhjV2hlQlJxQXJTTUpJZkdLUTlGbWxmQndMNFd4N25FcmRrM2NuakJOUzFkNTJxY215a1hDSUZKSnVOZVBJOHZC?oc=5"
+      "date": "2026-12-02",
+      "text": "浙江中医药大学副校长温成平跨省份调任重庆中医药学院院长 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DSW5qTVF3OEJGSjVtRENCVVh0b0VlSTVNRnZQbEdnbG1JZGFoV1I3NENrMXFTU3l1Rk9PeDI0VXFxTm1zRjVqeDE5dTByWTlvR2hsZkdkdGVGcl9kRkFMbw?oc=5"
     },
     {
-      "date": "2026-11-30",
-      "text": "海内外审评同步推进，创新药板块或进入盈利兑现阶段，港股通创新药ETF易方达（159316）标的指数涨超3% - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42NDFSaHVLSl9jalBCak9majZNTjhRQXJ6Um5ieVBvaGJGN21uajZKUkJZZnUyUE5oaFJRUzlqbXprMTk1R0FVMw?oc=5"
+      "date": "2026-12-02",
+      "text": "医药行业行业研究：Bepirovirsen获批之后，怎么看乙肝市场？ - ByDrug",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWWJNM04zV0xqdmkwU1NnbmVldHhVazZWVm5vOGdQUWNYMGRNc3NIVklVZ0U4OGJzeDdiVnQ0LXRCZTh3SzZrTEJIQVBvUEFxTERaYm9FYk1Rdm5zeFFpRldBb2FtSjhYZDBzUUNUY281aHFWNWdvTi05YUQ4bFcyTA?oc=5"
     },
     {
-      "date": "2026-11-30",
-      "text": "深圳市医疗保障局关于执行国家组织消化介入类和省组织冠脉扩张球囊等四类医用耗材集采中选结果的通知 - 深圳政府在线",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FT05wZ0VzVUpkNHgzV1ktWHRKMHg1emZzcjFRTm5PV292YlZXMkhvRzdScmh2d3pJVjdhbWw4Wjl0UVBGZ0hxYXR2aVpCWWZwdkJUODB4Q2l3bFZCU3p0eG0zRmJpTF85Vy01aVJYMlpENFlCY1Rn?oc=5"
+      "date": "2026-12-02",
+      "text": "ChinaBio™ 2027全面升级，打造创新药全链条合作平台，早鸟价12月11日截止 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DSEtEM0l6WjNJZUxVbEdSWUU4cDZIUmxwMm9qNXlxOUlhNDRVSmIxXzZrQ0tVTHdKUmdBUVZfZDBjc29RRE5kaVJqRFhBQ1E?oc=5"
     }
   ],
   "ai_analysis": "",
