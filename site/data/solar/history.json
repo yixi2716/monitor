@@ -4478,5 +4478,37 @@
     "hs300": 4082.2679,
     "tnx": 5.054,
     "usdcny": 6.664
+  },
+  {
+    "date": "2026-12-02",
+    "solar_etf": 0.67,
+    "newenergy_etf": 1.893,
+    "storage_etf": 1.379,
+    "tongwei": null,
+    "zhonghuan": null,
+    "junda": null,
+    "longi": null,
+    "flat": null,
+    "jiejia": null,
+    "sungrow": null,
+    "hs300": 4076.0921,
+    "tnx": 5.076,
+    "usdcny": 6.6633
+  },
+  {
+    "date": "2026-12-03",
+    "solar_etf": 0.667,
+    "newenergy_etf": 1.898,
+    "storage_etf": 1.379,
+    "tongwei": null,
+    "zhonghuan": null,
+    "junda": null,
+    "longi": null,
+    "flat": null,
+    "jiejia": null,
+    "sungrow": null,
+    "hs300": 4059.9323,
+    "tnx": null,
+    "usdcny": 6.6479
   }
 ]

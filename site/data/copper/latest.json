@@ -1,84 +1,72 @@
 {
-  "date": "2026-12-02",
-  "copper": 5.623,
-  "copper_chg": 0.5273978725306216,
-  "ma20": 5.832575,
-  "ma50": 6.294359999999999,
-  "dxy": 104.63600158691406,
-  "vix": 19.260000228881836,
-  "tnx": 5.053999900817871,
-  "wti": 87.18000030517578,
-  "cu_oil_ratio": 142.19520780689913,
-  "shfe_cu": 92590.0,
-  "shfe_cu_date": "2026-12-01",
-  "shfe_lme_ratio": 1.037,
+  "date": "2026-12-03",
+  "copper": 5.640999794006348,
+  "copper_chg": 0.9303912479013077,
+  "ma20": 5.770250010490417,
+  "ma50": 6.23164999961853,
+  "dxy": 104.91000366210938,
+  "vix": 20.559999465942383,
+  "tnx": 5.076000213623047,
+  "wti": 85.4800033569336,
+  "cu_oil_ratio": 145.48737105136675,
+  "shfe_cu": 94690.0,
+  "shfe_cu_date": "2026-12-03",
+  "shfe_lme_ratio": 1.058,
   "lme_stock": null,
   "lme_stock_date": null,
   "shfe_stock": 2020,
   "shfe_stock_chg": 0,
-  "shfe_stock_date": "2026-12-02",
-  "lymy": 12.56,
-  "lymy_chg": 0.16,
-  "tl": 4.47,
+  "shfe_stock_date": "2026-12-03",
+  "lymy": 12.7,
+  "lymy_chg": 1.11,
+  "tl": 4.49,
   "tl_chg": 0.45,
-  "jxt": 30.21,
-  "jxt_chg": 0.47,
-  "cper": 33.15,
+  "jxt": 30.38,
+  "jxt_chg": 0.56,
+  "cper": 33.65,
   "cper_chg": 0.0,
-  "copx": 63.3,
+  "copx": 63.7,
   "copx_chg": 0.0,
   "signals": [
     {
       "name": "铜价低于MA20",
       "dir": "bear",
-      "text": "$5.62 < MA20 $5.83"
+      "text": "$5.64 < MA20 $5.77"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 104.64 > 103，压制铜价"
+      "text": "DXY 104.91 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 19.3"
+      "text": "VIX 20.6"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 142.2，工业景气预期强"
+      "text": "铜油比 145.5，工业景气预期强"
     },
     {
       "name": "实际利率高企",
       "dir": "bear",
-      "text": "10Y 5.05%，压制金属估值"
+      "text": "10Y 5.08%，压制金属估值"
     }
   ],
   "score": -2,
   "news": [
     {
       "date": "2026-11-26",
-      "text": "U.S. Copper Stockpiles Swell as Supply Outside the U.S. Runs Tight",
-      "src": "StoneX",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZWVPdVJJUWcyQjdfbDhKWTZqdXRRMVhHN1BVU2kwWnJkcGMzUVVkV2MzNi1IUVl0RWFGcFpwWmZSV29OekkyWW1CcnJQQm9WMlFGLWhJR2xaMjg5QnJnckpBWGpUOUo0eVltNUhCaDB6V1FseHpkdlJaZHotdnlRZl9pbDB2TWRfMUFiUzdnbEN5dWZ0aFNMYk5fZTduNGNwTEE?oc=5"
-    },
-    {
-      "date": "2026-11-25",
-      "text": "Copper price sinks to 2026 low as mining stocks brace for further losses",
+      "text": "Op-Ed: US midterms won’t change mining policy. They’ll change who gets subpoenaed",
       "src": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRlJsZTEzejNIVzVWZVdKTjVNT01LYWRmRWhpQzN4X093TDh1dWkwWm51RWkzZzZfaFdmMXVkOXVUczhiWlRlNXlFa2tZVmVLamZNN2dic0FqM3YxTmxoSUxVR0lvMjJCaFc2d3JsRU1IcUNPRFZWRG9mMUx0NC1vNUotTW5CR2tZTUhsZEFYeDhrLV9wdVFCWE5WaVQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSi0zejRVUU9jYm53c0w5U0tEc29oMThkVG01YUFVMkN3Z3I4azltSk9yS0s5eldQTnlqeDgtS0ZySVFuUkFYSUdGV2VNem1MWnpxemhSVS1VTklBREU4RWpPdFdjVzl4RTN3bk9uZ0dlZ1dFTWx3YUtDYTQ2UHhpUkFuNGx1QTZoeS0tTTRwQ3RyY3ZVbTRsOHlxdTd3aTFIN2JJ?oc=5"
     },
     {
-      "date": "2026-11-26",
-      "text": "Copper price sinks to 2026 low: risk and project economics lens for mine planners",
-      "src": "Geomechanics.io",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORFNvNUN2cWxuSk4tWl95MEVJbmlHcHFyQ2ZHWUF6MjJIQWxhQVV6akhZVTVhU3BDZVc0d3Z5Wm1UZzhHUmdDakxIa2ZWUExKa3JkLURneUdLRm1PanRQZWw2ZlZBbXJPbW9SX0JLYzAxSGNXU1pOQ3FpaFdPdHVyWmxrS0kzVWhBbC1DLU5rZG9TcVNLQktEUFFXQ1dhdE1rMWFReFI2V0FKa09jaWJqdWI4QTliX0NNcFhlb193?oc=5"
-    },
-    {
-      "date": "2026-11-26",
-      "text": "Base Metals Weakness Is Masking Tight Physical Supply Underneath",
-      "src": "StoneX",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVDlhM1BuYWdKVlJBN1NiQWtBLW9VQ3RmZzZQTGE0aWxlSmp1a2RTS0FyZW01ckQ2NDlOLTFNWmVtaG9GdUppTWR1MkZCVFJ2TDlYclhrc1R2VTJMekV1a2pLOWxJSnl5bHJvQ3FXbFh3aXhvTzlMdVhGNHg4c0I3VUx0QXZkMXFjdlhCOVJTZlRPVmVmMHNpMWZQa0VOb2dyMWRfMGJR?oc=5"
+      "date": "2026-11-29",
+      "text": "Weekly Market Kickoff",
+      "src": "Topstep",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14anRoTmc3aHpaSHc5ekRmRjJXV1Z6WHlGRVh6UldpU01xRmZmOXFxakw0OEUxcGhZNFlEU1V1OS1pWlFXbkpmZXVXV2xscWIySEZxOFk1V2dQaEZfVlE4?oc=5"
     },
     {
       "date": "2026-11-27",
@@ -87,13 +75,19 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0VObEVPeTU3UklMU0FvN0l1V2Q2VU96aE5YRzVtUk9KVVNGOVVfMjF1NGFGc1Y0ZzE5UDN5UC1JS19lSjEtanFpMm10UENNY0xMYzFCZUs5d2RvM1o1ZTVyRHg4R05lQ3ZBTE5BeEF3QUc1MWFYN2RmNklBMDViVlFuTDJONl9ES0E?oc=5"
     },
     {
-      "date": "2026-11-29",
-      "text": "Gunmen kill 11 coal miners in Pakistan’s Balochistan",
+      "date": "2026-11-27",
+      "text": "Entrée, Mongolia target March 31 for Oyu Tolgoi deal",
       "src": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3NkYVNXWjBzM25ROW5pdGZCODJXSmtQcXhtWEU3eGt4SEdVb3d0emVPRGU1SGV2S0lPZWVaT0ljQU96aHZyaVRORk14WkdvMndqeE9yWFNmWnU2cmIyN29rQ2Y0Qk1VbDNXRnN5dm9KbWVEdkRzbk1VaUo2WUZzRUR2Rkd0QQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWFKUU9vNzc0V2NCRGpYNGNiS0dwUmNYcG52Z1o4RkdZLS1tcm0yd1dsMnBlOWVPQURyMTJUX3VZeTdIWEVFZkdaRENjb2NFOHFwdHd3SlVKeFlOUFNYWkRyQVNLRmVOeUpXdVRSWnNlb0RobDNzSWM0dFpFRG1QSA?oc=5"
+    },
+    {
+      "date": "2026-11-27",
+      "text": "Section 232 Steel Tariffs Moved Mexico’s US Orders to Asia",
+      "src": "Discovery Alert",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmYtV091QlNwVGZVNWVKY19hVmxpRm44R0RQbU0xOXlSX0M2dzFXM09BTVczdEVIX1dwck45Q1NYYkRVMWRwWmxoQnZ1czFoTmtybWlJeVJmQ3hXSjRDclctSjJ5NHZ2RW5RSUZ0NFU2Mkt2Wi1zUEs1ZzlsLUdDcFVrNW8zT19TMHVwQ1RVWUJYelJCSWc?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-02"
+  "ai_date": "2026-12-03"
 }

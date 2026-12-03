@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "lights": {
     "pb": {
       "ratio": 0.1,
       "count_lt1": 3,
       "pool": 30,
-      "pct": 0.7895,
-      "date": "20261201",
+      "pct": 0.7692,
+      "date": "20261203",
       "src": "Tushare daily_basic · 光伏池30只 PB<1比例"
     },
     "turnover": {
-      "ratio": 0.849,
-      "pct": 0.3947,
-      "date": "20261201",
+      "ratio": 0.637,
+      "pct": 0.0,
+      "date": "20261203",
       "src": "Tushare daily成交额 · 光伏池Σ÷全市场Σ"
     }
   }

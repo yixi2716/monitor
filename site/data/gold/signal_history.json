@@ -730,5 +730,17 @@
       "bear",
       "neutral"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "score": -3,
+    "mode": "M",
+    "dirs": [
+      "bear",
+      "bear",
+      "bull",
+      "bear",
+      "bear"
+    ]
   }
 ]
