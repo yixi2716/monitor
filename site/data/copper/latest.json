@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-03",
-  "copper": 5.640999794006348,
-  "copper_chg": 0.9303912479013077,
-  "ma20": 5.770250010490417,
-  "ma50": 6.23164999961853,
-  "dxy": 104.91000366210938,
-  "vix": 20.559999465942383,
-  "tnx": 5.076000213623047,
-  "wti": 85.4800033569336,
-  "cu_oil_ratio": 145.48737105136675,
-  "shfe_cu": 94690.0,
-  "shfe_cu_date": "2026-12-03",
-  "shfe_lme_ratio": 1.058,
+  "date": "2026-12-04",
+  "copper": 5.6505,
+  "copper_chg": -0.5718810487418624,
+  "ma20": 5.7774,
+  "ma50": 6.2507,
+  "dxy": 104.92,
+  "vix": 21.09000015258789,
+  "tnx": 5.015999794006348,
+  "wti": 82.87,
+  "cu_oil_ratio": 150.32225546035957,
+  "shfe_cu": 91540.0,
+  "shfe_cu_date": "2026-12-04",
+  "shfe_lme_ratio": 1.021,
   "lme_stock": null,
   "lme_stock_date": null,
   "shfe_stock": 2020,
   "shfe_stock_chg": 0,
-  "shfe_stock_date": "2026-12-03",
+  "shfe_stock_date": "2026-12-04",
   "lymy": 12.7,
-  "lymy_chg": 1.11,
+  "lymy_chg": 0.0,
   "tl": 4.49,
-  "tl_chg": 0.45,
+  "tl_chg": 0.0,
   "jxt": 30.38,
-  "jxt_chg": 0.56,
-  "cper": 33.65,
-  "cper_chg": 0.0,
-  "copx": 63.7,
-  "copx_chg": 0.0,
+  "jxt_chg": 0.0,
+  "cper": 33.64,
+  "cper_chg": -0.36,
+  "copx": 63.67,
+  "copx_chg": -1.12,
   "signals": [
     {
       "name": "铜价低于MA20",
       "dir": "bear",
-      "text": "$5.64 < MA20 $5.77"
+      "text": "$5.65 < MA20 $5.78"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 104.91 > 103，压制铜价"
+      "text": "DXY 104.92 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 20.6"
+      "text": "VIX 21.1"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 145.5，工业景气预期强"
+      "text": "铜油比 150.3，工业景气预期强"
     },
     {
       "name": "实际利率高企",
       "dir": "bear",
-      "text": "10Y 5.08%，压制金属估值"
+      "text": "10Y 5.02%，压制金属估值"
     }
   ],
   "score": -2,
   "news": [
     {
-      "date": "2026-11-26",
-      "text": "Op-Ed: US midterms won’t change mining policy. They’ll change who gets subpoenaed",
-      "src": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSi0zejRVUU9jYm53c0w5U0tEc29oMThkVG01YUFVMkN3Z3I4azltSk9yS0s5eldQTnlqeDgtS0ZySVFuUkFYSUdGV2VNem1MWnpxemhSVS1VTklBREU4RWpPdFdjVzl4RTN3bk9uZ0dlZ1dFTWx3YUtDYTQ2UHhpUkFuNGx1QTZoeS0tTTRwQ3RyY3ZVbTRsOHlxdTd3aTFIN2JJ?oc=5"
+      "date": "2026-12-02",
+      "text": "Copper's 15% Fall Leaves Self-Funded Miners Better Placed to Keep Building",
+      "src": "Crux Investor",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUEt6bG9RT2NWZWNMTjRibjA3eUV4VUV3aWJvSDlOTkRMZ2ZxQVNjOTJ4UVlRd1BNMi12Y01sS2F4T2gtTENrLUZRQS1wSDdkMzFaeVdiRGNJTXMySzhRRFMxOXVaM1lPLVFqY0lOb1FlUDhjY2tlNE01Y1RkeWtQMWFDVDlKdWJGNmRiODlkTWtvSHBBZ29lek1nZEFpNmd6c1M2SHlxVXdYR0k?oc=5"
     },
     {
       "date": "2026-11-29",
@@ -70,24 +70,30 @@
     },
     {
       "date": "2026-11-27",
-      "text": "Copper Price Rebounds to US$5.58/lb as Asian Tightness Defies Dollar",
-      "src": "Discovery Alert",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0VObEVPeTU3UklMU0FvN0l1V2Q2VU96aE5YRzVtUk9KVVNGOVVfMjF1NGFGc1Y0ZzE5UDN5UC1JS19lSjEtanFpMm10UENNY0xMYzFCZUs5d2RvM1o1ZTVyRHg4R05lQ3ZBTE5BeEF3QUc1MWFYN2RmNklBMDViVlFuTDJONl9ES0E?oc=5"
-    },
-    {
-      "date": "2026-11-27",
       "text": "Entrée, Mongolia target March 31 for Oyu Tolgoi deal",
       "src": "Mining.com",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWFKUU9vNzc0V2NCRGpYNGNiS0dwUmNYcG52Z1o4RkdZLS1tcm0yd1dsMnBlOWVPQURyMTJUX3VZeTdIWEVFZkdaRENjb2NFOHFwdHd3SlVKeFlOUFNYWkRyQVNLRmVOeUpXdVRSWnNlb0RobDNzSWM0dFpFRG1QSA?oc=5"
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Tariffs bite into BRP profits by tens of millions of dollars",
+      "src": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYi12Z1JydWVmT2NVcG5fNEFaNWJGVlo5SVdNLXF3YzM0Z0RYdW43UFQxbkhzdVBzMDFpOTROeWEwVnRZbWFERlp4dXN0ODFTLXUzV1dTM0dYb1F4ZHV2Q3lmU2hkS2s0X3FiMGpSUy1GdlEwbV9tTlVUNXYtWDE2WTQzTmtZdzRYbTBOd1ZMT3lGTlF5RnJtaE1KNENGWjN0S0QwYjU5Znc?oc=5"
     },
     {
       "date": "2026-11-27",
       "text": "Section 232 Steel Tariffs Moved Mexico’s US Orders to Asia",
       "src": "Discovery Alert",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmYtV091QlNwVGZVNWVKY19hVmxpRm44R0RQbU0xOXlSX0M2dzFXM09BTVczdEVIX1dwck45Q1NYYkRVMWRwWmxoQnZ1czFoTmtybWlJeVJmQ3hXSjRDclctSjJ5NHZ2RW5RSUZ0NFU2Mkt2Wi1zUEs1ZzlsLUdDcFVrNW8zT19TMHVwQ1RVWUJYelJCSWc?oc=5"
+    },
+    {
+      "date": "2026-12-03",
+      "text": "BRP Inc. Reports Q3 Fiscal 2027 Results: Revenue Rises 9.8% but Tariffs Weigh on Profit",
+      "src": "kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUXBKN0QwNU1qcDNkNGQ1YTVYdWlmZ1dvU2NWTEp2NVh0endieVR6R2toQnY1Q09MNm5rNF80Zmxqdm5rMHhaS3k1ajlsblZDT1JmcElSNkViVVk2SnlDTWtXNS1Oc29rQ0pRZ2VkN1A0NTNHenNlN0k0M2xTWExXUE1VYTlSQmNOZk5UZUl4SGdnMTRPWkgyRnZ1WXJWdW1jaXFqby1NVjE0OGsyUHk0MjVyTjZ6VTlfN3V4Y1hB?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-03"
+  "ai_date": "2026-12-04"
 }

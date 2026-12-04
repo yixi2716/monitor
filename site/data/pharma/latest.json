@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-03",
-  "hs300": 4059.93,
-  "hs300_chg": -0.4,
+  "date": "2026-12-04",
+  "hs300": 4005.79,
+  "hs300_chg": -1.33,
   "med_etf": 0.382,
-  "med_etf_chg": 0.53,
+  "med_etf_chg": 0.52,
   "inn_etf": 0.795,
-  "inn_etf_chg": 0.25,
+  "inn_etf_chg": -1.26,
   "cxo_etf": 0.331,
-  "cxo_etf_chg": 0.3,
+  "cxo_etf_chg": -0.91,
   "tcm_etf": 0.876,
-  "tcm_etf_chg": 0.34,
+  "tcm_etf_chg": -0.11,
   "meddev_etf": 0.421,
-  "meddev_etf_chg": 0.0,
+  "meddev_etf_chg": -0.71,
   "vaccine_etf": 1.898,
-  "vaccine_etf_chg": 0.26,
+  "vaccine_etf_chg": -4.0,
   "hsi_health": 22536.62,
-  "hsi_health_chg": -0.56,
+  "hsi_health_chg": 0.0,
   "hs_inn_etf": 1.235,
-  "hs_inn_etf_chg": 1.81,
-  "tnx": 5.08,
-  "usdcny": 6.6479,
-  "excess": 0.93,
-  "north_money": 208828.87,
-  "north_date": "20261203",
+  "hs_inn_etf_chg": -1.21,
+  "tnx": 5.01,
+  "usdcny": 6.6538,
+  "excess": 1.85,
+  "north_money": 266081.14,
+  "north_date": "20261204",
   "news": [
     {
-      "date": "2026-12-03",
-      "text": "当上科院带来过硬生物医药项目，陆家嘴立马拿出这些金融资源……_新闻动态 - 上海浦东",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15b01UNXAyVDNOc1lNd1hCdWpsSnYyNkpGWEZRVnpVQVl3bENoMjhza3o1MXNrZ093cW8wbk5FMDlJbDhkWDUwSUtvNmU2bko0R0FHX2N5aTBISUs4N2gxVHQza3VLcG8?oc=5"
+      "date": "2026-12-04",
+      "text": "黑龙江省推进中医药服务体系建设 持续织密中医药服务网络 - 黑龙江省人民政府",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qTWVrejJvYXY5WDhZbFMxSFdhaUU3NWltT3ZYSC1jN2I5NWZpbHRSZ1FraHd4Mk0yQWR3Z29DeEVGbUM1WWhKV0Niam9zbWdNX0x0RHU4aDJhazVaS25wSERkVVVwR0doQ0lDRg?oc=5"
     },
     {
-      "date": "2026-12-03",
-      "text": "麦科医药-B(02335)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1lXzc4M2dBWlVKZXV6V0M3U051SlhFUHRYeG1tckV2UHBRR09wZGlOdXVlTV8xNkVQX0Rqamp3Yw?oc=5"
+      "date": "2026-12-04",
+      "text": "中国瑶医药加快标准体系建设探发展新路 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jOEZxTlZGb1A5bW52Q1Y3S1RObFlDOG5ROTZsVzBZdk1Vc3FkNWtWZFpPSDJmRm9LY2tWWjJuLVFObUJRcnNOVTNZd2RtdWo4b3pfVE04THhFU1Mwa2FoRnU2ZlVRQ2Y3?oc=5"
     },
     {
-      "date": "2026-12-03",
-      "text": "汉康医药杨静：AI不替代实验，重塑医药研发数据价值 - 中国经营网",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGb0g1NXdnTUYteTVaeGxBVnRTV2dYdVhiMlpEX2xhdm5HRWdsMDBVaWRPMXk2WVVpelU0cFAxX1dMd3BBcTFQU3ZZcTBmNEZ6eEJxcmU0VlNOcl84cHlKbVBn?oc=5"
+      "date": "2026-12-04",
+      "text": "创新引领集群发展，共筑医药未来产业——昌平区医疗器械产业蓬勃发展 - 国际科技创新中心",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tM2RQdHpVaDFUMjU2WVEtbnZTOC1VMUptb1lpa3hDaE5XRkNieWhDVnFURExHdXFhaWFCc1FTa2ZkSm5vQTJNM2FqbnRBQ2t2QXVCS2pLQkFYbDRQaGRkaENFUk5jS2g2QUFzeGQ0a2p2SmlOLXhF?oc=5"
     },
     {
-      "date": "2026-12-03",
-      "text": "国家药监局第一百一十一批仿制药参比制剂目录 - 医药网",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jRGxZeGFwb2ZzaGVTd0tVOFVmY2lhbFNqM3hNOFo0X1dRcEtGSGNmcjU5TW1HeTh0cTFWMHZmVWQ0RDJPWUh3Um1PVXJxMms4ZmZEVXFmaG95VUw5T0dwbmo5YnItcEU?oc=5"
+      "date": "2026-12-04",
+      "text": "2026青年科学家论坛（南京）·生物医药主题会议举办 - 新华网江苏频道",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbmZDaHo1U1I2MzZ3ZGdDbnZMT1VWaml0UmlfbW9TZzNaU1g5MTMxZWpvMWp0MG9jU3hlY2VELXJzLWtWV0NLQms2a0RzR0xIQVRERXlNQXdITjZGUnBMdlZxRW8wajNOeFN3dmJ5UXhFYnps?oc=5"
     },
     {
-      "date": "2026-12-03",
-      "text": "18:06:46【港股医药板块逆势走强，港股通创新药ETF易方达（159316）标的指数涨超2%】 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JS1I0SDZ5dTRncGEzM0hpdEM3OEUxVV96d2pobUdGLXJoVkp5QWVWZjFaZ0dmVkJUb1hVcThwekpiVXFma0k4SA?oc=5"
+      "date": "2026-12-04",
+      "text": "当中国药企成为创新药商业化主力 - ByDrug",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hZE1xSHp6Q1F2YUJpQzc3ZE9IY2pnMXBnSzRaY3hHcXhnQmNLdTVvRFBMWnVwR2ZyYzU4aFVybUlybmVTa0t3RkFia2ZwTTktYURMUDBPVjRyTFdtOFctZ2pVN2Jra2U2VWtsT0s4Z1V1T1J2UTlkczF0U2hnZw?oc=5"
     },
     {
-      "date": "2026-12-03",
-      "text": "中国物流与采购联合会：2026年医药产业发展整体平稳 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kMWNMcUdJZkkwNjRTQnBjN1Z3UE1VNDBkM1dZNjZITlpxa0hvWFUwZW5JcGoyN2hUOWk4bGVXT2FkU01WVnduNkNNTjVMb1hUSWpicmpoam5Za205YWtkQWVva3VUU1N4?oc=5"
+      "date": "2026-12-04",
+      "text": "国产首个Bcl-2抑制剂出海提速：亚盛医药利沙托克拉拿下‌欧美孤儿药双认定‌，AML全球III期完成入组 - 摩熵医药",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Td2toYW1fOXctVnRWZHE4Z2dzZGlYVlJ6dXFQMGcwdXZlbDFSZVZEclM2N2o4OEpmX0JxQ0JmaXhPdFNSTHlHeXg3NWVJRjlicFNZdzF2OGJsUQ?oc=5"
     },
     {
-      "date": "2026-12-03",
-      "text": "山东省中医院举办山东中医药文化赋能医院高质量发展暨医疗质量管理与医疗风险防范学术活动 - 中国网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WU1JrTFZvNVhVd0p5YW5XbUFDdGNaSTU0RzdXUEU5Z3hIejJvZTVGS2J6RjZkTjdlMzlqNHlaNFZWMVBvVzBwWXRPUGpSV1ZLb1RzME5sMnZKM0pFSXNINktMNVAxaTVJ?oc=5"
+      "date": "2026-12-04",
+      "text": "安庆医药高等专科学校第四届健康养老照护比赛圆满落幕 - 中国日报网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55bVpvTHlBY193SElfT25yNVREcmozM3FyOTdlU1Z6LV8tanhEZGRHdnVlbVRfajljV1BuTzRyd1Z5VHg4NEJ0ZWFPNEp5U3dfTXAzWmh4NWVCWVdRTE01SUIySTk0ZjRMalFIWlJkVEdQbTBaY1BiTzZXR28?oc=5"
     },
     {
-      "date": "2026-12-03",
-      "text": "北交所再迎创新药企，天广实上市首日涨超29% - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZlM2bWozVHlfWXFqdk5FcGRtT0p5SFo2MW00dUh3SXVIZDFmWnBMVDNKb2lLRkFUeXM1aFlBbmhVX3VmOUxUcEM4RkxLYXRfM0diU3pYeWhJLWo0SmxGcUVGUnFNMFlyTFhsRWJlUXdjUVphQzkwY3hXNUs4SV9XYno5R01taGt1amJpRGVEbw?oc=5"
+      "date": "2026-12-04",
+      "text": "齐鲁制药集团全国医药行业QC交流获佳绩 - 中国经营网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ILUVEcVRqMzZNc1BLUWViSDVDaTN1NDN3aVV0a3JnWTZ0RnFxaXppRGdXTDl6cGlGY09aUHJOamVESnB0UHQxOHJDbV9EdENwTGNZblBXemM0ZnZSRmtUMEhGQmU?oc=5"
     }
   ],
   "ai_analysis": "",

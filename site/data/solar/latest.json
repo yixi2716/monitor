@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-03",
-  "hs300": 4059.93,
-  "hs300_chg": -0.4,
-  "solar_etf": 0.667,
-  "solar_etf_chg": -0.45,
-  "newenergy_etf": 1.898,
-  "newenergy_etf_chg": 0.26,
-  "storage_etf": 1.379,
-  "storage_etf_chg": 0.0,
-  "tnx": 5.08,
-  "usdcny": 6.6479,
-  "excess": -0.05,
-  "dd_from_high": 0.4362,
+  "date": "2026-12-04",
+  "hs300": 4005.79,
+  "hs300_chg": -1.33,
+  "solar_etf": 0.646,
+  "solar_etf_chg": -3.15,
+  "newenergy_etf": 1.822,
+  "newenergy_etf_chg": -4.0,
+  "storage_etf": 1.311,
+  "storage_etf_chg": -4.93,
+  "tnx": 5.01,
+  "usdcny": 6.6538,
+  "excess": -1.82,
+  "dd_from_high": 0.4539,
   "pb_ratio": 0.1,
-  "turnover_ratio": 0.637,
+  "turnover_ratio": 0.716,
   "stocks": {
     "tongwei": {
       "close": null,
@@ -46,44 +46,44 @@
   },
   "news": [
     {
-      "date": "2026-12-03",
-      "text": "国家能源集团濮阳公司厂区三期光伏项目获得投资决策批复 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01d0FEeGI3cm00cVhRZDJmUHBmWnJfVEdxR2Q0TzgxdE44TnAtOExqcDVIM3NyU2Yxb2NtQ2VZQS1nMmhpdjRjV0JmM01FNGt4UUctcWRzR015SzM5?oc=5"
+      "date": "2026-12-04",
+      "text": "云南华坪小尖山光伏项目主体工程完工 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5MUJsRTVGb2FIcFo2SzFXaE9TWjZxZGFrSThEN3g5Vk1BdTctWVRkYTZFa1RUN2dtdFVLX3M3V24tdXdiWjROT1VpYUxlQktqbFNNQm80VHR0cV9J?oc=5"
     },
     {
-      "date": "2026-12-03",
-      "text": "逐光赋能！云南盈江光伏项目全容量并网发电 - 中国日报网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15OGtSZklaZTZtY0lWZm5yck04OTNyWE5WWGZkb1IzbEtiV1Bvb1BraDZGV2o4a1RRTERvYUhwZ3F3NERRUWJDTXFma2Zrc3pBOEpGdTVISEw2Q3ktZk5jUTMya3p6ZEljcDQwUndyazZQLXUxV2pGVWxKejk?oc=5"
+      "date": "2026-12-04",
+      "text": "中国正致力于将废旧光伏板“变废为宝” - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYl9mb05MU29abU5MbmFjMDc4ZkVqZWQ0WlN4WmgtdU9EYlZjd2NsMjZDdFZXbGEtQW9WTFZvdlF0SVNCOU0yNVRPVDQ5Q29nSGFHcmtBLVZQXzRKR09JSU1tNFQ5dEJMaHR1TXg0LUxfQ0xXbTBPLXFQV2RSSmxscFNkcEVRZGNk?oc=5"
     },
     {
-      "date": "2026-12-03",
-      "text": "逐光向绿 长治光伏产业积蓄转型动能 - 新华网山西",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOckw0UUo1bExiNzZvbXhsenpseUpKa3JwR3BIUXdzbFRHT0VzbXhuVmR6S0NqQTZVbm1TUTJOMWdQUUhXRHhXaWxGVEpSMXVoMVZFYmNWNDFrLVY0YUZTWXJDZGlaa3NVM0dhV2RFVzFablVZTGlwZEVwM2FaRU9weV9B?oc=5"
+      "date": "2026-12-04",
+      "text": "某地新规：禁止用铝电缆，所有光伏项目必须用铜芯电缆！ - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNHNlQmQ5RXFEbG03UGM2ZzVHMmxfekFLZnlRMWtiUTkweVJBVHRwTndVbEFJZWZ4LUh0dWxmR2tERmJzM0djOVZ3QjN4a0h0Yk9LaE54ZUZ4THZsaW1wWG9wVk1rLXdUSnFSdXFTM3Zjb2xzUWVLOWNRRGpickNWci1meWx6MHcw?oc=5"
     },
     {
-      "date": "2026-12-03",
-      "text": "光伏降本压力传到材料端，绿色开始算经营账｜走进百家ESG先锋 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM05Hc1RQYjh2YkwtNFl0WUtTSjBscFUwUjREQlJxU29XYlo3Z2NzeHpVQlhRUnVVZjc1SWJpMTdZRl9MQlREUEFmU3l3RmI4eGZkWTlOWTJFbjlKQ3VxS1hEbnlIUnhxSlh1aGpwNmlqTnh4T0V4VDNlODVzck0zN2U0QnVmcWRXaXh5alczRQ?oc=5"
+      "date": "2026-12-04",
+      "text": "幕墙“长出”光伏：三类玩家竞逐，谁能破局？ - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONHhNZl9XSk9ETmh6QUZ1WW56MHlsN3JGNXNlaGo0UWpaYXNqYW1sNWFreGdNTzF2VWRrajJyQmc1Ty1yM0xoLTJoa1d5N1VBbnNQTTZac0dVR0k3SFNrM0ZsT1c0MFYtdkhKVEdrWmtBQmV6dmtlZDhjT3BHNENZQTJSSVpOM3VXNHItS055NA?oc=5"
     },
     {
-      "date": "2026-12-03",
-      "text": "中国正致力于将废旧光伏板“变废为宝” - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnQtSU1DZmxLcTlCLVRsOThmd0pqaUJSR1N4S3RzYTRRVTFtN1pxQjBDLUMxYVBkZ1lzS05UbFFUNnphWmhNaWdYcS1hV2VUM3AxZHF3UHUyWmhCLVBFRGpfbTdYUHhjdE9IOEl6MWNfZjhBVG9YYWVVMU1kN25laEhPaUVXU0tv?oc=5"
+      "date": "2026-12-04",
+      "text": "湖南农业大学赋能科技小院 光伏板下“借光生金” - 红网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WY05Ia2kwWU10TTNySERkQmFsd0dlcEoxUjNjV3UtOU8xZ29jaGJQelY3MjZqZHhsOVVHS1F4WGNaUDJDaF9oRnBJT0ZKOVRZT2JKU0o3TlY2d0R5Uzg5b3M1Zw?oc=5"
     },
     {
-      "date": "2026-12-02",
-      "text": "山丹县打造以百万千瓦级光伏发电和风光电储能装备生产为支撑的新能源综合开发基地_图片新闻 - 甘肃省人民政府",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92VmJGNXY1QnY4bmlGcVluN1RCSmZOZFdWZUMybERydzFtWXVSMVhsckZSU19ZWG5EdUFhcG8yaF9EM01USEs5N3p2OVhYRTdEYXJBanJCUUQ2RkZhODNCTFBEaHhwMDNFaGRXQ043TEdPQQ?oc=5"
+      "date": "2026-12-04",
+      "text": "贸易保护难救本土多晶硅产业 美国制造业回流遇阻 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00aE1VQkNLS1pYS2M3Y25JdlN3Rm1JZEdZcWNkMXUwVE1mQVpXNTlIWjhORzRfQk9rY2hsQXNsWGFrSDZ5bkIzQjhHTWdnRDk5S2FQb1ZMS0k4N1N6SHRKNU81aU85SjhGLXNv?oc=5"
     },
     {
-      "date": "2026-12-03",
-      "text": "又一光伏企业申请破产！ - 世纪新能源网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ESEh0M3F1d1gzZWFmUFZJYWtjcmZ5TmtrVzNteHZmVWR5R0w5OGxaTE51Ykd6VW5oVWRSTEpWS2VRYzhZZWpoNkEySjZBR0Mwdi1veg?oc=5"
+      "date": "2026-12-04",
+      "text": "四川宜宾加快推动光储产业高质量发展 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByWjhWMXkydkEwRmNjcWNoWWpuX0dOT2xpdXR5czFOMVV6OVVYZUI0MnExelRFQzdyMnpwelJCMFhuQ1JUaUQ3SGdfSVFqUFV4MWRrbGZJMUpuU2tRWk9ILW1nbFlnVWp0anNDSndlaFVMSS11VHc?oc=5"
     },
     {
-      "date": "2026-12-03",
-      "text": "TCL中环发布TCL Solar C3系列BC组件 加码下一代高效光伏赛道 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYUF5dlZhVFlTQzBGR2VsbWNMTVZGWlJVU3A1am1RcUxVa3VJODZOUXJsSVNqRUtoNkRJamRQVmJTM1dUd2ljNkhxUjc0b1d5?oc=5"
+      "date": "2026-12-04",
+      "text": "横店东磁、正泰、通威中标龙源电力3GW组件框采 - 上海有色金属网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uQURoOGw1T3lKUUFwMHVfcElVSFJoOWE5TmtYYmhIZ19ISWhqTno1Qk9MWDNIU1VUeF9jdHVrbUxueGxocEY5TWJSVXNHalZndThLcHd5ZV9sV00tYjRzbHBJWk44UG9haVY5WG44ei1mZw?oc=5"
     }
   ],
   "ai_analysis": "",

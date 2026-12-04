@@ -4508,7 +4508,23 @@
     "jiejia": null,
     "sungrow": null,
     "hs300": 4059.9323,
-    "tnx": null,
-    "usdcny": 6.6479
+    "tnx": 5.076,
+    "usdcny": 6.6606
+  },
+  {
+    "date": "2026-12-04",
+    "solar_etf": 0.646,
+    "newenergy_etf": 1.822,
+    "storage_etf": 1.311,
+    "tongwei": null,
+    "zhonghuan": null,
+    "junda": null,
+    "longi": null,
+    "flat": null,
+    "jiejia": null,
+    "sungrow": null,
+    "hs300": 4005.7912,
+    "tnx": 5.014,
+    "usdcny": 6.6538
   }
 ]
