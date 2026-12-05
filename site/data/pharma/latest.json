@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "hs300": 4005.79,
   "hs300_chg": -1.33,
-  "med_etf": 0.382,
+  "med_etf": 0.384,
   "med_etf_chg": 0.52,
-  "inn_etf": 0.795,
+  "inn_etf": 0.785,
   "inn_etf_chg": -1.26,
-  "cxo_etf": 0.331,
+  "cxo_etf": 0.328,
   "cxo_etf_chg": -0.91,
-  "tcm_etf": 0.876,
+  "tcm_etf": 0.875,
   "tcm_etf_chg": -0.11,
-  "meddev_etf": 0.421,
+  "meddev_etf": 0.418,
   "meddev_etf_chg": -0.71,
-  "vaccine_etf": 1.898,
+  "vaccine_etf": 1.822,
   "vaccine_etf_chg": -4.0,
-  "hsi_health": 22536.62,
+  "hsi_health": 22272.52,
   "hsi_health_chg": 0.0,
-  "hs_inn_etf": 1.235,
+  "hs_inn_etf": 1.22,
   "hs_inn_etf_chg": -1.21,
-  "tnx": 5.01,
-  "usdcny": 6.6538,
-  "excess": 1.85,
+  "tnx": 5.02,
+  "usdcny": 6.66,
+  "excess": 0.0,
   "north_money": 266081.14,
   "north_date": "20261204",
   "news": [
     {
-      "date": "2026-12-04",
-      "text": "黑龙江省推进中医药服务体系建设 持续织密中医药服务网络 - 黑龙江省人民政府",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qTWVrejJvYXY5WDhZbFMxSFdhaUU3NWltT3ZYSC1jN2I5NWZpbHRSZ1FraHd4Mk0yQWR3Z29DeEVGbUM1WWhKV0Niam9zbWdNX0x0RHU4aDJhazVaS25wSERkVVVwR0doQ0lDRg?oc=5"
+      "date": "2026-12-05",
+      "text": "中医药供应链国际合作大会在太原举办 - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hTG5RODFYdTAzSkpKZncwYXMxZHZFekI5N0VxR0MwRC1KM1ZfRDItMldWVk95OVRlZUFqQmFCeWN2UFR1c1JmNEpvRXVDZFpQRTBMb2I5eExsa24zVU5uMm9SZVJaU2hjQjhhTWRR?oc=5"
     },
     {
-      "date": "2026-12-04",
-      "text": "中国瑶医药加快标准体系建设探发展新路 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jOEZxTlZGb1A5bW52Q1Y3S1RObFlDOG5ROTZsVzBZdk1Vc3FkNWtWZFpPSDJmRm9LY2tWWjJuLVFObUJRcnNOVTNZd2RtdWo4b3pfVE04THhFU1Mwa2FoRnU2ZlVRQ2Y3?oc=5"
+      "date": "2026-12-05",
+      "text": "2026深圳全球招商大会生物医药与医疗器械产业专场推介活动举办 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CeHZvaGI0WHZzbmxybUMwOTZEM254bDJ3UHV1VzVKWlY2cVRRNnA0RmRtRy1YSVVlNG5qQ3B2ZFY5a0RNZXJaYTQxNzFiR0hDUjlTVDJ4bV83MFRpM255TFAzeU9sRFUxa0M5TGdzSHg?oc=5"
     },
     {
-      "date": "2026-12-04",
-      "text": "创新引领集群发展，共筑医药未来产业——昌平区医疗器械产业蓬勃发展 - 国际科技创新中心",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tM2RQdHpVaDFUMjU2WVEtbnZTOC1VMUptb1lpa3hDaE5XRkNieWhDVnFURExHdXFhaWFCc1FTa2ZkSm5vQTJNM2FqbnRBQ2t2QXVCS2pLQkFYbDRQaGRkaENFUk5jS2g2QUFzeGQ0a2p2SmlOLXhF?oc=5"
+      "date": "2026-12-05",
+      "text": "许南吉会见2026江西省医药产业创新发展大会重要嘉宾 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAweDRyaG1WQ0FCRjYxaENQLUdwNU9JTDhwZTZienhGdlVDUVh1bmptRV9LaGtSbktzam1GWVM3OV83WmZqTUVOd3ppUDJnTUFKTVNFamdWUGJIV3lPS0tsTQ?oc=5"
     },
     {
-      "date": "2026-12-04",
-      "text": "2026青年科学家论坛（南京）·生物医药主题会议举办 - 新华网江苏频道",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbmZDaHo1U1I2MzZ3ZGdDbnZMT1VWaml0UmlfbW9TZzNaU1g5MTMxZWpvMWp0MG9jU3hlY2VELXJzLWtWV0NLQms2a0RzR0xIQVRERXlNQXdITjZGUnBMdlZxRW8wajNOeFN3dmJ5UXhFYnps?oc=5"
+      "date": "2026-12-05",
+      "text": "禾元生物1类创新药奥福民120吨智能工厂投产 - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yenJTN0dXa2NoNWZxbmtBcTg5VHVhZlJ4djRBNTRFV2NDVmpQVjhPZjdkLVYyeUU4eXZDNC1PYjBKZjBXYTdId3dCYkZYTXVzYTRNekdDR1Zvb2dVMGlZRQ?oc=5"
     },
     {
-      "date": "2026-12-04",
-      "text": "当中国药企成为创新药商业化主力 - ByDrug",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hZE1xSHp6Q1F2YUJpQzc3ZE9IY2pnMXBnSzRaY3hHcXhnQmNLdTVvRFBMWnVwR2ZyYzU4aFVybUlybmVTa0t3RkFia2ZwTTktYURMUDBPVjRyTFdtOFctZ2pVN2Jra2U2VWtsT0s4Z1V1T1J2UTlkczF0U2hnZw?oc=5"
+      "date": "2026-12-05",
+      "text": "医药一哥大热分子，掉队了 - 中国医药创新促进会",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EZFkwT0pvZU5uX0ZiNEZsT2lkb3BBQ2JfdUw3SlpXaEhOSE9wUkVDUmxmbVk1bU51TUllaWljMFlZT0dta205aTN2dHJfX2p6eGlua1dMLWlwYXhFUkc1REsxS1VqNmFtZ1ZVVHJkT0dEREJaQUFHV0dn?oc=5"
     },
     {
-      "date": "2026-12-04",
-      "text": "国产首个Bcl-2抑制剂出海提速：亚盛医药利沙托克拉拿下‌欧美孤儿药双认定‌，AML全球III期完成入组 - 摩熵医药",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Td2toYW1fOXctVnRWZHE4Z2dzZGlYVlJ6dXFQMGcwdXZlbDFSZVZEclM2N2o4OEpmX0JxQ0JmaXhPdFNSTHlHeXg3NWVJRjlicFNZdzF2OGJsUQ?oc=5"
+      "date": "2026-12-05",
+      "text": "校企协同、产融共兴——我校承办2026生物医药创新与国际产融交流活动 - 天津科技大学",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wcjJiZU9qSGhhSjN4UUZMbzJ2bEdrNFlBcnlIdG5ZVHFvbnBIZlBtUW50OFZDalBhcWc4d0NlWlFWa3ZLRV8ySFdpZmNlRU5GOHBBTGRlNVZIbENTX3lEa2JSQlAzSG9zUlNpdkNZYWItcTVL?oc=5"
     },
     {
-      "date": "2026-12-04",
-      "text": "安庆医药高等专科学校第四届健康养老照护比赛圆满落幕 - 中国日报网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55bVpvTHlBY193SElfT25yNVREcmozM3FyOTdlU1Z6LV8tanhEZGRHdnVlbVRfajljV1BuTzRyd1Z5VHg4NEJ0ZWFPNEp5U3dfTXAzWmh4NWVCWVdRTE01SUIySTk0ZjRMalFIWlJkVEdQbTBaY1BiTzZXR28?oc=5"
+      "date": "2026-12-05",
+      "text": "AI+医药，“粤秀药洲”再升级！ - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWlNfcXNFbUtjNWJNNVhvQ3Npdk1MYldsQVpUUVdXS0M1Mkd2QndOZGtLcTlHbDdiVXZ2Wm0yakhIdmxLVWc1b0R6Z3h2X0N6NXlmTFVEYWh0SnRIMEVMMlJQYUhVOXlCc2VEUC02cVhxSVYxblRHcGNhblBuTktCV1RMaU0wWGpSVG9ZNC1UNA?oc=5"
     },
     {
-      "date": "2026-12-04",
-      "text": "齐鲁制药集团全国医药行业QC交流获佳绩 - 中国经营网",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ILUVEcVRqMzZNc1BLUWViSDVDaTN1NDN3aVV0a3JnWTZ0RnFxaXppRGdXTDl6cGlGY09aUHJOamVESnB0UHQxOHJDbV9EdENwTGNZblBXemM0ZnZSRmtUMEhGQmU?oc=5"
+      "date": "2026-12-05",
+      "text": "2026·第三届瑶医药科学与产业大会暨南宁盘王节即将启幕- 中国日报网 - China Daily",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mcUVOY3JLb2pQc1YyZDlNc21SaEljX0VDWjFicEFtWDdmZFhxTHFEVTY4LVZrY3dQV0dBUnB5VFJYRmxFNjNRMEJBRTdwenA3X1J2eDA0MXJwWGYxQ3lKaHhERW5OUEI5WDZ4YURDMVZwMkpkcUcxaXU2Y3M?oc=5"
     }
   ],
   "ai_analysis": "",

@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-04",
-  "copper": 5.6505,
-  "copper_chg": -0.5718810487418624,
-  "ma20": 5.7774,
-  "ma50": 6.2507,
-  "dxy": 104.92,
-  "vix": 21.09000015258789,
-  "tnx": 5.015999794006348,
-  "wti": 82.87,
-  "cu_oil_ratio": 150.32225546035957,
+  "date": "2026-12-05",
+  "copper": 5.578000068664551,
+  "copper_chg": -0.7119964691303493,
+  "ma20": 5.7371000289917,
+  "ma50": 6.2088400077819825,
+  "dxy": 104.95,
+  "vix": 21.670000076293945,
+  "tnx": 5.021999835968018,
+  "wti": 83.07,
+  "cu_oil_ratio": 148.03624065702712,
   "shfe_cu": 91540.0,
   "shfe_cu_date": "2026-12-04",
-  "shfe_lme_ratio": 1.021,
+  "shfe_lme_ratio": 1.034,
   "lme_stock": null,
   "lme_stock_date": null,
   "shfe_stock": 2020,
   "shfe_stock_chg": 0,
   "shfe_stock_date": "2026-12-04",
-  "lymy": 12.7,
-  "lymy_chg": 0.0,
-  "tl": 4.49,
-  "tl_chg": 0.0,
-  "jxt": 30.38,
-  "jxt_chg": 0.0,
-  "cper": 33.64,
-  "cper_chg": -0.36,
-  "copx": 63.67,
-  "copx_chg": -1.12,
+  "lymy": 12.25,
+  "lymy_chg": -3.54,
+  "tl": 4.31,
+  "tl_chg": -4.01,
+  "jxt": 28.96,
+  "jxt_chg": -4.67,
+  "cper": 33.55,
+  "cper_chg": -0.62,
+  "copx": 63.53,
+  "copx_chg": -1.34,
   "signals": [
     {
       "name": "铜价低于MA20",
       "dir": "bear",
-      "text": "$5.65 < MA20 $5.78"
+      "text": "$5.58 < MA20 $5.74"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 104.92 > 103，压制铜价"
+      "text": "DXY 104.95 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 21.1"
+      "text": "VIX 21.7"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 150.3，工业景气预期强"
+      "text": "铜油比 148.0，工业景气预期强"
     },
     {
       "name": "实际利率高企",
@@ -63,28 +63,28 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUEt6bG9RT2NWZWNMTjRibjA3eUV4VUV3aWJvSDlOTkRMZ2ZxQVNjOTJ4UVlRd1BNMi12Y01sS2F4T2gtTENrLUZRQS1wSDdkMzFaeVdiRGNJTXMySzhRRFMxOXVaM1lPLVFqY0lOb1FlUDhjY2tlNE01Y1RkeWtQMWFDVDlKdWJGNmRiODlkTWtvSHBBZ29lek1nZEFpNmd6c1M2SHlxVXdYR0k?oc=5"
     },
     {
+      "date": "2026-12-02",
+      "text": "Mexico wants lower US autos, metals tariffs, exemptions from future duties, envoy says",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTC1WM3dnR3AxY3FMQUM1bGw2WWd6T1ZrSFVvU041VjhRQWkzOGNFd1hOanhONDI5cXN4TlBwdmtYQmZKcmVWci1SaE5UYkVqYTk4SHhCSzBIM2ZnTHhJRFJoWDlBY2ZBclRIcnR3d2NUbXlLWVBTeDBjMEN0RWpwYU12Z0ZfbU5wQWZTLVljdWl4ak9DR3Y2Z0dEY21iX051RFVBRFdiLWl0c2ktbTQxQUdOLXBIcUJ1MEZ5MTYxZkp0MVlZbGFycw?oc=5"
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Opinion - Trump’s tariffs have a congressional Achilles’ heel",
+      "src": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeDVSMXdRZVphRWtQYkJmVGlwNTN6NF9pUldIVjZwTjB5RElxdzEtSl9zZFZNMU5heVU5N0dfZWVUX1d2THhtNXlidjVrR0dyOXdEWHh4RFFHcnlzcnNjRHhhM3JyR3NWbThnbW1FUmNLaFFsRFNyRTBWeTBMclpwMGlzM3IwMzlLSk9YZ2RSUkpSb25ZQ29BR2hhbGk1UEs1TUEyUEliYw?oc=5"
+    },
+    {
       "date": "2026-11-29",
       "text": "Weekly Market Kickoff",
       "src": "Topstep",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14anRoTmc3aHpaSHc5ekRmRjJXV1Z6WHlGRVh6UldpU01xRmZmOXFxakw0OEUxcGhZNFlEU1V1OS1pWlFXbkpmZXVXV2xscWIySEZxOFk1V2dQaEZfVlE4?oc=5"
     },
     {
-      "date": "2026-11-27",
-      "text": "Entrée, Mongolia target March 31 for Oyu Tolgoi deal",
-      "src": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWFKUU9vNzc0V2NCRGpYNGNiS0dwUmNYcG52Z1o4RkdZLS1tcm0yd1dsMnBlOWVPQURyMTJUX3VZeTdIWEVFZkdaRENjb2NFOHFwdHd3SlVKeFlOUFNYWkRyQVNLRmVOeUpXdVRSWnNlb0RobDNzSWM0dFpFRG1QSA?oc=5"
-    },
-    {
       "date": "2026-12-03",
       "text": "Tariffs bite into BRP profits by tens of millions of dollars",
       "src": "The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYi12Z1JydWVmT2NVcG5fNEFaNWJGVlo5SVdNLXF3YzM0Z0RYdW43UFQxbkhzdVBzMDFpOTROeWEwVnRZbWFERlp4dXN0ODFTLXUzV1dTM0dYb1F4ZHV2Q3lmU2hkS2s0X3FiMGpSUy1GdlEwbV9tTlVUNXYtWDE2WTQzTmtZdzRYbTBOd1ZMT3lGTlF5RnJtaE1KNENGWjN0S0QwYjU5Znc?oc=5"
-    },
-    {
-      "date": "2026-11-27",
-      "text": "Section 232 Steel Tariffs Moved Mexico’s US Orders to Asia",
-      "src": "Discovery Alert",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmYtV091QlNwVGZVNWVKY19hVmxpRm44R0RQbU0xOXlSX0M2dzFXM09BTVczdEVIX1dwck45Q1NYYkRVMWRwWmxoQnZ1czFoTmtybWlJeVJmQ3hXSjRDclctSjJ5NHZ2RW5RSUZ0NFU2Mkt2Wi1zUEs1ZzlsLUdDcFVrNW8zT19TMHVwQ1RVWUJYelJCSWc?oc=5"
     },
     {
       "date": "2026-12-03",
@@ -95,5 +95,5 @@
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-04"
+  "ai_date": "2026-12-05"
 }
