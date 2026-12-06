@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-05",
-  "copper": 5.578000068664551,
-  "copper_chg": -0.7119964691303493,
-  "ma20": 5.7371000289917,
-  "ma50": 6.2088400077819825,
-  "dxy": 104.95,
+  "date": "2026-12-06",
+  "copper": 5.6554999351501465,
+  "copper_chg": 0.667495628851289,
+  "ma20": 5.740975022315979,
+  "ma50": 6.2103900051116945,
+  "dxy": 104.9000015258789,
   "vix": 21.670000076293945,
   "tnx": 5.021999835968018,
-  "wti": 83.07,
-  "cu_oil_ratio": 148.03624065702712,
+  "wti": 83.1500015258789,
+  "cu_oil_ratio": 149.9486234302739,
   "shfe_cu": 91540.0,
   "shfe_cu_date": "2026-12-04",
-  "shfe_lme_ratio": 1.034,
+  "shfe_lme_ratio": 1.02,
   "lme_stock": null,
   "lme_stock_date": null,
   "shfe_stock": 2020,
@@ -31,12 +31,12 @@
     {
       "name": "铜价低于MA20",
       "dir": "bear",
-      "text": "$5.58 < MA20 $5.74"
+      "text": "$5.66 < MA20 $5.74"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 104.95 > 103，压制铜价"
+      "text": "DXY 104.90 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
@@ -46,7 +46,7 @@
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 148.0，工业景气预期强"
+      "text": "铜油比 149.9，工业景气预期强"
     },
     {
       "name": "实际利率高企",
@@ -75,12 +75,6 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeDVSMXdRZVphRWtQYkJmVGlwNTN6NF9pUldIVjZwTjB5RElxdzEtSl9zZFZNMU5heVU5N0dfZWVUX1d2THhtNXlidjVrR0dyOXdEWHh4RFFHcnlzcnNjRHhhM3JyR3NWbThnbW1FUmNLaFFsRFNyRTBWeTBMclpwMGlzM3IwMzlLSk9YZ2RSUkpSb25ZQ29BR2hhbGk1UEs1TUEyUEliYw?oc=5"
     },
     {
-      "date": "2026-11-29",
-      "text": "Weekly Market Kickoff",
-      "src": "Topstep",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14anRoTmc3aHpaSHc5ekRmRjJXV1Z6WHlGRVh6UldpU01xRmZmOXFxakw0OEUxcGhZNFlEU1V1OS1pWlFXbkpmZXVXV2xscWIySEZxOFk1V2dQaEZfVlE4?oc=5"
-    },
-    {
       "date": "2026-12-03",
       "text": "Tariffs bite into BRP profits by tens of millions of dollars",
       "src": "The Globe and Mail",
@@ -91,9 +85,15 @@
       "text": "BRP Inc. Reports Q3 Fiscal 2027 Results: Revenue Rises 9.8% but Tariffs Weigh on Profit",
       "src": "kalkine.ca",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUXBKN0QwNU1qcDNkNGQ1YTVYdWlmZ1dvU2NWTEp2NVh0endieVR6R2toQnY1Q09MNm5rNF80Zmxqdm5rMHhaS3k1ajlsblZDT1JmcElSNkViVVk2SnlDTWtXNS1Oc29rQ0pRZ2VkN1A0NTNHenNlN0k0M2xTWExXUE1VYTlSQmNOZk5UZUl4SGdnMTRPWkgyRnZ1WXJWdW1jaXFqby1NVjE0OGsyUHk0MjVyTjZ6VTlfN3V4Y1hB?oc=5"
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Mexico eyes interim trade deal with US by mid-December. What does Trump want?",
+      "src": "Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmNhNEZvQURMaXlNUms3RlVTZUNmaHVza04xOWhmM3RMWlNmc05RUi13WGFrcVZldWRUNEhZTjR1UG1tZXhvSkJ2OFNYcDdGWnQ4VlVER3ZDYjFZSU9CTE1VTmR5RjFSNXBXWVJTM0xnaTBMYkl6bEZWQXFZOF9YQUlmNVV1dHFkUjdrUm40b3RHM2lWU3BqNmZRcGtFSGpPc3RfM9IBqgFBVV95cUxOZ1p0TGFaR0djM2QtQUV6Qm9uQWNucHNYNHZ6RzdRMVduczQ3VDlXNVRma2x1YjQzWTRLMHc3Xzk3X2IyWEFfNGZPamxqMkQ0ZHZhY3lsYXJSNVN4bXg2V3dXNHFFWjd5dXZfUEN4Rm42VkN2RXRZNU5NQ2NRNEtHLTZrcTNWc1RKWUhnc2tOdUF4cHA3emxyejZrc21SeXpxcVgzY1QwSmNBdw?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-05"
+  "ai_date": "2026-12-06"
 }
