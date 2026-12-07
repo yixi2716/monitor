@@ -1,36 +1,48 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "monthly_upfront": [
   {
    "month": "2026-09",
    "total_usd": 11.1,
    "count": 3
+  },
+  {
+   "month": "2026-12",
+   "total_usd": 91.0,
+   "count": 1
   }
  ],
  "nmpa": {
   "months": [
    {
     "month": "2026-10",
-    "count": 10,
+    "count": 9,
     "manual": false,
-    "auto_clues": 10
+    "auto_clues": 9
    },
    {
     "month": "2026-11",
-    "count": 27,
+    "count": 28,
     "manual": false,
-    "auto_clues": 27
+    "auto_clues": 28
    },
    {
     "month": "2026-12",
-    "count": 14,
+    "count": 13,
     "manual": false,
-    "auto_clues": 14
+    "auto_clues": 13
    }
   ],
   "note": "count 为手工维护的官方计数(config/bd_manual.json)；无手工值时为近60天获批新闻线索数(高估情绪、非官方口径)"
  },
  "deals": [
+  {
+   "date": "2026-12-07",
+   "month": "2026-12",
+   "title": "创新药出海首付款合计约91亿美元，南方基金旗下港股通创新药ETF南方（159297）累计成交1.87亿元 - 财联社",
+   "amount_usd": 91.0,
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsLUpBZHQxWnU2V21rRjZqcWpiSkdCUXNOSFFDOFRjdTZsUDRxNEI3SHJDalhMSVBybWxLZmpNekM4cVNRR3JGQQ?oc=5"
+  },
   {
    "date": "2026-09-29",
    "month": "2026-09",

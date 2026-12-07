@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-06",
-  "copper": 5.6554999351501465,
-  "copper_chg": 0.667495628851289,
-  "ma20": 5.740975022315979,
-  "ma50": 6.2103900051116945,
-  "dxy": 104.9000015258789,
-  "vix": 21.670000076293945,
-  "tnx": 5.021999835968018,
-  "wti": 83.1500015258789,
-  "cu_oil_ratio": 149.9486234302739,
-  "shfe_cu": 91540.0,
-  "shfe_cu_date": "2026-12-04",
-  "shfe_lme_ratio": 1.02,
+  "date": "2026-12-07",
+  "copper": 5.573,
+  "copper_chg": -0.06276338204966869,
+  "ma20": 5.70355,
+  "ma50": 6.208880000000001,
+  "dxy": 104.66,
+  "vix": 23.260000228881836,
+  "tnx": 5.004000186920166,
+  "wti": 81.22,
+  "cu_oil_ratio": 151.2724360994829,
+  "shfe_cu": 93580.0,
+  "shfe_cu_date": "2026-12-07",
+  "shfe_lme_ratio": 1.058,
   "lme_stock": null,
   "lme_stock_date": null,
-  "shfe_stock": 2020,
-  "shfe_stock_chg": 0,
-  "shfe_stock_date": "2026-12-04",
-  "lymy": 12.25,
-  "lymy_chg": -3.54,
-  "tl": 4.31,
-  "tl_chg": -4.01,
-  "jxt": 28.96,
-  "jxt_chg": -4.67,
-  "cper": 33.55,
-  "cper_chg": -0.62,
-  "copx": 63.53,
-  "copx_chg": -1.34,
+  "shfe_stock": 2120,
+  "shfe_stock_chg": 100,
+  "shfe_stock_date": "2026-12-07",
+  "lymy": 12.21,
+  "lymy_chg": 0.0,
+  "tl": 4.33,
+  "tl_chg": 0.0,
+  "jxt": 28.94,
+  "jxt_chg": 0.0,
+  "cper": 33.09,
+  "cper_chg": 0.0,
+  "copx": 63.01,
+  "copx_chg": 0.0,
   "signals": [
     {
       "name": "铜价低于MA20",
       "dir": "bear",
-      "text": "$5.66 < MA20 $5.74"
+      "text": "$5.57 < MA20 $5.70"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 104.90 > 103，压制铜价"
+      "text": "DXY 104.66 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 21.7"
+      "text": "VIX 23.3"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 149.9，工业景气预期强"
+      "text": "铜油比 151.3，工业景气预期强"
     },
     {
       "name": "实际利率高企",
       "dir": "bear",
-      "text": "10Y 5.02%，压制金属估值"
+      "text": "10Y 5.00%，压制金属估值"
     }
   ],
   "score": -2,
@@ -63,16 +63,22 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUEt6bG9RT2NWZWNMTjRibjA3eUV4VUV3aWJvSDlOTkRMZ2ZxQVNjOTJ4UVlRd1BNMi12Y01sS2F4T2gtTENrLUZRQS1wSDdkMzFaeVdiRGNJTXMySzhRRFMxOXVaM1lPLVFqY0lOb1FlUDhjY2tlNE01Y1RkeWtQMWFDVDlKdWJGNmRiODlkTWtvSHBBZ29lek1nZEFpNmd6c1M2SHlxVXdYR0k?oc=5"
     },
     {
-      "date": "2026-12-02",
-      "text": "Mexico wants lower US autos, metals tariffs, exemptions from future duties, envoy says",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTC1WM3dnR3AxY3FMQUM1bGw2WWd6T1ZrSFVvU041VjhRQWkzOGNFd1hOanhONDI5cXN4TlBwdmtYQmZKcmVWci1SaE5UYkVqYTk4SHhCSzBIM2ZnTHhJRFJoWDlBY2ZBclRIcnR3d2NUbXlLWVBTeDBjMEN0RWpwYU12Z0ZfbU5wQWZTLVljdWl4ak9DR3Y2Z0dEY21iX051RFVBRFdiLWl0c2ktbTQxQUdOLXBIcUJ1MEZ5MTYxZkp0MVlZbGFycw?oc=5"
+      "date": "2026-12-04",
+      "text": "Top 5 Silver News Stories of 2026",
+      "src": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KWVZzZ0M5ellzeG9HaGlyTzlWTVdWMWtCLVRwcl83TVR6Ml9HTjVfeEl3U1NMamVYanpUenJHSEVBQUtKdXFaX1F2eWw2dXVPTmFjMEhZT04tQmI4blA0ejdhdjA2dGVBWWFLTTdrVQ?oc=5"
     },
     {
-      "date": "2026-12-04",
-      "text": "Opinion - Trump’s tariffs have a congressional Achilles’ heel",
-      "src": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeDVSMXdRZVphRWtQYkJmVGlwNTN6NF9pUldIVjZwTjB5RElxdzEtSl9zZFZNMU5heVU5N0dfZWVUX1d2THhtNXlidjVrR0dyOXdEWHh4RFFHcnlzcnNjRHhhM3JyR3NWbThnbW1FUmNLaFFsRFNyRTBWeTBMclpwMGlzM3IwMzlLSk9YZ2RSUkpSb25ZQ29BR2hhbGk1UEs1TUEyUEliYw?oc=5"
+      "date": "2026-12-07",
+      "text": "China’s minerals grip looks hard to break in 2027",
+      "src": "The Northern Miner",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNU5ubDBXWTV5Y1NhRGloWjBlQ0t5R0Q1cktxUzhFR1l5Y3pWSWhReXJZdFBfZWJReFAtV2JtdHh6c3VMNFFvNWIxdEtlX0RtaDdJRFlUU1BoNUgzZE81R0V0SDFYSEhIUnlQTzZDWmloaUNZR1pKWU5MNmNSLUs0d3RRVk40WGxSUmxaaS1VNnN5Tmh6ME83bGZfYm9ERDV3WFY4dklWSnhCR1F5dmFN?oc=5"
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Mexico wants lower U.S. autos, metals tariffs, exemptions from future duties, envoy says",
+      "src": "CTV News",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWU5Lb3BtUVp3M3hpSVhka0tfYmNUQ3hnalV4eVJRWk83TXItR3loaENXS2YwVVZIQ2ZFbHBwR3g3TWtkNWRuVnV4N2tSeVVrS3RjbGg5VkNBblFOaDZTRXZLbUVkMmdkcldwZnptcXdDODQ3VXl0eGN5VHlNSm9kX09UODRJaDc1WWc3WTFIeC1yRTl3R3JsMEgzV1NEWFpOaTVMdEZ0clJiZi1JaWtOMFpBbHM4NDlYNDFTYjM3TEtlMmdqS0hRU3FuVjJpZ3Qwcnc?oc=5"
     },
     {
       "date": "2026-12-03",
@@ -85,15 +91,9 @@
       "text": "BRP Inc. Reports Q3 Fiscal 2027 Results: Revenue Rises 9.8% but Tariffs Weigh on Profit",
       "src": "kalkine.ca",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUXBKN0QwNU1qcDNkNGQ1YTVYdWlmZ1dvU2NWTEp2NVh0endieVR6R2toQnY1Q09MNm5rNF80Zmxqdm5rMHhaS3k1ajlsblZDT1JmcElSNkViVVk2SnlDTWtXNS1Oc29rQ0pRZ2VkN1A0NTNHenNlN0k0M2xTWExXUE1VYTlSQmNOZk5UZUl4SGdnMTRPWkgyRnZ1WXJWdW1jaXFqby1NVjE0OGsyUHk0MjVyTjZ6VTlfN3V4Y1hB?oc=5"
-    },
-    {
-      "date": "2026-12-03",
-      "text": "Mexico eyes interim trade deal with US by mid-December. What does Trump want?",
-      "src": "Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmNhNEZvQURMaXlNUms3RlVTZUNmaHVza04xOWhmM3RMWlNmc05RUi13WGFrcVZldWRUNEhZTjR1UG1tZXhvSkJ2OFNYcDdGWnQ4VlVER3ZDYjFZSU9CTE1VTmR5RjFSNXBXWVJTM0xnaTBMYkl6bEZWQXFZOF9YQUlmNVV1dHFkUjdrUm40b3RHM2lWU3BqNmZRcGtFSGpPc3RfM9IBqgFBVV95cUxOZ1p0TGFaR0djM2QtQUV6Qm9uQWNucHNYNHZ6RzdRMVduczQ3VDlXNVRma2x1YjQzWTRLMHc3Xzk3X2IyWEFfNGZPamxqMkQ0ZHZhY3lsYXJSNVN4bXg2V3dXNHFFWjd5dXZfUEN4Rm42VkN2RXRZNU5NQ2NRNEtHLTZrcTNWc1RKWUhnc2tOdUF4cHA3emxyejZrc21SeXpxcVgzY1QwSmNBdw?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-06"
+  "ai_date": "2026-12-07"
 }
