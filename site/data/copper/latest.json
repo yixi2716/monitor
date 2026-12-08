@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-07",
-  "copper": 5.573,
-  "copper_chg": -0.06276338204966869,
-  "ma20": 5.70355,
-  "ma50": 6.208880000000001,
-  "dxy": 104.66,
-  "vix": 23.260000228881836,
+  "date": "2026-12-08",
+  "copper": 5.618,
+  "copper_chg": 0.7441943871604018,
+  "ma20": 5.7058,
+  "ma50": 6.20978,
+  "dxy": 104.72100067138672,
+  "vix": 22.399999618530273,
   "tnx": 5.004000186920166,
-  "wti": 81.22,
-  "cu_oil_ratio": 151.2724360994829,
-  "shfe_cu": 93580.0,
-  "shfe_cu_date": "2026-12-07",
-  "shfe_lme_ratio": 1.058,
+  "wti": 82.2,
+  "cu_oil_ratio": 150.67585352798054,
+  "shfe_cu": 94220.0,
+  "shfe_cu_date": "2026-12-08",
+  "shfe_lme_ratio": 1.057,
   "lme_stock": null,
   "lme_stock_date": null,
-  "shfe_stock": 2120,
-  "shfe_stock_chg": 100,
-  "shfe_stock_date": "2026-12-07",
-  "lymy": 12.21,
-  "lymy_chg": 0.0,
-  "tl": 4.33,
-  "tl_chg": 0.0,
-  "jxt": 28.94,
-  "jxt_chg": 0.0,
+  "shfe_stock": 1872,
+  "shfe_stock_chg": -248,
+  "shfe_stock_date": "2026-12-08",
+  "lymy": 12.61,
+  "lymy_chg": 3.28,
+  "tl": 4.48,
+  "tl_chg": 3.46,
+  "jxt": 30.1,
+  "jxt_chg": 4.01,
   "cper": 33.09,
   "cper_chg": 0.0,
   "copx": 63.01,
@@ -31,22 +31,22 @@
     {
       "name": "铜价低于MA20",
       "dir": "bear",
-      "text": "$5.57 < MA20 $5.70"
+      "text": "$5.62 < MA20 $5.71"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 104.66 > 103，压制铜价"
+      "text": "DXY 104.72 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 23.3"
+      "text": "VIX 22.4"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 151.3，工业景气预期强"
+      "text": "铜油比 150.7，工业景气预期强"
     },
     {
       "name": "实际利率高企",
@@ -95,5 +95,5 @@
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-07"
+  "ai_date": "2026-12-08"
 }

@@ -203,5 +203,10 @@
     "date": "2026-12-07",
     "pb_ratio": 0.1333,
     "turnover_ratio": 0.754
+  },
+  {
+    "date": "2026-12-08",
+    "pb_ratio": 0.1333,
+    "turnover_ratio": 0.706
   }
 ]

@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-07",
-  "hs300": 3994.11,
-  "hs300_chg": -0.29,
-  "med_etf": 0.384,
-  "med_etf_chg": 1.3,
-  "inn_etf": 0.785,
-  "inn_etf_chg": 0.51,
-  "cxo_etf": 0.328,
-  "cxo_etf_chg": 1.52,
-  "tcm_etf": 0.875,
-  "tcm_etf_chg": 1.6,
-  "meddev_etf": 0.418,
-  "meddev_etf_chg": 0.96,
-  "vaccine_etf": 1.81,
-  "vaccine_etf_chg": -0.67,
-  "hsi_health": 22272.52,
-  "hsi_health_chg": 0.0,
-  "hs_inn_etf": 1.22,
-  "hs_inn_etf_chg": 1.15,
+  "date": "2026-12-08",
+  "hs300": 4013.84,
+  "hs300_chg": 0.49,
+  "med_etf": 0.393,
+  "med_etf_chg": 2.34,
+  "inn_etf": 0.803,
+  "inn_etf_chg": 2.29,
+  "cxo_etf": 0.337,
+  "cxo_etf_chg": 2.74,
+  "tcm_etf": 0.902,
+  "tcm_etf_chg": 3.09,
+  "meddev_etf": 0.428,
+  "meddev_etf_chg": 2.39,
+  "vaccine_etf": 1.831,
+  "vaccine_etf_chg": 1.17,
+  "hsi_health": 22552.78,
+  "hsi_health_chg": 0.9,
+  "hs_inn_etf": 1.258,
+  "hs_inn_etf_chg": 3.11,
   "tnx": 5.0,
-  "usdcny": 6.6656,
-  "excess": 1.59,
+  "usdcny": 6.6723,
+  "excess": 1.85,
   "north_money": 224911.27,
   "north_date": "20261207",
   "news": [
     {
-      "date": "2026-12-07",
-      "text": "生物学院师生赴北京亦庄国际医药创新公园开展访企拓岗专项行动 - 中国农业大学新闻网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rWDJsQ0kxV1VzZVMxd1d0OFUxYXJJNll0V2V0cl84Q3NQQjF1Q0tXYk1JZkNUZkExRmRjbXU2UWpFT3h0Qk5EQ3BERGlXUW9laWFWVzY0RGFQWjhMVU16LWFrTjZ2Tk1iVU1sbV9NWDN3dDQ?oc=5"
+      "date": "2026-12-08",
+      "text": "从十年磨一药到AI加速度，创新药迎来价值重估？ - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CMzhvblFwYjYtZzRNRU9TV2NyVU1iNGg4aHp5N2FvUE5yRDlSQ29veUJPYXk0MTl1QTF0cnhRNThXU3A3MlJmTElLNHVEU1NLWFdDRk5HSHJLSXlycUtPcA?oc=5"
     },
     {
-      "date": "2026-12-07",
-      "text": "多地生物类似药集采开始报量，允许自主选择厂牌 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wdzhkNm54bGpTV3VnZWNoLUlWZDhnSk0wQk0xOVA1SWJuOU1mYlh0NGVjX1VFcmFYeHZtSWN5MFBwTFI1OVZia2tiTHhaYUZ5bVpObHVZTVVvd1VvS0Nlbw?oc=5"
+      "date": "2026-12-08",
+      "text": "真实世界医保综合价值评价试点稳步推进 - 深圳政府在线",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkMWJSR2pobTgxME5aMWRtS29NNVhXNm02VEQ0Mm9KMmJrUko1SUhoajVUMjQ4czJvNGhrcXNlWjJtOXExOHZfVC1id0x4NkVtR0l3NHFlckhSZlRnWUhWemdtQ3VNTEJVa0liWHdOMkJXbmxoLXpj?oc=5"
     },
     {
-      "date": "2026-12-07",
-      "text": "《深圳市医疗保障局支持医药产业高质量发展若干措施》政策解读 - 深圳市医疗保障局",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hcFIzanlFbHZ0Sl9VUkJxU2FqcGhKRzd5bi1UeHhHbEpQQ1JSSnlTUVp4b2czcmJsV2FYUno2V1ctc19Iel9FbkZncmJoUkF1WGlYMzFjWjBVZVBFYlg2NmdpaFlhdURDNGZ2NWlRWFd1U2FXZk1z?oc=5"
+      "date": "2026-12-08",
+      "text": "对话健康中国 | 宁夏医科大学总医院院长卜阳：以DIP精细化管理撬动创新药高质量可及 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN08xc2czeGtteUd0VzhIeENnWXRzZG9DUGZpeXA4TGFFaTJ1THVsaFZxcWhjTEVlMFhYajhvdjhfcGZVV0N4QkM5M3RabVU3MDV3a1FEQ3kzallNYi1UT3lsWU9SS3FaMU5iM1dJaEowdTVoU3U5Q1NGaFpJVVhOYw?oc=5"
     },
     {
-      "date": "2026-12-07",
-      "text": "让创新药开得出用得上 “医药保学面对面”走进陕西 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOW1KVWxvSGJ3UmZZOVFaRUVuYl9abTlBOE51SDZLM2wzX3lVYWM2T2EybGJqWXJ6TzdqOEJ3eDBoajFIMkFWWGhjV1E1R01oZHh0c0xTLWxYeEFlU21mcDdNeTVmT1lOenBEeEF3YnFmMUJ5SjcwVGZQdDRCSlFZcmFB?oc=5"
+      "date": "2026-12-08",
+      "text": "12:49:41【创新药板块早盘再度活跃，港股通创新药ETF易方达（159316）标的指数半日涨2%】 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9rMmxkcFdSUjNBRmF4Si1aS0Z2bXNWSF9Sc3JBMldtei1IMWdQTG1tUVo5dy1hTVRwWVhwS2dEdkhpcnJkQTZBaA?oc=5"
     },
     {
-      "date": "2026-12-07",
-      "text": "到泰州 泰周到 医药高新区（高港区）：优化口岸服务 外贸增速领跑全市 - 泰州市人民政府",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGt0dk8zc0VCSFZBMi1IWXBnTzhKcW0tZ1k2RDNuU3Fwd2x3Yi1meEZyNVVEZjVXTnlPYmhlckh0Q1MzUGdYUzdlMVRRTDNzenFuSEFYNE9LUmo0OHhwamhGNmNrZm05aUdad2paOTFnVVRBNFNnNG4xYjF3eU0yWUdSdkVmSzV0bjh1Y2liNA?oc=5"
+      "date": "2026-12-08",
+      "text": "从健康科普到ESG标杆：天士力书写医药企业的“责任答卷” - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Oc19ONjB4VzFpVl9YMFY5Rm8xeWJ1T3dTcngtcUNILWYyZkpUSE5nV2tXS1ZxM1VINlN3QXNVa1lQRHdEVEY1TUZyTEVtM2VBRXVlS1hDYUdONmxpVDlXYkwwd2Z4cXBUZjZRdWpZVQ?oc=5"
     },
     {
-      "date": "2026-12-07",
-      "text": "人福医药继续“瘦身”，拟出售湖北人福100%股权丨健闻 - 新京报",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90OE5PVXg1UjhKNkVuSGNONUtkMXpQWkVfTS1pTHZ5TmZkUkljenE3QXowc25jTHF1TG1nNWpwR3BrSHktcmR5SGFuNXFKeEh0TkpuempxeWZiMnliNXlxUmJEQlQ?oc=5"
+      "date": "2026-12-08",
+      "text": "青海集采药品耗材品种数居全国第一 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50LUJ0UHZoQXh1TlNnQUNGZHhDUkItQ1pxbm1ES1d2VjdmM21pRWFTcXdTaWU2VFE0SVZueFFuN1ZhRVppUWtWcmh3ZEhxY1BvN3psR1I3eHZCN2tKQ0dZSEF4SU5QdHlpdTIyTTRR?oc=5"
     },
     {
-      "date": "2026-12-07",
-      "text": "贺信|中国药促会致贺香港CMPR成立 携手推进医药创新国际化 - 中国医药创新促进会",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxbDAybFNhQV9hQmtOYUkzeFhRUGNPNGMwQ196VVlSR3hqV2R5TXItam1MQ1N2ODhueWlQbTZVaGNtelVNb0F6NkRqSlF1U0h3Nnk3aUpLRm9scjUzMWdfeWo2bjljc04zUlgwM2c3NDJUc29nOTBjSXlR?oc=5"
+      "date": "2026-12-08",
+      "text": "欧盟医药监管迎来重大改革，全球创新药研发与上市规则将发生变化！ - ByDrug",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pS3paTXk5TXJCWUNkZTFhbWplY1NpcVNSWlU2Wm1mN2JubzZBbDFyUGtoRXJFNUVXVFJlemJiUzRGS045N0NIazRDaXZ1RkF1SFRlcU5pcG9VLXJlemN4ME9VM3BTT3hwMXRYQkVqQnM4a1BpUVRQR0czdXd3UQ?oc=5"
     },
     {
-      "date": "2026-12-07",
-      "text": "南北药工齐聚太原 中医药非遗技艺集中亮相 - 央广网",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OX28yNXVCREpoeEprcEplVXA4M1B4WWVYZHZITHBRdkxFdWNUc3g1YTRQa3EtVEtIUXFRSC1ON09sRnc3WEk2bmR3RDd3VktnWFhVZ3VuUm1IeG9GQXBtM0Ezei02MHo3c2E4Mg?oc=5"
+      "date": "2026-12-08",
+      "text": "创新药概念表现活跃 哈药股份涨停 - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51THoyQkZpN1N1Y0g4bXR4Q3JrWnNxN2dMdjY1WW1OZFlVY0d3UHFGN3ZNN2ljRmNpTlgyRGtHaG9fTHJ2alhSa2hlOHRVZWVOaS0xaGR6cGp2ZlZySDBtNQ?oc=5"
     }
   ],
   "ai_analysis": "",

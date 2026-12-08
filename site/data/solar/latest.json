@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-07",
-  "hs300": 3994.11,
-  "hs300_chg": -0.29,
-  "solar_etf": 0.639,
-  "solar_etf_chg": -1.08,
-  "newenergy_etf": 1.805,
-  "newenergy_etf_chg": -0.93,
-  "storage_etf": 1.294,
-  "storage_etf_chg": -1.3,
+  "date": "2026-12-08",
+  "hs300": 4013.84,
+  "hs300_chg": 0.49,
+  "solar_etf": 0.651,
+  "solar_etf_chg": 1.88,
+  "newenergy_etf": 1.831,
+  "newenergy_etf_chg": 1.44,
+  "storage_etf": 1.306,
+  "storage_etf_chg": 0.93,
   "tnx": 5.0,
-  "usdcny": 6.6656,
-  "excess": -0.79,
-  "dd_from_high": 0.4598,
+  "usdcny": 6.6724,
+  "excess": 1.39,
+  "dd_from_high": 0.4497,
   "pb_ratio": 0.1333,
-  "turnover_ratio": 0.754,
+  "turnover_ratio": 0.706,
   "stocks": {
     "tongwei": {
       "close": null,
@@ -46,9 +46,34 @@
   },
   "news": [
     {
+      "date": "2026-12-08",
+      "text": "光伏板一眼望不到边，老油田“采”出新能源 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3bm1rTXUxT0VYY0tVcVpTWWM5bFdqMk9UXzIxbFJ1c3dRX2VITmdSTGtJMmZwSHl2ZzQ2c3NkakRab2pMWThxdm9YUlhiMHlqRXhiS0pjM0hFWTJnSmd6Qi1IdXYwRGRYUGJraDVsaXY?oc=5"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "创维真组件，天生多发电 | 山东济南户用分布式项目发电实证对比 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yQkQ1Y0N3ck5hRWZ1QVZQSnEwUEpLRU0wNk1YVUcxRnN3ejdUaVF6MTBKUjVHOWVGc0RJdF8weDhfRmxXX01fNC1tWktxMDNuNFNqS3czQ2c0V0JR?oc=5"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "中国科研团队研发新型光伏材料 能穿身上还能弱光发电 - 中新网福建",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0SHpYT2dRTzZCWnRncmdhQjFNWEh3TEJnUV9mT3ZYaHM2Z01raE9FS1JmWkFTQnU2OVdnWHJnRFNtNFpIcVpRVEd0UXR2WExmbGZjYWpKNG9OQW82NU5VMXoxWmF5NktCRWFiVFdaeEk?oc=5"
+    },
+    {
       "date": "2026-12-07",
       "text": "银邦股份：拟7604.68万元转让银邦光伏100%股权及债权 - 东方财富网",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiUW1SMWVGdFo0bUNSSzB4YlVvdk50aUMydldFaUVibFlUQW02Qkt2ZndWYVZwWVNnTU9SdU8zMmxhS0pROHhXZVJZeGxzYWwzYXFJelR5alFaYWZxWThubnhXeU41QQ?oc=5"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "电力保供有“新意” 百姓生活添“暖意” - 中国金融信息网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmTGlWNVVUTEpzNUpOdWp2cERacUFOYllJZUp3RzJ2OEg2QXdWbjh3WlZiNURXREJqLWd4eWFkS2hTbm5qV28yb0czRUxydk5FWFkzY0pjb1dDYVdBbDRqYjhKWC0tM3Q3a2R1VExOenVmUQ?oc=5"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "光伏组件5.2GW集采结果公示 三峡集团2027年第一批次正泰新能TCL中环天合光能中标 - www.gessey.com",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1UF8waWxXT1ZJUEVXOTR2czRqY3R3N25laE4zZTNrTmRQZTZBRGpIWXltQVQ5ZU9xSGRKaUpUaVZkSWpIbXlJWFRJSDlwUTA?oc=5"
     },
     {
       "date": "2026-12-07",
@@ -56,34 +81,9 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FT2FPT242dlBudUR6Z1Z1TVRxMERyUkhUUk5MTlFUektfZ0NYX2h5NHdsSzdyQVNBZDZkemRMNEFsZExMbU0yNTJwRndQdDhSNkFZVy0tdHRucC1NbnpR?oc=5"
     },
     {
-      "date": "2026-12-07",
-      "text": "云南公司新莲光伏项目全容量并网 - 国家能源集团",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY2pJNjVteF9mcnktZTJEenV3ZUM3blIyTEFWOTB0ei05YWlZRU5icFlURENuMlduaXp1OTBNaGhnUWw3cTlSWE5LQVBfSEZseDk3QjV3bExsUW5oU25YeUt1dnBQRmIzZlA0ZmdCb19oa0xtZVZubVFQakxwZXdvNDhqX00wWWdCcnltcXVn?oc=5"
-    },
-    {
-      "date": "2026-12-07",
-      "text": "华润入局，拟并购4.8GW光伏制造项目！ - 同花顺",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YWHRZV1dheWZyeGhydlptbnVwOHp6WUR2M2NLb3VJUmFtaTV4VXhBR285a1d2WVNWNnZockhUb3UzaTREWkdLTkplYlI2X0l6Y1F4MXViRVpVVGVNY0YxbQ?oc=5"
-    },
-    {
-      "date": "2026-12-07",
-      "text": "晋北基地云冈光伏项目完成首台箱变钢平台安装验收 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NYTZjekQxbk9oT3FvVTM5b0dSQ3I1Um4wNWpqVWhsdzlWR01wX21peWxYYzZJRS1jbXpObm5JcE1UTzd1dU54SG9lMzIxV2tWYkdkTFp1WlJNRkFz?oc=5"
-    },
-    {
-      "date": "2026-12-07",
-      "text": "越南目标：到2027年底新增屋顶光伏5.6吉瓦 - pv magazine China",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPUVYtTnlMUUx2ZV8wV1hLT0h1cjQ3MHB5aVNpYm9nanNFN3ZaWDd5SXRvR1BKTzlTZFlkREZod2JRMkdKWGY1ME9hN2c3YU1rd2dhX1dKaVI3NXM1cU5GZHExS3YyWElnYkVtZHNGM2lqZkppV3MzSUl3eUdIcG13Rm9MVDljR2x1bnE0WTJ6cEtLX2hFekxZZGIzRmRUZ2h2YmloVnVQdjc2UmVnRzZoUm9FTlNGa3BUbFlMUS1QeHRLQ3RuX2FkaTk3V3JETXR6dHU1X2VqMjgxTVgtczlqRTRxVmN5MG5PekhKUFdxeWt5UG0xSUFQVzJhc2tLeE00QXlVY1VTT2psYk14dTNjdDlnSlM2Y19JOEdBVUkxNDh2SWs?oc=5"
-    },
-    {
-      "date": "2026-12-07",
-      "text": "中国科研团队研发新型光伏材料 能穿身上还能弱光发电 - 中新经纬",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UZThhdDhPODlNTmwzcFBsaUhCTURjbEhkbS1hSFpIMG01NTJpaVQ1RzREdU9PZ2hXdXBPTXlUc251NHpXUC11ckNGU2FtUDZIWmx2bmFySVF2SWRiand2QXhxbl8?oc=5"
-    },
-    {
-      "date": "2026-12-07",
-      "text": "问题组件难追溯？5分钟内，铠铂一体化追溯平台锁定根因 - 世纪新能源网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrNUV6alJnQnlOdzdRSi1yLUlOZ0pBVHBudi05bVEzREZwRUVxbmhyaU5TSFdxNWYwQTNKZ2NQY3NEaVNtN19qZHNPTzRSVmlIT3NEaA?oc=5"
+      "date": "2026-12-08",
+      "text": "中国五家光伏企业将钙钛矿太阳能电池送入近地轨道开展在轨测试 - 凤凰网科技",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41ZGhEREJnakExY3V4dWlLRWJOalkyT1hrNWZscGhVX1Rma2JsVTlRNTQ4Vmk4WUhUaWtkZmk0ckxyMWZqZEpXYUNuSE0?oc=5"
     }
   ],
   "ai_analysis": "",
