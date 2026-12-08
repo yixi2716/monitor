@@ -9,7 +9,7 @@
   "storage_etf": 1.306,
   "storage_etf_chg": 0.93,
   "tnx": 5.0,
-  "usdcny": 6.6724,
+  "usdcny": 6.6628,
   "excess": 1.39,
   "dd_from_high": 0.4497,
   "pb_ratio": 0.1333,
@@ -47,43 +47,43 @@
   "news": [
     {
       "date": "2026-12-08",
+      "text": "光伏组件12月份排产预期回落至下半年低位 - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzRFBRSDFXamtocHJURmZrTFRiVDM0NUJnWU9SM2MxeFhLU0FjcTZZOVg1M0Z5Nm9mWkdVNDhDY0xleGZsUFRnQ1ZOMlRJNDBmZC02VG1zdlFKYmZlZmlwekQtTm9sdw?oc=5"
+    },
+    {
+      "date": "2026-12-08",
       "text": "光伏板一眼望不到边，老油田“采”出新能源 - 中国科技网",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3bm1rTXUxT0VYY0tVcVpTWWM5bFdqMk9UXzIxbFJ1c3dRX2VITmdSTGtJMmZwSHl2ZzQ2c3NkakRab2pMWThxdm9YUlhiMHlqRXhiS0pjM0hFWTJnSmd6Qi1IdXYwRGRYUGJraDVsaXY?oc=5"
     },
     {
       "date": "2026-12-08",
-      "text": "创维真组件，天生多发电 | 山东济南户用分布式项目发电实证对比 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yQkQ1Y0N3ck5hRWZ1QVZQSnEwUEpLRU0wNk1YVUcxRnN3ejdUaVF6MTBKUjVHOWVGc0RJdF8weDhfRmxXX01fNC1tWktxMDNuNFNqS3czQ2c0V0JR?oc=5"
+      "text": "三星新材“断腕”光伏：曾贡献近半营收的子公司国华金泰关停部分产线 | 速读公告 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByVEtUY016QXlqaVVkV2dURjZrY1JaVWRicmxjeW5nQUJOUXBoWW40R3JjRGFocmtJbVo0dF9zYVNjQ3ZyaVowLQ?oc=5"
     },
     {
       "date": "2026-12-08",
-      "text": "中国科研团队研发新型光伏材料 能穿身上还能弱光发电 - 中新网福建",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0SHpYT2dRTzZCWnRncmdhQjFNWEh3TEJnUV9mT3ZYaHM2Z01raE9FS1JmWkFTQnU2OVdnWHJnRFNtNFpIcVpRVEd0UXR2WExmbGZjYWpKNG9OQW82NU5VMXoxWmF5NktCRWFiVFdaeEk?oc=5"
-    },
-    {
-      "date": "2026-12-07",
-      "text": "银邦股份：拟7604.68万元转让银邦光伏100%股权及债权 - 东方财富网",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiUW1SMWVGdFo0bUNSSzB4YlVvdk50aUMydldFaUVibFlUQW02Qkt2ZndWYVZwWVNnTU9SdU8zMmxhS0pROHhXZVJZeGxzYWwzYXFJelR5alFaYWZxWThubnhXeU41QQ?oc=5"
+      "text": "广西平南光伏项目水上光伏组件安装完成 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9seWxPZ0Z4Zl9uVm9HZ19CUXRwZEp1N1NjczNVUlo3SjhqZENrZmcySER0WTY3Rk91bTZRMl9Ya3ZVbWFyWU8wUFM2Qkh0MGxrVkdkMWhDZVZsM014SWc?oc=5"
     },
     {
       "date": "2026-12-08",
-      "text": "电力保供有“新意” 百姓生活添“暖意” - 中国金融信息网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmTGlWNVVUTEpzNUpOdWp2cERacUFOYllJZUp3RzJ2OEg2QXdWbjh3WlZiNURXREJqLWd4eWFkS2hTbm5qV28yb0czRUxydk5FWFkzY0pjb1dDYVdBbDRqYjhKWC0tM3Q3a2R1VExOenVmUQ?oc=5"
+      "text": "国资委定调 \"坚决合并精简\" ，光伏底部并购整合有望提速 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdGJWU1lOc3F1T1NqRGpOZmJEUXA3OWYzd2NDekYtZ3pzYWVxaS1mb1JmM09pX3oxSGRSQnh6Q2J2ekFESWRJM0NjYWYzN1drdWdzS2NUdW1rZWhGbWt5ZEdqZlpvaXBDU1lDXzRRcl9yR0dFWmliUDNWdFlPeFlER0gtSmdyY2px?oc=5"
     },
     {
       "date": "2026-12-08",
-      "text": "光伏组件5.2GW集采结果公示 三峡集团2027年第一批次正泰新能TCL中环天合光能中标 - www.gessey.com",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1UF8waWxXT1ZJUEVXOTR2czRqY3R3N25laE4zZTNrTmRQZTZBRGpIWXltQVQ5ZU9xSGRKaUpUaVZkSWpIbXlJWFRJSDlwUTA?oc=5"
-    },
-    {
-      "date": "2026-12-07",
-      "text": "广西贵港市平南光伏项目水上光伏组件安装完成 - SEMI大半导体产业网",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FT2FPT242dlBudUR6Z1Z1TVRxMERyUkhUUk5MTlFUektfZ0NYX2h5NHdsSzdyQVNBZDZkemRMNEFsZExMbU0yNTJwRndQdDhSNkFZVy0tdHRucC1NbnpR?oc=5"
+      "text": "太空光伏从“验证”走向“供货” - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04TWl4bE9XZEJpXzZ5UU9kbHA2bzR1V005Q3Z0WVZsSkxyWGhQR29CTTVqS2JRZ2VCdEVHX1FkUE44UHpUWUJPTnA2aGxpMmpaZFo0eVRwUXk0MDVndkE?oc=5"
     },
     {
       "date": "2026-12-08",
-      "text": "中国五家光伏企业将钙钛矿太阳能电池送入近地轨道开展在轨测试 - 凤凰网科技",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41ZGhEREJnakExY3V4dWlLRWJOalkyT1hrNWZscGhVX1Rma2JsVTlRNTQ4Vmk4WUhUaWtkZmk0ckxyMWZqZEpXYUNuSE0?oc=5"
+      "text": "TOPCon、HJT、BC、钙钛矿同台，第二届光伏CTO峰会共议周期穿越之道_公司新闻 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DS05PeVlUQlQ5S3IwYzlad2o4V1p5X1pzLWVwYlYyYjZmUUhjVC01RjlSb0l4Rm1NcTJkc0RWdkc1QnlBMS1Gck54dUhsUGd1Qm5xQk1MRzcweVZvblQ2UUQxS0Q?oc=5"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "无锡玉祁盘活闲置资源 光伏发电赋能乡村共富 - 江苏新闻",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCdDdvLUdGNklnU2JtTVN6QnJkWHl0MXAyZUFlS3JiazhEX0U3bXN3MHNjY1ljV0ZzYWxGdDBNVGNVbk56T0xYbllHT09qM2JsMUNTYks3QkdRQktUXzA2MWpuZF92Sk45dkE?oc=5"
     }
   ],
   "ai_analysis": "",

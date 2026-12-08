@@ -1,52 +1,52 @@
 {
   "date": "2026-12-08",
-  "copper": 5.618,
-  "copper_chg": 0.7441943871604018,
-  "ma20": 5.7058,
-  "ma50": 6.20978,
-  "dxy": 104.72100067138672,
-  "vix": 22.399999618530273,
+  "copper": 5.585999965667725,
+  "copper_chg": 2.1393327104544335,
+  "ma20": 5.6624500274658205,
+  "ma50": 6.167750005722046,
+  "dxy": 104.73699951171875,
+  "vix": 21.829999923706055,
   "tnx": 5.004000186920166,
-  "wti": 82.2,
-  "cu_oil_ratio": 150.67585352798054,
+  "wti": 82.27999877929688,
+  "cu_oil_ratio": 149.67194247709512,
   "shfe_cu": 94220.0,
   "shfe_cu_date": "2026-12-08",
-  "shfe_lme_ratio": 1.057,
+  "shfe_lme_ratio": 1.063,
   "lme_stock": null,
   "lme_stock_date": null,
   "shfe_stock": 1872,
   "shfe_stock_chg": -248,
   "shfe_stock_date": "2026-12-08",
-  "lymy": 12.61,
-  "lymy_chg": 3.28,
-  "tl": 4.48,
-  "tl_chg": 3.46,
-  "jxt": 30.1,
-  "jxt_chg": 4.01,
-  "cper": 33.09,
-  "cper_chg": 0.0,
-  "copx": 63.01,
-  "copx_chg": 0.0,
+  "lymy": 12.21,
+  "lymy_chg": 0.0,
+  "tl": 4.33,
+  "tl_chg": 0.0,
+  "jxt": 28.94,
+  "jxt_chg": 0.0,
+  "cper": 33.14,
+  "cper_chg": 0.15,
+  "copx": 63.37,
+  "copx_chg": 0.57,
   "signals": [
     {
       "name": "铜价低于MA20",
       "dir": "bear",
-      "text": "$5.62 < MA20 $5.71"
+      "text": "$5.59 < MA20 $5.66"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 104.72 > 103，压制铜价"
+      "text": "DXY 104.74 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 22.4"
+      "text": "VIX 21.8"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 150.7，工业景气预期强"
+      "text": "铜油比 149.7，工业景气预期强"
     },
     {
       "name": "实际利率高企",
@@ -69,6 +69,18 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KWVZzZ0M5ellzeG9HaGlyTzlWTVdWMWtCLVRwcl83TVR6Ml9HTjVfeEl3U1NMamVYanpUenJHSEVBQUtKdXFaX1F2eWw2dXVPTmFjMEhZT04tQmI4blA0ejdhdjA2dGVBWWFLTTdrVQ?oc=5"
     },
     {
+      "date": "2026-12-08",
+      "text": "Commodities Quick-Take",
+      "src": "TD Economics",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdzhQMEluOXcyYldUZm5tZnNrU2R1QTRGQkt6UVYzUEVpamVHcXJHWFJPaDF6b095Yk1iU0NlbU9YQlVONnhRb1l3M04xWFJmOVRLMFdSYTZDeDA?oc=5"
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Mexico eyes interim trade deal with US by mid-December. What does Trump want?",
+      "src": "Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmNhNEZvQURMaXlNUms3RlVTZUNmaHVza04xOWhmM3RMWlNmc05RUi13WGFrcVZldWRUNEhZTjR1UG1tZXhvSkJ2OFNYcDdGWnQ4VlVER3ZDYjFZSU9CTE1VTmR5RjFSNXBXWVJTM0xnaTBMYkl6bEZWQXFZOF9YQUlmNVV1dHFkUjdrUm40b3RHM2lWU3BqNmZRcGtFSGpPc3RfM9IBqgFBVV95cUxOZ1p0TGFaR0djM2QtQUV6Qm9uQWNucHNYNHZ6RzdRMVduczQ3VDlXNVRma2x1YjQzWTRLMHc3Xzk3X2IyWEFfNGZPamxqMkQ0ZHZhY3lsYXJSNVN4bXg2V3dXNHFFWjd5dXZfUEN4Rm42VkN2RXRZNU5NQ2NRNEtHLTZrcTNWc1RKWUhnc2tOdUF4cHA3emxyejZrc21SeXpxcVgzY1QwSmNBdw?oc=5"
+    },
+    {
       "date": "2026-12-07",
       "text": "China’s minerals grip looks hard to break in 2027",
       "src": "The Northern Miner",
@@ -79,18 +91,6 @@
       "text": "Mexico wants lower U.S. autos, metals tariffs, exemptions from future duties, envoy says",
       "src": "CTV News",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWU5Lb3BtUVp3M3hpSVhka0tfYmNUQ3hnalV4eVJRWk83TXItR3loaENXS2YwVVZIQ2ZFbHBwR3g3TWtkNWRuVnV4N2tSeVVrS3RjbGg5VkNBblFOaDZTRXZLbUVkMmdkcldwZnptcXdDODQ3VXl0eGN5VHlNSm9kX09UODRJaDc1WWc3WTFIeC1yRTl3R3JsMEgzV1NEWFpOaTVMdEZ0clJiZi1JaWtOMFpBbHM4NDlYNDFTYjM3TEtlMmdqS0hRU3FuVjJpZ3Qwcnc?oc=5"
-    },
-    {
-      "date": "2026-12-03",
-      "text": "Tariffs bite into BRP profits by tens of millions of dollars",
-      "src": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYi12Z1JydWVmT2NVcG5fNEFaNWJGVlo5SVdNLXF3YzM0Z0RYdW43UFQxbkhzdVBzMDFpOTROeWEwVnRZbWFERlp4dXN0ODFTLXUzV1dTM0dYb1F4ZHV2Q3lmU2hkS2s0X3FiMGpSUy1GdlEwbV9tTlVUNXYtWDE2WTQzTmtZdzRYbTBOd1ZMT3lGTlF5RnJtaE1KNENGWjN0S0QwYjU5Znc?oc=5"
-    },
-    {
-      "date": "2026-12-03",
-      "text": "BRP Inc. Reports Q3 Fiscal 2027 Results: Revenue Rises 9.8% but Tariffs Weigh on Profit",
-      "src": "kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUXBKN0QwNU1qcDNkNGQ1YTVYdWlmZ1dvU2NWTEp2NVh0endieVR6R2toQnY1Q09MNm5rNF80Zmxqdm5rMHhaS3k1ajlsblZDT1JmcElSNkViVVk2SnlDTWtXNS1Oc29rQ0pRZ2VkN1A0NTNHenNlN0k0M2xTWExXUE1VYTlSQmNOZk5UZUl4SGdnMTRPWkgyRnZ1WXJWdW1jaXFqby1NVjE0OGsyUHk0MjVyTjZ6VTlfN3V4Y1hB?oc=5"
     }
   ],
   "ai_analysis": "",
