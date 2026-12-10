@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-08",
-  "hs300": 4013.84,
-  "hs300_chg": 0.49,
-  "med_etf": 0.389,
-  "med_etf_chg": 1.03,
-  "inn_etf": 0.789,
-  "inn_etf_chg": 1.77,
-  "cxo_etf": 0.333,
-  "cxo_etf_chg": 1.2,
-  "tcm_etf": 0.889,
-  "tcm_etf_chg": 1.46,
-  "meddev_etf": 0.422,
-  "meddev_etf_chg": 1.42,
-  "vaccine_etf": 1.805,
-  "vaccine_etf_chg": 1.44,
-  "hsi_health": 22351.86,
+  "date": "2026-12-10",
+  "hs300": 3995.85,
+  "hs300_chg": -0.45,
+  "med_etf": 0.393,
+  "med_etf_chg": -1.78,
+  "inn_etf": 0.803,
+  "inn_etf_chg": -1.37,
+  "cxo_etf": 0.337,
+  "cxo_etf_chg": -1.48,
+  "tcm_etf": 0.902,
+  "tcm_etf_chg": -0.89,
+  "meddev_etf": 0.428,
+  "meddev_etf_chg": -0.93,
+  "vaccine_etf": 1.831,
+  "vaccine_etf_chg": -0.71,
+  "hsi_health": 22552.78,
   "hsi_health_chg": 0.0,
-  "hs_inn_etf": 1.234,
-  "hs_inn_etf_chg": 1.94,
-  "tnx": 5.0,
-  "usdcny": 6.6628,
-  "excess": 0.54,
-  "north_money": 212220.18,
-  "north_date": "20261208",
+  "hs_inn_etf": 1.258,
+  "hs_inn_etf_chg": -2.23,
+  "tnx": 4.94,
+  "usdcny": 6.6743,
+  "excess": -1.33,
+  "north_money": 200037.82,
+  "north_date": "20261209",
   "news": [
     {
-      "date": "2026-12-08",
-      "text": "九洲生物医药艾多沙班将被上海暂停采购 国采专利承诺红线落地 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96d1o3UU5IM2p4ekhYVWlDb3FMSlVLYzVLOGRDWF9aa3UydTdKMHJCQ044VzA0ODFCT0Y3RDlCUEVCUkVoYlY5YQ?oc=5"
+      "date": "2026-12-09",
+      "text": "CXO行业增速分化，药明康德为何能跑赢行业？ - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80dmpCWFJMNm1zRERSNjI3SlV5WWQ1UFFyMzRFN0dSV0JRbTBzUTFNaTZnT2ItQm1mbnVIMG0xTmRaZXdpdTZneV95dEZ0V0V0cXRaNnk0akVaWGFKbEF6YkRYa3lZUQ?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "中医药文化交流活动走进埃及 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lb19INHJuOGxVdDZSV2Ezd0gtN0lWdEY3UWNKb2JzSVYtRjVEeDBpSHNCQ1lUWUNlRlJBRmtVNGNOZ3lkR3FFUE92T2ROWWZjSXlBXzhQZ1NNbEUwd0N6ZThTNXA2V2xsTWFFZzJ0MjFBRml6WkV0VGVyUjAtYmc?oc=5"
+      "date": "2026-12-09",
+      "text": "中医药文化交流活动走进埃及 - 中国一带一路网",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05dDBuUEVIanlvSkJ1VEtHb1V4YU9CNlJDVktiUlA3SkpRQXpNek9yMVBrY2lGVEZfR3NpaFIwQ3hJZDJ3YmtyTFdrQTVXNklveFJRVmdHYw?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "先声再明在研三抗新药获FDA孤儿药资格|济煜医药在研三抗癌症新药在中美获批临床 - 中国医药创新促进会",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NTjdJOVRGUmJIc3QzMm9PUHF2a0UwU3R1TGtFM3BzbU9jV1hRR0pybjJvS0R2SG9Kc2RiR0N0VTRoRDR3a29xWGo1d0kyOEJOa0E3MVRid3ByZlIzRTdpWW15MFd4cWhFaTRMSE9MNDhHZDhWMUVGWXdB?oc=5"
+      "date": "2026-12-09",
+      "text": "劲方医药-B(02595)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE51TFVtVUVQNC1pXzM1ZG5iWVdQMThaWG1BY182WVpLWk9VTWJ6VXBPMm1BOUd1UGc5RVQ5VHZwSDhFemZy?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "两款集采药品被取消中选资格 监管释放从严惩戒信号 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWUUxODl1LWtVWUljLU5iMjlPd3lSZFp1TjlzX2FLZzVUQUxYNzdNMllqV256UUxaX2ZhQjUyN21nM1E4cEJpd2ZYcWZzVmE3T3pEQ0N3NmRSdTVqTUJ1aGtTMlFYQ3ZGeTF3bXIwMG4wSnF4VGR4QVoyMFNOUXUya2RHYWt6bDBqdkJ3SlFpQQ?oc=5"
+      "date": "2026-12-09",
+      "text": "中国医药12月9日回应医药研发创新话题：研发平台体系建设取得初步成效_公司新闻 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5WXY0VHF3SjkwUmt3S1hPQUp4N05nTExmLWNvRkNJRGphalVoMkVzOGRXRzRMeFNNNTV1N1EyaHFFcGlheVJ2QWRFWVIwd2VMRy02azg0d2NZN3dmSklpS1l3?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "川药兴川｜一株川芎背后 彭州如何跑出中医药县域产业新范式 - 央广网",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MZ0c2c3M4MktuR2w4bTREaFFsYjhralc0a21DQzVzYWxvRVQwS29GQ1ZHWVh0aTVlNllfUV9naGc4R2NKdk03VU5rQUF1M2JBZWRQeDBQLThnWHdoM3IyRVhiOUxQNFk2NGdYNkZn?oc=5"
+      "date": "2026-12-09",
+      "text": "让中医药成果更多惠及百姓， 虹口区领导调研卫生健康工作2026-12-09 - 上海市政府",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMlNYb1dqeVdQVlgzbktIaXUydmF6OXBxaGpCUWJ1dkxNUE4yX1BtZzdOVUFZcWpObGhMcnVZTHhMWlFrWUhFZEl2QjZJY3NBY2p5UjFvOF8zMlhsNm5UY3N0VnFTYzJWQ2czN3Q3NjdKTGFwU0lEOFo0UDJzMGgtTDRCZV9JdUlMMnc?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "又有两家企业因药品生产质量问题被取消中选资格，今年累计13家 - 新京报",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsb2JyTUMzR01LUEhNMHdnMURQWEt2dE1fOWtfQ3psNkh6U29objlZc1Y2bEI5b2IxR0NUbmtJeWw5eVBmLURXdVNEZ19jVEVYcng1SXI4WlNZWTg1MHVuZDE5T1Y?oc=5"
+      "date": "2026-12-09",
+      "text": "2026年医药合规新规下医药企业学术活动转型与医务人员行为洞察| 德勤中国 - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVp5bGpneXpiaGVLekJmbXZqcnFUTXNqTW9WVXZZVFZaTE1iYVBFdkFBa0lPVmNlOGFOSGhEOWhDUC1Rb1E1UmNVb0xoVTE2WVRuTEV0YUFMVVN5RW9sUkpCYUhMWjBIOXZiN0lMbUFRd2RyRDhzMzlaWEtSYlZRY1phRmlIVm9FRlYybXNMSHVVanpWa00zUFpQM3lQVkNVNWppcms2RVE4eFVOLTQ2cmZlX0VKaUZoMERnU0JFdGdqdjQxQXU2S095NnVjeW9tY0xtQTBCaUZCRU0?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "仅5个月便终止，海正药业创新药引进生变 - 东方财富网",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10a0lncWhYQTZDZXB3Y21mVzhMQ0NaQks5RnVWSlBNTURIQkhRR0Z2Q0QtVEtzSlFhNV9BbEhWNXhhLXp0VXZaczhmNDFueEl0Nm1CdkxTWDYwemQtYjYwSHQ0S3lHdw?oc=5"
+      "date": "2026-12-09",
+      "text": "专家下沉传技艺 “中医药强基・走进永和”项目启动 - 新华网山西",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xN0FibkRGdFI1ZDlqckNwNWVRQ001SXAwZ0hkSTBuakFXQ2plRm1paXQ0c1lrWTVoMHdsWUN5emtsei1yOVlrZ2Exc3g2Y2tPWkdDSDE2M25Ca1ZfZVpacGZ4Y2Jjd1hoSFJoT1J2N3c1TE1Y?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "多空辩论更新：福元医药屈螺酮炔雌醇片（II）获批，妇科单品放量节奏存疑 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RZmRaX2RocWl2R1NkQ1k4Y3BkNXFoRnJDYS0wUzJaMHdiYnZ0dUY4SVYwMGpoU010clRyTzRLbWNxdFllSXB0Vzc4d1lqUGEwRE55M0wzeXpGVGhrV2NxZFJn?oc=5"
+      "date": "2026-12-09",
+      "text": "“北大医学-双鹤润创创新药物发现联合实验室”签约揭牌仪式成功举办 - 北京大学医学部",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92WWpZUzhBbU52eHVJelZfdG51YmZ4cmxvaVk4T2d1VG5PSmFYYjl0aWYxQzVVVzNxQzNzN0dESG9pTHF3WGEzaUF5YmxYanN2NWpUSnh2SHphUkZFOGZPVF9TRzVqSUxQYi1lT3drS0dzcXRnclpXLWZRaXF1QQ?oc=5"
     }
   ],
   "ai_analysis": "",

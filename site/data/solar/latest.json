@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-08",
-  "hs300": 4013.84,
-  "hs300_chg": 0.49,
-  "solar_etf": 0.651,
-  "solar_etf_chg": 1.88,
-  "newenergy_etf": 1.831,
-  "newenergy_etf_chg": 1.44,
-  "storage_etf": 1.306,
-  "storage_etf_chg": 0.93,
-  "tnx": 5.0,
-  "usdcny": 6.6628,
-  "excess": 1.39,
-  "dd_from_high": 0.4497,
+  "date": "2026-12-09",
+  "hs300": 3995.85,
+  "hs300_chg": -0.45,
+  "solar_etf": 0.647,
+  "solar_etf_chg": -0.61,
+  "newenergy_etf": 1.818,
+  "newenergy_etf_chg": -0.71,
+  "storage_etf": 1.294,
+  "storage_etf_chg": -0.92,
+  "tnx": 4.94,
+  "usdcny": 6.6743,
+  "excess": -0.16,
+  "dd_from_high": 0.4531,
   "pb_ratio": 0.1333,
-  "turnover_ratio": 0.706,
+  "turnover_ratio": 0.643,
   "stocks": {
     "tongwei": {
       "close": null,
@@ -46,44 +46,44 @@
   },
   "news": [
     {
-      "date": "2026-12-08",
-      "text": "光伏组件12月份排产预期回落至下半年低位 - 东方财富网",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzRFBRSDFXamtocHJURmZrTFRiVDM0NUJnWU9SM2MxeFhLU0FjcTZZOVg1M0Z5Nm9mWkdVNDhDY0xleGZsUFRnQ1ZOMlRJNDBmZC02VG1zdlFKYmZlZmlwekQtTm9sdw?oc=5"
+      "date": "2026-12-09",
+      "text": "马斯克赞中国光伏“了不起” 称特斯拉与SpaceX正各自冲刺百吉瓦光伏产能 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KTUozbGVzdVZsWHJCNThSaTVPc0oxY2lSNmpjNEZRS3BqRjZkZy1TSV9YVWhfVUtPbjlESkVpNHZKWHpVTHdmWg?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "光伏板一眼望不到边，老油田“采”出新能源 - 中国科技网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3bm1rTXUxT0VYY0tVcVpTWWM5bFdqMk9UXzIxbFJ1c3dRX2VITmdSTGtJMmZwSHl2ZzQ2c3NkakRab2pMWThxdm9YUlhiMHlqRXhiS0pjM0hFWTJnSmd6Qi1IdXYwRGRYUGJraDVsaXY?oc=5"
+      "date": "2026-12-09",
+      "text": "水发绿能把光伏电站打造成“阳光银行” - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zTVlKZS1Gdmo1OHZhbTZuM1NjN2cxTTRlcnZ5Q2ZGNndGWmQtVGNJbU43MlRVd0Z2RWVjWnVmVVMtNnpJcklZUzZqWGxYekZtSzNBTG02QVRQdkpp?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "三星新材“断腕”光伏：曾贡献近半营收的子公司国华金泰关停部分产线 | 速读公告 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByVEtUY016QXlqaVVkV2dURjZrY1JaVWRicmxjeW5nQUJOUXBoWW40R3JjRGFocmtJbVo0dF9zYVNjQ3ZyaVowLQ?oc=5"
+      "date": "2026-12-09",
+      "text": "亏超7亿！三星新材关停光伏玻璃部分产线 - 同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SV2lKRXoxMWc3LUJjcTBpbUFBZmh5eFI2dzVzcjY2eXJGNkFxYjNpYzZ5dWwxbGhVMjNOS0xKSk4xblhpQUhVTDZQY3NVSHliVjJsR18teV9UeG5CNTFua0V3?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "广西平南光伏项目水上光伏组件安装完成 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9seWxPZ0Z4Zl9uVm9HZ19CUXRwZEp1N1NjczNVUlo3SjhqZENrZmcySER0WTY3Rk91bTZRMl9Ya3ZVbWFyWU8wUFM2Qkh0MGxrVkdkMWhDZVZsM014SWc?oc=5"
+      "date": "2026-12-09",
+      "text": "开创光伏新价值— —爱旭董事长陈刚在2026全球BC峰会发表主题演讲 - 中国日报网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjdUVxUTJhcEZlb3ZUX2ZqQ21NeElIZ3k4MjhzcVZQNDAwWWdEYTBtTjZMQUJyTXNPTEVjMmFrN2Q1NDVORl9URUI4a2R2ZDNCVW9PUGJNdnNCMTlrRFBEY1k3X3VQV3BESFhXc2g0NWk3MjRMX19Ycm5Ud0w?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "国资委定调 \"坚决合并精简\" ，光伏底部并购整合有望提速 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdGJWU1lOc3F1T1NqRGpOZmJEUXA3OWYzd2NDekYtZ3pzYWVxaS1mb1JmM09pX3oxSGRSQnh6Q2J2ekFESWRJM0NjYWYzN1drdWdzS2NUdW1rZWhGbWt5ZEdqZlpvaXBDU1lDXzRRcl9yR0dFWmliUDNWdFlPeFlER0gtSmdyY2px?oc=5"
+      "date": "2026-12-09",
+      "text": "全力攻坚120天！福建高速宁德地区三座光伏电站投营绿电再添新动能- 社会 - 东南网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xTDBKb3JoWUpraGJlX3JhQVNnUzZGenFwalhyVXFjOVY5Wm4wT1JKdmhmWVpzREtBdGpweXFkdlo0LXJZdThlUkZkcmlxdUQ3ZjY0dXE5RjFVQWdLeU5tQkJueUdOVEVLUTdNQg?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "太空光伏从“验证”走向“供货” - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04TWl4bE9XZEJpXzZ5UU9kbHA2bzR1V005Q3Z0WVZsSkxyWGhQR29CTTVqS2JRZ2VCdEVHX1FkUE44UHpUWUJPTnA2aGxpMmpaZFo0eVRwUXk0MDVndkE?oc=5"
+      "date": "2026-12-09",
+      "text": "涨价预期或落空！供需承压，光伏组件成交价格现分歧 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wT0JnSDVnMm9pSWNETnRRN2lWbE5fQUUwdmdwSnA0c01oTHZwd2dia3JlVk9hWTJzU0tQSUdWS2d6S3BaTl92czhGRHdiNFJYdm5fdzk4X0lfOG5yVzMxYVFMa2l0WlNkN3ZLRUs3RTBuZw?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "TOPCon、HJT、BC、钙钛矿同台，第二届光伏CTO峰会共议周期穿越之道_公司新闻 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DS05PeVlUQlQ5S3IwYzlad2o4V1p5X1pzLWVwYlYyYjZmUUhjVC01RjlSb0l4Rm1NcTJkc0RWdkc1QnlBMS1Gck54dUhsUGd1Qm5xQk1MRzcweVZvblQ2UUQxS0Q?oc=5"
+      "date": "2026-12-09",
+      "text": "云南330MW光伏项目EPC中标候选人公示 - 上海有色金属网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RNG8xTllBaF9yVUl0d09RQTNtVzloRUFWQUROcDc4d1poNHlfWU5hZm9wQl9RVDFJTUstYkhEYnU5U0JJcG5hNWJSU3dFbXRoZXZMLVloV0o0eGp4T3NPb21Va1JRLVlmREt5ZDB3NlR6dw?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "无锡玉祁盘活闲置资源 光伏发电赋能乡村共富 - 江苏新闻",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCdDdvLUdGNklnU2JtTVN6QnJkWHl0MXAyZUFlS3JiazhEX0U3bXN3MHNjY1ljV0ZzYWxGdDBNVGNVbk56T0xYbllHT09qM2JsMUNTYks3QkdRQktUXzA2MWpuZF92Sk45dkE?oc=5"
+      "date": "2026-12-09",
+      "text": "坐拥特斯拉、华为、比亚迪等大客户 无锡父子为何卖掉安徽淮北光伏公司? - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fNHp4bjB1TkxGZDdZaVpUb1g2ZGZaTUYtbEtQVlhVUXJ5Y2VkRi1wM1kxaFdVeGxQSHB0bEQ0SG4yNGc4aGhzOXA0X3NoMGVpTzhnczQ2eGJpR3dyYUN2cw?oc=5"
     }
   ],
   "ai_analysis": "",

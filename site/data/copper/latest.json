@@ -1,66 +1,72 @@
 {
-  "date": "2026-12-08",
-  "copper": 5.585999965667725,
-  "copper_chg": 2.1393327104544335,
-  "ma20": 5.6624500274658205,
-  "ma50": 6.167750005722046,
-  "dxy": 104.73699951171875,
-  "vix": 21.829999923706055,
-  "tnx": 5.004000186920166,
-  "wti": 82.27999877929688,
-  "cu_oil_ratio": 149.67194247709512,
-  "shfe_cu": 94220.0,
-  "shfe_cu_date": "2026-12-08",
-  "shfe_lme_ratio": 1.063,
+  "date": "2026-12-10",
+  "copper": 5.6675,
+  "copper_chg": -0.4041824092786195,
+  "ma20": 5.6489,
+  "ma50": 6.171870000000001,
+  "dxy": 104.66,
+  "vix": 20.729999542236328,
+  "tnx": 4.936999797821045,
+  "wti": 82.23,
+  "cu_oil_ratio": 151.94799768940774,
+  "shfe_cu": 93750.0,
+  "shfe_cu_date": "2026-12-09",
+  "shfe_lme_ratio": 1.042,
   "lme_stock": null,
   "lme_stock_date": null,
-  "shfe_stock": 1872,
-  "shfe_stock_chg": -248,
-  "shfe_stock_date": "2026-12-08",
-  "lymy": 12.21,
+  "shfe_stock": 4924,
+  "shfe_stock_chg": 3052,
+  "shfe_stock_date": "2026-12-09",
+  "lymy": 12.54,
   "lymy_chg": 0.0,
-  "tl": 4.33,
+  "tl": 4.43,
   "tl_chg": 0.0,
-  "jxt": 28.94,
+  "jxt": 29.8,
   "jxt_chg": 0.0,
-  "cper": 33.14,
-  "cper_chg": 0.15,
-  "copx": 63.37,
-  "copx_chg": 0.57,
+  "cper": 33.77,
+  "cper_chg": 0.0,
+  "copx": 64.45,
+  "copx_chg": 0.0,
   "signals": [
     {
-      "name": "铜价低于MA20",
-      "dir": "bear",
-      "text": "$5.59 < MA20 $5.66"
+      "name": "铜价站上MA20",
+      "dir": "bull",
+      "text": "$5.67 > MA20 $5.65"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 104.74 > 103，压制铜价"
+      "text": "DXY 104.66 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 21.8"
+      "text": "VIX 20.7"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 149.7，工业景气预期强"
+      "text": "铜油比 151.9，工业景气预期强"
     },
     {
-      "name": "实际利率高企",
-      "dir": "bear",
-      "text": "10Y 5.00%，压制金属估值"
+      "name": "利率环境友好",
+      "dir": "bull",
+      "text": "10Y 4.94%"
     }
   ],
-  "score": -2,
+  "score": 2,
   "news": [
     {
-      "date": "2026-12-02",
-      "text": "Copper's 15% Fall Leaves Self-Funded Miners Better Placed to Keep Building",
-      "src": "Crux Investor",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUEt6bG9RT2NWZWNMTjRibjA3eUV4VUV3aWJvSDlOTkRMZ2ZxQVNjOTJ4UVlRd1BNMi12Y01sS2F4T2gtTENrLUZRQS1wSDdkMzFaeVdiRGNJTXMySzhRRFMxOXVaM1lPLVFqY0lOb1FlUDhjY2tlNE01Y1RkeWtQMWFDVDlKdWJGNmRiODlkTWtvSHBBZ29lek1nZEFpNmd6c1M2SHlxVXdYR0k?oc=5"
+      "date": "2026-12-08",
+      "text": "Copper Price Update: Q2 2025 Review - What's Next for the Red Metal?",
+      "src": "Investing News Network",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSnF2MEVNcHBVTnh5VU5UMmVqZlZhMlg4cDFOdDZmakxnc1RZbHJhU2l4ZFdxOWxvQS0ydDUzcm16YUxlOHNrZEc0bkhoU2N3Q1hIeHpXY0pVYVFnOHlSQzlPNUtmamU5eGdRaWpZYjI1aUFnU2xUX3d3NVB0UlJRVDFNLUdwcEZIMWNXNXZIa0hIX2Vhak4yVkZCNU1UU0pJS3pTeXlpTE40Zw?oc=5"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "US Refined Copper Imports Surge to Record Levels Ahead of Pending Tariff Decision",
+      "src": "energynews.pro",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNczlJOVBVWXEzYVJ4Z0tQQmdtRzB5Umsza3hsMmMwUXd4eWRCQ21pZ2E5X3JLWFJiNHhNWU8td0pGU0hEX3BsbWEwNGZrTUs3SGFpNnUzVDNHU3NYUEJkekYxYUpwcnp2bFRQWkZZNjlha1BlQzlhZ0JmaEotVTZIc2dZbTdmVG02UThOOUZWbWVxOG90R3hLM2Q0ZnJzbUdYamZ1aWlvWEI0REE?oc=5"
     },
     {
       "date": "2026-12-04",
@@ -69,16 +75,10 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KWVZzZ0M5ellzeG9HaGlyTzlWTVdWMWtCLVRwcl83TVR6Ml9HTjVfeEl3U1NMamVYanpUenJHSEVBQUtKdXFaX1F2eWw2dXVPTmFjMEhZT04tQmI4blA0ejdhdjA2dGVBWWFLTTdrVQ?oc=5"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-07",
       "text": "Commodities Quick-Take",
       "src": "TD Economics",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdzhQMEluOXcyYldUZm5tZnNrU2R1QTRGQkt6UVYzUEVpamVHcXJHWFJPaDF6b095Yk1iU0NlbU9YQlVONnhRb1l3M04xWFJmOVRLMFdSYTZDeDA?oc=5"
-    },
-    {
-      "date": "2026-12-03",
-      "text": "Mexico eyes interim trade deal with US by mid-December. What does Trump want?",
-      "src": "Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmNhNEZvQURMaXlNUms3RlVTZUNmaHVza04xOWhmM3RMWlNmc05RUi13WGFrcVZldWRUNEhZTjR1UG1tZXhvSkJ2OFNYcDdGWnQ4VlVER3ZDYjFZSU9CTE1VTmR5RjFSNXBXWVJTM0xnaTBMYkl6bEZWQXFZOF9YQUlmNVV1dHFkUjdrUm40b3RHM2lWU3BqNmZRcGtFSGpPc3RfM9IBqgFBVV95cUxOZ1p0TGFaR0djM2QtQUV6Qm9uQWNucHNYNHZ6RzdRMVduczQ3VDlXNVRma2x1YjQzWTRLMHc3Xzk3X2IyWEFfNGZPamxqMkQ0ZHZhY3lsYXJSNVN4bXg2V3dXNHFFWjd5dXZfUEN4Rm42VkN2RXRZNU5NQ2NRNEtHLTZrcTNWc1RKWUhnc2tOdUF4cHA3emxyejZrc21SeXpxcVgzY1QwSmNBdw?oc=5"
     },
     {
       "date": "2026-12-07",
@@ -95,5 +95,5 @@
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-08"
+  "ai_date": "2026-12-10"
 }

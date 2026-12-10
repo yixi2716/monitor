@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-08",
-  "fetched_at": "2026-12-09 05:37",
-  "gold": 3782.6,
-  "gold_chg": -0.06,
-  "ma20": 3722.56,
-  "ma50": 3952.39,
+  "date": "2026-12-10",
+  "fetched_at": "2026-12-10 08:26",
+  "gold": 3838.4,
+  "gold_chg": -0.53,
+  "ma20": 3719.12,
+  "ma50": 3942.89,
   "above_ma20": true,
   "above_ma50": false,
-  "dxy": 104.74,
-  "dxy_chg": 0.09,
-  "vix": 21.83,
-  "vix_chg": -6.15,
-  "tip": 104.34,
-  "tnx": 5.0,
-  "corr_gold_dxy": 0.31,
-  "corr_gold_tip": -0.18,
-  "corr_gold_vix": -0.56,
-  "basis": 33.65,
-  "vol20": 32.9,
-  "gold_silver_ratio": 83.67,
-  "usdcny": 6.6628,
-  "shfe_au": 814.68,
-  "shfe_au_date": "2026-12-08",
+  "dxy": 104.66,
+  "dxy_chg": 0.1,
+  "vix": 20.73,
+  "vix_chg": 0.0,
+  "tip": 104.74,
+  "tnx": 4.94,
+  "corr_gold_dxy": 0.2,
+  "corr_gold_tip": -0.1,
+  "corr_gold_vix": -0.42,
+  "basis": 31.13,
+  "vol20": 27.6,
+  "gold_silver_ratio": 81.88,
+  "usdcny": 6.6743,
+  "shfe_au": 808.2,
+  "shfe_au_date": "2026-12-09",
   "cftc_gold_net": null,
   "cftc_gold_date": null,
   "mode": "M",
   "mode_name": "M · 混合驱动",
   "confidence": "低",
   "evidence": [
-    "黄金与 TIP 相关性 -0.18，与 DXY 相关性 +0.31",
-    "VIX 21.8，与 VIX 相关性 -0.56",
+    "黄金与 TIP 相关性 -0.10，与 DXY 相关性 +0.20",
+    "VIX 20.7，与 VIX 相关性 -0.42",
     "多因子混合驱动，无单一主导逻辑"
   ],
   "signals": [
@@ -40,107 +40,107 @@
     },
     {
       "name": "利率信号",
-      "text": "TIP 5日 +0.02%，实际利率平稳",
+      "text": "TIP 5日 +0.81%，实际利率平稳",
       "dir": "neutral"
     },
     {
       "name": "避险信号",
-      "text": "VIX 21.8 > 20，避险买盘 → 利好",
+      "text": "VIX 20.7 > 20，避险买盘 → 利好",
       "dir": "bull"
     },
     {
       "name": "情绪信号",
-      "text": "VIX 5日 +13%，情绪平稳",
+      "text": "VIX 5日 +12%，情绪平稳",
       "dir": "neutral"
     },
     {
       "name": "实物信号",
-      "text": "GLD 与期货同步（5日 +4.23% vs +4.27%）",
-      "dir": "neutral"
+      "text": "GLD 5日 +2.88% 强于期货 +2.12%，实物需求支撑",
+      "dir": "bull"
     }
   ],
-  "score": 0,
-  "score_summary": "+0（中性）",
+  "score": 1,
+  "score_summary": "+1（中性）",
   "recent10": [
     {
-      "date": "2026-11-25",
-      "gold": 3535.8,
-      "gold_chg": -0.73,
-      "dxy": 103.67,
-      "vix": 28.29,
-      "tip": 105.84
-    },
-    {
-      "date": "2026-11-26",
-      "gold": 3535.8,
-      "gold_chg": 0.0,
-      "dxy": 103.67,
-      "vix": 26.8,
-      "tip": 105.84
-    },
-    {
       "date": "2026-11-27",
-      "gold": 3639.6,
-      "gold_chg": 2.94,
-      "dxy": 104.01,
+      "gold": 3681.1,
+      "gold_chg": 2.44,
+      "dxy": 104.04,
       "vix": 23.81,
       "tip": 105.67
     },
     {
       "date": "2026-11-30",
-      "gold": 3665.8,
-      "gold_chg": 0.72,
-      "dxy": 104.39,
+      "gold": 3653.2,
+      "gold_chg": -0.76,
+      "dxy": 104.43,
       "vix": 21.96,
       "tip": 105.67
     },
     {
       "date": "2026-12-01",
-      "gold": 3627.7,
-      "gold_chg": -1.04,
-      "dxy": 104.72,
+      "gold": 3632.0,
+      "gold_chg": -0.58,
+      "dxy": 104.74,
       "vix": 19.26,
       "tip": 104.32
     },
     {
       "date": "2026-12-02",
-      "gold": 3679.5,
-      "gold_chg": 1.43,
-      "dxy": 104.84,
+      "gold": 3686.1,
+      "gold_chg": 1.49,
+      "dxy": 104.85,
       "vix": 18.38,
       "tip": 104.06
     },
     {
       "date": "2026-12-03",
-      "gold": 3770.9,
-      "gold_chg": 2.48,
+      "gold": 3758.8,
+      "gold_chg": 1.97,
       "dxy": 105.04,
       "vix": 18.46,
       "tip": 103.9
     },
     {
       "date": "2026-12-04",
-      "gold": 3783.3,
-      "gold_chg": 0.33,
-      "dxy": 104.9,
+      "gold": 3820.1,
+      "gold_chg": 1.63,
+      "dxy": 104.95,
       "vix": 21.67,
       "tip": 104.21
     },
     {
       "date": "2026-12-07",
-      "gold": 3784.8,
-      "gold_chg": 0.04,
-      "dxy": 104.64,
+      "gold": 3805.7,
+      "gold_chg": -0.38,
+      "dxy": 104.65,
       "vix": 23.26,
       "tip": 104.36
     },
     {
       "date": "2026-12-08",
-      "gold": 3782.6,
-      "gold_chg": -0.06,
-      "dxy": 104.74,
+      "gold": 3783.6,
+      "gold_chg": -0.58,
+      "dxy": 104.73,
       "vix": 21.83,
       "tip": 104.34
+    },
+    {
+      "date": "2026-12-09",
+      "gold": 3858.8,
+      "gold_chg": 1.99,
+      "dxy": 104.56,
+      "vix": 20.73,
+      "tip": 104.74
+    },
+    {
+      "date": "2026-12-10",
+      "gold": 3838.4,
+      "gold_chg": -0.53,
+      "dxy": 104.66,
+      "vix": 20.73,
+      "tip": 104.74
     }
   ],
   "macro": {
@@ -148,7 +148,7 @@
     "last_change": "2026-09-16 加息 25bp",
     "next_label": "10/27–28 议息会议",
     "next_date": "2026-10-28",
-    "days_to_next": -41,
+    "days_to_next": -43,
     "upcoming": [
       {
         "date": "2026-10-28",
@@ -161,10 +161,10 @@
         "dot_plot": true
       }
     ],
-    "zq_price": 95.83,
-    "zq_implied_rate": 4.17,
-    "market_bp_vs_current": 17.0,
-    "market_expectation": "市场预期加息 17bp",
+    "zq_price": 95.67,
+    "zq_implied_rate": 4.33,
+    "market_bp_vs_current": 33.0,
+    "market_expectation": "市场预期加息 33bp",
     "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   },
   "geopolitics": {
@@ -181,16 +181,22 @@
         "src": "Radio Free Europe/Radio Liberty"
       },
       {
+        "date": "2026-12-08",
+        "text": "Iran reaffirms nuclear red lines amid calls for diplomacy",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM3hLN21WNjhxTW5Ham85d2ExWUhMMWRDazlWSVpyN2d5eS1BOHFIQ0JtM0QwazJmVE5VZlBRTjhiUUpnY1NwcGRpbmpldnd2aDBGdDBhazNtSWQ0RHZia0lnRjNhNEs0czRkTVJrWEVabS0yTUZrWlUtZTFOUmhtNEwtMmNxQ0FoTEs0ZGoxSFMzMkhHYXROVnVSTEhqNkXSAaQBQVVfeXFMTmtFLTVPUVl0cHgxamUyNEx1MGt4Zm8wSXZnUU9nUHUybjBHYVR2X3BKQWJDVkRaVFdqSUk2b0w3dVNnNDl1RkN5enpucmpaTzFhMEZBRzh5WktlN2w0bld5ZTlFclRPdHVKd211RVlKQ1NrN2ZzeFZSNEZLME1WM1p4Ymk1cW1nRF8wQXlCdU9FNVVtUUpFMktDTzdHUnpEMnNoSDQ?oc=5",
+        "src": "Al Jazeera"
+      },
+      {
         "date": "2026-12-05",
         "text": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general | US-Israel war on Iran",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQzBJWGhHenNITFF3cTRjbkRwRVNybm9KRFRwdWJXYVRfQWNtVlh3UlJMd21EOHZycjZqSHotVjdIV0xGcS1TSEd2Y01MdmJpQlQ5NXZtNzBrTFhJVVp2UGpLdGRqUTlNTllMOFlnUG1kSWlPYkllSVF4dkJ2dkF0cFFpeXZndmtLTXlzd0JfMXdjX3pxQnRNcXhEdF9GdTFWendpSy16cEZQTHhkVXRWdl9GV2FuUjZaNFBRVnNWQm9DMHl3?oc=5",
         "src": "The Guardian"
       },
       {
-        "date": "2026-12-08",
-        "text": "Iran reaffirms nuclear red lines amid calls for diplomacy",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM3hLN21WNjhxTW5Ham85d2ExWUhMMWRDazlWSVpyN2d5eS1BOHFIQ0JtM0QwazJmVE5VZlBRTjhiUUpnY1NwcGRpbmpldnd2aDBGdDBhazNtSWQ0RHZia0lnRjNhNEs0czRkTVJrWEVabS0yTUZrWlUtZTFOUmhtNEwtMmNxQ0FoTEs0ZGoxSFMzMkhHYXROVnVSTEhqNkXSAaQBQVVfeXFMTmtFLTVPUVl0cHgxamUyNEx1MGt4Zm8wSXZnUU9nUHUybjBHYVR2X3BKQWJDVkRaVFdqSUk2b0w3dVNnNDl1RkN5enpucmpaTzFhMEZBRzh5WktlN2w0bld5ZTlFclRPdHVKd211RVlKQ1NrN2ZzeFZSNEZLME1WM1p4Ymk1cW1nRF8wQXlCdU9FNVVtUUpFMktDTzdHUnpEMnNoSDQ?oc=5",
-        "src": "Al Jazeera"
+        "date": "2026-12-07",
+        "text": "Security Council LIVE: Updates on Iran’s nuclear programme",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fc2hfNXA5Ync4a1BGTWY5b3VHOXlNNVQwbU5MVFMxM19wYk90YnhFR05vbXZNZ3ZFd3JMd3RXYzNBdVByNy15Vndyak84aTBvNVdqWTQ3bw?oc=5",
+        "src": "UN News"
       },
       {
         "date": "2026-12-07",
@@ -203,20 +209,14 @@
         "text": "Trump Highlights Military Successes During Defense Forum",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTE5Yb09qQTg5WFJSRXR2SUJzRVM5NkFiaG5FWjVLMGgzb0tlbXRvQ0VmbUw1U24tYWhxU1EwWDNPWWxMSFFqbjVQLU4yNGgyVHZNUm5uQ0lEQ2NRZmh4amt5NDdJdGJTWkIyOFdaRmhqMlVDWU4yTU9RNkdaZ2szMFlzdzhMbUlBb1ExcXhhOU5MME5SZFNWYjRBenBVZTVpM2x6SVVWVUw2MVo4eVhJRURqLUgyV1NoLUU0?oc=5",
         "src": "U.S. Department of War (.gov)"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "Iran Nuclear Chief Says Supreme Leader Has Not Authorized US Nuclear Talks: how 8 outlets framed it",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUkVGQ3llZng1VWpsNUxRX1MydHdVNnlkOGtLcEhtRDRDbm03RkwtNnBkOHoxYTREc3U3QnMtLTAwZ01wZ1J1UnVoNHpGc19BUDA2aEMwdGdrR3F3QkV5WkNqbElrUHVpcXJLWmlVNTk2WV9EbjRoZEVNSVV3R1BicE1ON1F3T0UyS0RJN3M2eXJZX1FQTlRTWHp6TXc3MkQ5N0pib0QzdHhBQ2lZdm4tUEFSTWZjSzN5MDRRTUtuTkFPamJMWEcyZUNHbTZ2TzRIZ0VKN21WM2tRUlhHWW1jSEZR?oc=5",
-        "src": "NewsCord"
       }
     ],
     "gold_impact": "双重作用：局势升级→避险买盘利多黄金；但同时油价飙升→通胀预期→美联储更难降息→利空黄金。当前谈判窗口期，油价波动会直接传导到金价。",
-    "wti_price": 82.29,
-    "wti_chg": 0.86,
+    "wti_price": 82.22,
+    "wti_chg": -0.16,
     "news_auto": true
   },
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-08"
+  "ai_date": "2026-12-10"
 }
