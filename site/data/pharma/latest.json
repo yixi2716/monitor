@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-10",
-  "hs300": 3995.85,
-  "hs300_chg": -0.45,
-  "med_etf": 0.393,
-  "med_etf_chg": -1.78,
-  "inn_etf": 0.803,
-  "inn_etf_chg": -1.37,
-  "cxo_etf": 0.337,
-  "cxo_etf_chg": -1.48,
-  "tcm_etf": 0.902,
-  "tcm_etf_chg": -0.89,
-  "meddev_etf": 0.428,
-  "meddev_etf_chg": -0.93,
-  "vaccine_etf": 1.831,
-  "vaccine_etf_chg": -0.71,
-  "hsi_health": 22552.78,
-  "hsi_health_chg": 0.0,
-  "hs_inn_etf": 1.258,
-  "hs_inn_etf_chg": -2.23,
-  "tnx": 4.94,
-  "usdcny": 6.6743,
-  "excess": -1.33,
-  "north_money": 200037.82,
-  "north_date": "20261209",
+  "date": "2026-12-11",
+  "hs300": 3963.45,
+  "hs300_chg": 0.53,
+  "med_etf": 0.387,
+  "med_etf_chg": 0.26,
+  "inn_etf": 0.79,
+  "inn_etf_chg": -0.25,
+  "cxo_etf": 0.338,
+  "cxo_etf_chg": 1.81,
+  "tcm_etf": 0.903,
+  "tcm_etf_chg": 1.01,
+  "meddev_etf": 0.434,
+  "meddev_etf_chg": 2.36,
+  "vaccine_etf": 1.8,
+  "vaccine_etf_chg": -0.99,
+  "hsi_health": 22067.9,
+  "hsi_health_chg": -1.59,
+  "hs_inn_etf": 1.215,
+  "hs_inn_etf_chg": -1.22,
+  "tnx": 4.93,
+  "usdcny": 6.6802,
+  "excess": -0.27,
+  "north_money": 212674.42,
+  "north_date": "20261210",
   "news": [
     {
-      "date": "2026-12-09",
-      "text": "CXO行业增速分化，药明康德为何能跑赢行业？ - 东方财富网",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80dmpCWFJMNm1zRERSNjI3SlV5WWQ1UFFyMzRFN0dSV0JRbTBzUTFNaTZnT2ItQm1mbnVIMG0xTmRaZXdpdTZneV95dEZ0V0V0cXRaNnk0akVaWGFKbEF6YkRYa3lZUQ?oc=5"
+      "date": "2026-12-11",
+      "text": "南开大学与广药集团共建数智生物医药联合研究院-南开要闻 - 南开大学新闻",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kaWc0MFZYZHgxYnpFZGVyWnM1cVBManpQRzFTX05KZ19PUzQyd0tOU3pqbkZSTE9mY21Ia2dweS11Y2QyT3RkazRuMkVsX1FaTGw4cWVqVnUwd0I2RHFsRFhEZTkySDJMN09YTzBvSnJKdVk?oc=5"
     },
     {
-      "date": "2026-12-09",
-      "text": "中医药文化交流活动走进埃及 - 中国一带一路网",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05dDBuUEVIanlvSkJ1VEtHb1V4YU9CNlJDVktiUlA3SkpRQXpNek9yMVBrY2lGVEZfR3NpaFIwQ3hJZDJ3YmtyTFdrQTVXNklveFJRVmdHYw?oc=5"
+      "date": "2026-12-11",
+      "text": "广药集团荣登2026年中医药品牌榜首- 中国日报网 - China Daily",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IX1NOdnVaLXlfWGl4ZXlzeTdCSWFBX2lXbUtPOHpjVUloWWlvZnNvZ3ZLTTFWZTFIalRKXzNUMThKNFcxMUhVOTVOWFRyT2o4LUxPMkRZdGFQNGhPMVFsR2kyeEdwSk92TTMybnBMS2FMUlhqOXl5Wm1uVVY?oc=5"
     },
     {
-      "date": "2026-12-09",
-      "text": "劲方医药-B(02595)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE51TFVtVUVQNC1pXzM1ZG5iWVdQMThaWG1BY182WVpLWk9VTWJ6VXBPMm1BOUd1UGc5RVQ5VHZwSDhFemZy?oc=5"
+      "date": "2026-12-11",
+      "text": "权威发布丨入选首批全国基层中医药工作示范市创建名单，威海底气何在 - 威海新闻网",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45S1J0b2ZmZmxlRTE3ejY4R2lZT2o2MkJQY2pTeUVxclE1UnFhRlFWRVYwalVtY29DV2JjU2w4M20yRFBUX1p4aEI0Qmw0X2Z1SERWLXZIVnNlQ1NiV0xuenhCVFZRMFYwQ3pra3h3QQ?oc=5"
     },
     {
-      "date": "2026-12-09",
-      "text": "中国医药12月9日回应医药研发创新话题：研发平台体系建设取得初步成效_公司新闻 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5WXY0VHF3SjkwUmt3S1hPQUp4N05nTExmLWNvRkNJRGphalVoMkVzOGRXRzRMeFNNNTV1N1EyaHFFcGlheVJ2QWRFWVIwd2VMRy02azg0d2NZN3dmSklpS1l3?oc=5"
+      "date": "2026-12-11",
+      "text": "与中国药企合作被限制？美国制药巨头先急了 - 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92dVhMN2VqRmRac1lQV1VYWFhRaG8zSnlLbkxVZVpCVlpCWGJXWTBRVHIzYnpwZUk1ck9XQ2R2WUt5bGNvR19jbTA0UExZWmhwMnM4ZExwRGVvUnk5VHpHdTZpTm8?oc=5"
     },
     {
-      "date": "2026-12-09",
-      "text": "让中医药成果更多惠及百姓， 虹口区领导调研卫生健康工作2026-12-09 - 上海市政府",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMlNYb1dqeVdQVlgzbktIaXUydmF6OXBxaGpCUWJ1dkxNUE4yX1BtZzdOVUFZcWpObGhMcnVZTHhMWlFrWUhFZEl2QjZJY3NBY2p5UjFvOF8zMlhsNm5UY3N0VnFTYzJWQ2czN3Q3NjdKTGFwU0lEOFo0UDJzMGgtTDRCZV9JdUlMMnc?oc=5"
+      "date": "2026-12-10",
+      "text": "礼邦医药-B：12月10日斥资301.92万港元回购15.68万股 - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aSXRRQ0ZWcWhZLVhfLXRBOHI1ekEtUTZWNFg3MXMtZVdDeTFrcEdneWVFTGQ3SXU3TXpKa3h5djlsYTdfRFdTREgtQzczMHloMlF1LVlGT0UtakNrbGZBSFVkVmp2QQ?oc=5"
     },
     {
-      "date": "2026-12-09",
-      "text": "2026年医药合规新规下医药企业学术活动转型与医务人员行为洞察| 德勤中国 - Deloitte",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVp5bGpneXpiaGVLekJmbXZqcnFUTXNqTW9WVXZZVFZaTE1iYVBFdkFBa0lPVmNlOGFOSGhEOWhDUC1Rb1E1UmNVb0xoVTE2WVRuTEV0YUFMVVN5RW9sUkpCYUhMWjBIOXZiN0lMbUFRd2RyRDhzMzlaWEtSYlZRY1phRmlIVm9FRlYybXNMSHVVanpWa00zUFpQM3lQVkNVNWppcms2RVE4eFVOLTQ2cmZlX0VKaUZoMERnU0JFdGdqdjQxQXU2S095NnVjeW9tY0xtQTBCaUZCRU0?oc=5"
+      "date": "2026-12-11",
+      "text": "国证港股通创新药指数收涨0.72%，南方基金旗下港股通创新药ETF南方(159297)聚焦创新药赛道 - Jiemian.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGZ215d3M2a2N0QUdDd0xVS2xWOTV6SVUtTzhzM05hYXU3V3NwNTVfS3FoLXJaUjVKcU5fdEljMjBVMFVlRU15RXdSWmpRQ3ZLUkpjSnpGems?oc=5"
     },
     {
-      "date": "2026-12-09",
-      "text": "专家下沉传技艺 “中医药强基・走进永和”项目启动 - 新华网山西",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xN0FibkRGdFI1ZDlqckNwNWVRQ001SXAwZ0hkSTBuakFXQ2plRm1paXQ0c1lrWTVoMHdsWUN5emtsei1yOVlrZ2Exc3g2Y2tPWkdDSDE2M25Ca1ZfZVpacGZ4Y2Jjd1hoSFJoT1J2N3c1TE1Y?oc=5"
+      "date": "2026-12-11",
+      "text": "鞍钢集团高压电机集采招标公告 - 上海有色金属网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wYnc0WUdickZZMGw3M3JLdmhSX29sWTJQRXV0eUVHcHEydXlmbWpDdlpVRlhMQldHbWRjanZoQnVZdlQ4QndjYm42SXBteTZ0TktJYTRnbGQyNVlRaUVjaW16cHVXXzJ3S3JISzctSHJqdw?oc=5"
     },
     {
-      "date": "2026-12-09",
-      "text": "“北大医学-双鹤润创创新药物发现联合实验室”签约揭牌仪式成功举办 - 北京大学医学部",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92WWpZUzhBbU52eHVJelZfdG51YmZ4cmxvaVk4T2d1VG5PSmFYYjl0aWYxQzVVVzNxQzNzN0dESG9pTHF3WGEzaUF5YmxYanN2NWpUSnh2SHphUkZFOGZPVF9TRzVqSUxQYi1lT3drS0dzcXRnclpXLWZRaXF1QQ?oc=5"
+      "date": "2026-12-11",
+      "text": "用人单位注意！临川区医保局发布参保风险提示 - 凤凰网江西",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1vLVBhM0ZiQU1TOHZ6c1diNmhyOGFEbVZva3BWdENXQ1dNWVNLM1VXWjE0bVVVZ1IwbURaTnJ0ZkE1RmlLMjRZWEZB?oc=5"
     }
   ],
   "ai_analysis": "",

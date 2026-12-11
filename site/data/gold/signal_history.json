@@ -802,5 +802,17 @@
       "neutral",
       "bull"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "score": 1,
+    "mode": "M",
+    "dirs": [
+      "bear",
+      "neutral",
+      "bull",
+      "neutral",
+      "bull"
+    ]
   }
 ]
