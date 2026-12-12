@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-10",
-  "hs300": 4016.95,
-  "hs300_chg": 0.53,
-  "solar_etf": 0.652,
-  "solar_etf_chg": 0.77,
-  "newenergy_etf": 1.834,
-  "newenergy_etf_chg": 0.88,
-  "storage_etf": 1.313,
-  "storage_etf_chg": 1.47,
-  "tnx": 4.93,
-  "usdcny": 6.6739,
-  "excess": 0.24,
-  "dd_from_high": 0.4489,
+  "date": "2026-12-11",
+  "hs300": 3989.75,
+  "hs300_chg": -0.68,
+  "solar_etf": 0.644,
+  "solar_etf_chg": -1.23,
+  "newenergy_etf": 1.822,
+  "newenergy_etf_chg": -0.65,
+  "storage_etf": 1.298,
+  "storage_etf_chg": -1.14,
+  "tnx": 4.88,
+  "usdcny": 6.6781,
+  "excess": -0.55,
+  "dd_from_high": 0.4556,
   "pb_ratio": 0.1333,
-  "turnover_ratio": 0.716,
+  "turnover_ratio": 0.675,
   "stocks": {
     "tongwei": {
       "close": null,
@@ -47,43 +47,43 @@
   "news": [
     {
       "date": "2026-12-11",
-      "text": "刘译阳：2026年组件产量同比下降31%，行业发展逻辑迎来新变化 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Rd0x2NGhFS2lSTTZzSmV6M0ozRWREYWpVNWlDdEV2UERfMXNqTE1mT3dWLW83eXlTRnNqLXFVUVMxa3p5X2Y0a2g0cl8wVFpJTlMxNUp4WUM2WFZk?oc=5"
+      "text": "2026年12月9日光伏N型硅片现货价格行情 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PTC1jRUxiNVhyTy1vY1JVZXNHNWhXemRBeDQ0cHl2SGFqcTRvZXZDNnNlT18tdkRvSGNWQldUMmFOeXhCQXdVT3J5VDZ3SjdLUjE1c1RiblBOQ1ph?oc=5"
     },
     {
       "date": "2026-12-11",
-      "text": "光伏行业深度调整延续 各环节成本亏损仍未修复 - 财新",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UZllUcE5NdXNTZFlZQVNYd3pyUmxMZ0JUWnJFTERtUlpXQ25hOVJFNTA2SUhKYVVKenJ6RUVkNW4wejdRaWdOZFU4cGQxMmhXSE11OE1OX1RnOEs5RE85eDQ3aE4?oc=5"
+      "text": "光伏装机登顶第一大电源 前10月新增却降51% - 同花顺",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rQTNmYmd5OFY2cmxHR1lvZWtuaHJzbk9GXzFOU2FBb3l4LTJyM1JmSTZUaU85c1dtYnpXcEZqRnM0dEx1TE5NbklZSm5id21BeU5YREZ6UV9WZzdQbERqdg?oc=5"
     },
     {
       "date": "2026-12-11",
-      "text": "光伏前10月组件产量降31% 价格回升为何仍难传导 - 同花顺",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2N3dYMGdwc250ZVkxWmYzWUlRS2ZDaXgyT2VhN2VEdUdDWFR6Q2lRYjU4SWlyUUV6MU5vTXhaN2lDdDFvR2R2eXFLNXR5dDF2ZDZFTmtvdTVNeE8wTWhpRw?oc=5"
-    },
-    {
-      "date": "2026-12-10",
-      "text": "商品日报（12月10日）：多晶硅大幅反弹 棕榈油涨超3% - 中国金融信息网",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81ZkZZSk8xVWUyTllnNFVzOHBCSXVDY3JhSlpOSk93dHBJeGZIYi1GU2JWV3A2VUQ2bE1HZ0RFQ0VVMEZrR3dpaFhaWi1hV2diV2FiZW1taXVUR2pGVjhsb1B4ZmV1aUFPVEE?oc=5"
-    },
-    {
-      "date": "2026-12-10",
-      "text": "光伏行业供需矛盾依然突出 数据中心用电需求值得关注 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4Q0x5UXZzZ3MyZUhod2ZEX2ZpcUczbVR3U0pNalZ6ZUJndUE4NkZ3UGV0d2M0N0FTYXdaelZZXzl0ejhpNThXRWxNeWdRSldiOC0waG1BMlBIUS16QXNMOQ?oc=5"
+      "text": "正泰电器：预计2027年向关联方采购光伏组件不超42亿元 - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKVklwZTRZbWlsUEs5bVFlelM2UDBodWx1MU5PRjU2b21BcjNXQ19nQkVoSmVqN05ZUDJMSXI5UXZtaHZTRVRWX1hjOTFTTXFPV016UEZNbWo2NHdaSUdXNmVYZy1TUQ?oc=5"
     },
     {
       "date": "2026-12-11",
-      "text": "分布式光伏项目审批要跑多久？全省首创！赣州“快审快办”破题 - 凤凰网江西",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9kbVo5bTdtMlBHNm41SC0yTXVCRE9uZE5XU1lia3cyaE54R24xNkVUWWlqN2Zqb1VQY2gzZ0NHREI3S1BYLUtnSUpB?oc=5"
+      "text": "新能源院完成行业首个光伏一体化设计优化平台研发 - 国家能源集团",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWttZjI3X2xHYWk2Y0ZtSjFqeTdLRjdINzNGdTFoVkc5RFZ3SUJzQW1SSC1OamZVeHBpNG00bF9HZkFLUk84ZjZka2VJNGpUbHRRcEFaU2I1bi1YZk5hSjdJWkx1UHVRcVJLQ3pHZ0xvQnVIY1VYTF9XcWpjMFltd1FwRlIxcmQxR2ltYkVn?oc=5"
     },
     {
       "date": "2026-12-11",
-      "text": "本周硅片承压下行，电池同步弱跌、组件承压下移 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83TzJ2N2oyQm8tVGhSalR1NFpSclpKSWJSZ0YxMDQ5LVlhTy1EVmVWRGM5cXlMQnBod1R4b1N0c0dHZzNoel9haHJZekUxa0hueDJXQU1INi0wZWlw?oc=5"
+      "text": "“深潜”之后，国内光伏需求明年有望迎来拐点 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMlFkTF9Bb3ZJUTFldmgzVS03UTRYOVEyRUd4X1ZsRHR6N010S21nWTZlNW9hdl93RGc4UUx6Y0EyMzdoaTZEcE81Z3J1SjR3QVNhTWoyTGtYRkpOOFB5eVF0eF9aRGdlUGtPaHBBMHJZUF9ZdnNGWVl2bUpBWUxDM09ON2NZOURhOVc5NQ?oc=5"
     },
     {
       "date": "2026-12-11",
-      "text": "云南西畴县注销12户分布式光伏项目 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJazluYWd0bXM1WGsyTHBmNXVKT0dZMG5IdVA2NVlKdF85M2xSODYxRWdiTVZiOWNNaDlRY2Q3bjdxSldfX283ZG5VeXhrMVd5UHU4d0NZcjBlbUJG?oc=5"
+      "text": "先进BC光伏技术驱动能源变革，2026全球BC技术峰会成功举办 - 中国日报网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16MHJfd2RIUnk4dDZ3cEs0elRzNGY2R19kRFc2c2tjRXBjOHpubUh4NnpnelBmVzhzLTJ6U1VYMHRpTTdFS1EwMnlHc0dmUm9WSUNCOW02RnlyN1JLREZOYzdSTTlzUFJvMGl3RWstNl9sV0pUV19UbDh3cGk?oc=5"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "新增海上风电3GW、光伏10GW！广东2026年可再生能源电力消纳实施方案（征求意见稿）公布 - 世纪新能源网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nZEhUZEd6c01zR3lJTUx0ckFOX29GcnBpZld2ZTdaMDFyanZ5dHo5QkxOZHd3UDBWTlBEbzBRemROaWxic3lwZHNDTFZRdEFLOTZwZA?oc=5"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "光伏组件回收网络的多周期规划——设施选址与分阶段技术部署优化 - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HUzVQVE85aEJhVXZ4cTNrbmpyYXJsNk1EVlphdktqWHRyVXJlUmZIYkxXU0VOclhweThYenVab1NaU1JSV1JKM01tRU56QVVpUWlEeHBlZ3RfeGprSHRra1otS2xkR0VuNDJzSC13?oc=5"
     }
   ],
   "ai_analysis": "",

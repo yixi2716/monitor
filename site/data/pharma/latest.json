@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-11",
-  "hs300": 3963.45,
-  "hs300_chg": 0.53,
-  "med_etf": 0.387,
-  "med_etf_chg": 0.26,
-  "inn_etf": 0.79,
-  "inn_etf_chg": -0.25,
+  "date": "2026-12-12",
+  "hs300": 3989.75,
+  "hs300_chg": -0.68,
+  "med_etf": 0.388,
+  "med_etf_chg": 0.0,
+  "inn_etf": 0.798,
+  "inn_etf_chg": -0.63,
   "cxo_etf": 0.338,
-  "cxo_etf_chg": 1.81,
-  "tcm_etf": 0.903,
-  "tcm_etf_chg": 1.01,
-  "meddev_etf": 0.434,
-  "meddev_etf_chg": 2.36,
-  "vaccine_etf": 1.8,
-  "vaccine_etf_chg": -0.99,
-  "hsi_health": 22067.9,
-  "hsi_health_chg": -1.59,
-  "hs_inn_etf": 1.215,
-  "hs_inn_etf_chg": -1.22,
-  "tnx": 4.93,
-  "usdcny": 6.6802,
-  "excess": -0.27,
-  "north_money": 212674.42,
-  "north_date": "20261210",
+  "cxo_etf_chg": 0.3,
+  "tcm_etf": 0.908,
+  "tcm_etf_chg": -0.44,
+  "meddev_etf": 0.432,
+  "meddev_etf_chg": 1.16,
+  "vaccine_etf": 1.834,
+  "vaccine_etf_chg": -0.65,
+  "hsi_health": 22227.41,
+  "hsi_health_chg": 0.0,
+  "hs_inn_etf": 1.245,
+  "hs_inn_etf_chg": -2.01,
+  "tnx": 4.88,
+  "usdcny": 6.6723,
+  "excess": 0.0,
+  "north_money": 291860.43,
+  "north_date": "20261211",
   "news": [
     {
-      "date": "2026-12-11",
-      "text": "南开大学与广药集团共建数智生物医药联合研究院-南开要闻 - 南开大学新闻",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kaWc0MFZYZHgxYnpFZGVyWnM1cVBManpQRzFTX05KZ19PUzQyd0tOU3pqbkZSTE9mY21Ia2dweS11Y2QyT3RkazRuMkVsX1FaTGw4cWVqVnUwd0I2RHFsRFhEZTkySDJMN09YTzBvSnJKdVk?oc=5"
+      "date": "2026-12-12",
+      "text": "国家医保局：未来5年逐步实现集采药“定额报销” - 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJZ19aTXFIWmRFc05wT0h6MnJMQXVNUzRyUk8xQWJ4SHExTzJjclVXaXRrX0syd196R2I0cnUwODcwdDJxY042endLbGlWNktmLUc3d21WUUtQMEdaS1VPanIyVHU?oc=5"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "中国医药企业是如何在全球占据一席之地的？ - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CSUdySThHUnFiWmE5OEQycEc0NjhHS2JiQkJIT0lNdkszVGRZVy1ZZFVXNDRyenRVWUtxaUd3QUV6N1pXZ2VRSTQwMExlS2FJa0gxYTY0OVZpUQ?oc=5"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "国家医保局：截至11月底，共追回医保基金312亿元 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RVmt6aXdmMUtMZjlyQ2EwQ1UwUWJsWmQ0WkhUaDBDTUs1aThUU0p6TEZnVmVKck41S2dnRG1Va3lyc0sxTkd1OXZNbW9iT1VrZFd3YTMtc1FpWW55ZDJXcA?oc=5"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "国家医保局：职工医保个账有望买商保产品 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56el9ULWtrWlJEX0xfOWxSTmlKTDhTZGtyTUVXdHNXSkZHaGlnZ19WRmZjSXhvNlp6RmtHc3pJQmYydV9nSU1zUFhGUkMwb3RFVFVyVE1PeDhUOEloNnB1TGZ6dV94b1dXZHRaVXdKTUJwQQ?oc=5"
     },
     {
       "date": "2026-12-11",
-      "text": "广药集团荣登2026年中医药品牌榜首- 中国日报网 - China Daily",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IX1NOdnVaLXlfWGl4ZXlzeTdCSWFBX2lXbUtPOHpjVUloWWlvZnNvZ3ZLTTFWZTFIalRKXzNUMThKNFcxMUhVOTVOWFRyT2o4LUxPMkRZdGFQNGhPMVFsR2kyeEdwSk92TTMybnBMS2FMUlhqOXl5Wm1uVVY?oc=5"
+      "text": "我市创新药链上升级 - 天津日报",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLXVzTXpPZUhqRC1ZeUE0bWQ0WHhMaXdRYkQwTDdSVTV6LTlJNlF4LVQyZ1psSkVQVlNSZWxVeEZ4VG9XVlA0OG5ZT2t4RDdMWGJnYjUxVGNpUWY1OFlzZlZiLVk5VGU3VHZ0RFk4TWN1SjluS2dKZ0s5UTBnazFUNlJ3?oc=5"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "国家医保局：支持医保个账资金购买符合条件的商保产品 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNHk1VHZVeGYxMWhLWDZOTms3TEY1OHpJb1dSbzdRSENFbTZVVkVJdEtfdDJpRGhyN3hqWXdSVUdVVVA3RG1fWGF3b0JqNDFIeTZzdHlzV1I2ZHpoMDRndTJNNEdsU1pQZnJmaDBaX0EzTW9QTTZPUktNc1pTYmtGNmwxN3h3SlFhLXBuMQ?oc=5"
     },
     {
       "date": "2026-12-11",
-      "text": "权威发布丨入选首批全国基层中医药工作示范市创建名单，威海底气何在 - 威海新闻网",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45S1J0b2ZmZmxlRTE3ejY4R2lZT2o2MkJQY2pTeUVxclE1UnFhRlFWRVYwalVtY29DV2JjU2w4M20yRFBUX1p4aEI0Qmw0X2Z1SERWLXZIVnNlQ1NiV0xuenhCVFZRMFYwQ3pra3h3QQ?oc=5"
+      "text": "创新药生态重构：资本“打分尺”变了 AI成研发新变量 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LbGpfMjcxNU9OWFVqV2dhLXFpYjdaSXdvRE1KX0pza0MwT3NWRE5DYldteWVZTndKRzVLNXh2UWlrWk9raFc2Sg?oc=5"
     },
     {
       "date": "2026-12-11",
-      "text": "与中国药企合作被限制？美国制药巨头先急了 - 观察者网",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92dVhMN2VqRmRac1lQV1VYWFhRaG8zSnlLbkxVZVpCVlpCWGJXWTBRVHIzYnpwZUk1ck9XQ2R2WUt5bGNvR19jbTA0UExZWmhwMnM4ZExwRGVvUnk5VHpHdTZpTm8?oc=5"
-    },
-    {
-      "date": "2026-12-10",
-      "text": "礼邦医药-B：12月10日斥资301.92万港元回购15.68万股 - 东方财富网",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aSXRRQ0ZWcWhZLVhfLXRBOHI1ekEtUTZWNFg3MXMtZVdDeTFrcEdneWVFTGQ3SXU3TXpKa3h5djlsYTdfRFdTREgtQzczMHloMlF1LVlGT0UtakNrbGZBSFVkVmp2QQ?oc=5"
-    },
-    {
-      "date": "2026-12-11",
-      "text": "国证港股通创新药指数收涨0.72%，南方基金旗下港股通创新药ETF南方(159297)聚焦创新药赛道 - Jiemian.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGZ215d3M2a2N0QUdDd0xVS2xWOTV6SVUtTzhzM05hYXU3V3NwNTVfS3FoLXJaUjVKcU5fdEljMjBVMFVlRU15RXdSWmpRQ3ZLUkpjSnpGems?oc=5"
-    },
-    {
-      "date": "2026-12-11",
-      "text": "鞍钢集团高压电机集采招标公告 - 上海有色金属网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wYnc0WUdickZZMGw3M3JLdmhSX29sWTJQRXV0eUVHcHEydXlmbWpDdlpVRlhMQldHbWRjanZoQnVZdlQ4QndjYm42SXBteTZ0TktJYTRnbGQyNVlRaUVjaW16cHVXXzJ3S3JISzctSHJqdw?oc=5"
-    },
-    {
-      "date": "2026-12-11",
-      "text": "用人单位注意！临川区医保局发布参保风险提示 - 凤凰网江西",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1vLVBhM0ZiQU1TOHZ6c1diNmhyOGFEbVZva3BWdENXQ1dNWVNLM1VXWjE0bVVVZ1IwbURaTnJ0ZkE1RmlLMjRZWEZB?oc=5"
+      "text": "欧康医药：持续稳固境内外存量客户并拓展医药原料客户 - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zRHpUV19VS193OGpsc0dId0psM3JidS1DQ2E5MnN4eElTd091TU5tWWpLRDV1cTB6ekZkWnlwLVhiY242WS00TDFHY0lURnhERzZUdjF3UkcxUUNvY0wzX1IxcVViUQ?oc=5"
     }
   ],
   "ai_analysis": "",
