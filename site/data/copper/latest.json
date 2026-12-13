@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-12",
-  "copper": 5.488500118255615,
-  "copper_chg": 0.24657924855164826,
-  "ma20": 5.558550024032593,
-  "ma50": 6.1062600040435795,
-  "dxy": 105.49299621582031,
+  "date": "2026-12-13",
+  "copper": 5.4885,
+  "copper_chg": -0.2906712689617619,
+  "ma20": 5.612,
+  "ma50": 6.146800000000001,
+  "dxy": 105.51000213623047,
   "vix": 23.25,
-  "tnx": 4.883000373840332,
-  "wti": 76.94999694824219,
-  "cu_oil_ratio": 157.2457129380705,
+  "tnx": 4.882999897003174,
+  "wti": 77.19999694824219,
+  "cu_oil_ratio": 156.7364941492464,
   "shfe_cu": 92180.0,
   "shfe_cu_date": "2026-12-11",
   "shfe_lme_ratio": 1.058,
@@ -31,12 +31,12 @@
     {
       "name": "铜价低于MA20",
       "dir": "bear",
-      "text": "$5.49 < MA20 $5.56"
+      "text": "$5.49 < MA20 $5.61"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 105.49 > 103，压制铜价"
+      "text": "DXY 105.51 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
@@ -46,7 +46,7 @@
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 157.2，工业景气预期强"
+      "text": "铜油比 156.7，工业景气预期强"
     },
     {
       "name": "利率环境友好",
@@ -69,12 +69,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSnF2MEVNcHBVTnh5VU5UMmVqZlZhMlg4cDFOdDZmakxnc1RZbHJhU2l4ZFdxOWxvQS0ydDUzcm16YUxlOHNrZEc0bkhoU2N3Q1hIeHpXY0pVYVFnOHlSQzlPNUtmamU5eGdRaWpZYjI1aUFnU2xUX3d3NVB0UlJRVDFNLUdwcEZIMWNXNXZIa0hIX2Vhak4yVkZCNU1UU0pJS3pTeXlpTE40Zw?oc=5"
     },
     {
-      "date": "2026-12-09",
-      "text": "US Refined Copper Imports Surge to Record Levels Ahead of Pending Tariff Decision",
-      "src": "energynews.pro",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNczlJOVBVWXEzYVJ4Z0tQQmdtRzB5Umsza3hsMmMwUXd4eWRCQ21pZ2E5X3JLWFJiNHhNWU8td0pGU0hEX3BsbWEwNGZrTUs3SGFpNnUzVDNHU3NYUEJkekYxYUpwcnp2bFRQWkZZNjlha1BlQzlhZ0JmaEotVTZIc2dZbTdmVG02UThOOUZWbWVxOG90R3hLM2Q0ZnJzbUdYamZ1aWlvWEI0REE?oc=5"
-    },
-    {
       "date": "2026-12-10",
       "text": "Morenci mine guide covers Freeport-McMoRan and the two Sumitomo companies that own it",
       "src": "Mugglehead Investment Magazine",
@@ -91,9 +85,15 @@
       "text": "Weekly Market Kickoff",
       "src": "Topstep",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14anRoTmc3aHpaSHc5ekRmRjJXV1Z6WHlGRVh6UldpU01xRmZmOXFxakw0OEUxcGhZNFlEU1V1OS1pWlFXbkpmZXVXV2xscWIySEZxOFk1V2dQaEZfVlE4?oc=5"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "BRP Inc. (TSX:DOO) Lifts Q3 Revenue 9.8% to $2.47 Billion as Tariffs Weigh on Profit; Revises Fiscal 2027 Outlook",
+      "src": "kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZjNYa295TDJqaUt5bWljNWdnNzFkb1BrSlN6b3J1VktZR2hKdDNIak5Nc19yOUt6NFNBRWRKZE1wYi1GVzVxeUNZLXVqRkNfZEo5R0hrSVpGai1Qa0dLZlJnWVowYVY3ekVFekJvdzl2Wm1yenZ3d1NINWU0RWYtNE1jRURRUXFCS3VRSEJkQm9KOE1iaW5LZ1Z6VGV1cm1oMDktcGNLWEZnVUtBSDEwSXBoZlFRZlU1bkFNb3dtUWVhTGNvVXpJY1Z6eEZhd3JKVVhJdndrUQ?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-12"
+  "ai_date": "2026-12-13"
 }
