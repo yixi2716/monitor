@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-13",
-  "copper": 5.4885,
-  "copper_chg": -0.2906712689617619,
-  "ma20": 5.612,
-  "ma50": 6.146800000000001,
-  "dxy": 105.51000213623047,
+  "date": "2026-12-14",
+  "copper": 5.4685,
+  "copper_chg": -0.36439828732806046,
+  "ma20": 5.5608249999999995,
+  "ma50": 6.1001,
+  "dxy": 105.52,
   "vix": 23.25,
   "tnx": 4.882999897003174,
-  "wti": 77.19999694824219,
-  "cu_oil_ratio": 156.7364941492464,
+  "wti": 77.56999969482422,
+  "cu_oil_ratio": 155.42045271922854,
   "shfe_cu": 92180.0,
   "shfe_cu_date": "2026-12-11",
-  "shfe_lme_ratio": 1.058,
+  "shfe_lme_ratio": 1.062,
   "lme_stock": null,
   "lme_stock_date": null,
   "shfe_stock": 11280,
   "shfe_stock_chg": 3901,
   "shfe_stock_date": "2026-12-11",
   "lymy": 12.46,
-  "lymy_chg": -1.03,
+  "lymy_chg": 0.0,
   "tl": 4.4,
-  "tl_chg": -1.35,
+  "tl_chg": 0.0,
   "jxt": 29.5,
-  "jxt_chg": -1.34,
+  "jxt_chg": 0.0,
   "cper": 32.49,
-  "cper_chg": -0.76,
+  "cper_chg": 0.0,
   "copx": 60.99,
-  "copx_chg": 0.41,
+  "copx_chg": 0.0,
   "signals": [
     {
       "name": "铜价低于MA20",
       "dir": "bear",
-      "text": "$5.49 < MA20 $5.61"
+      "text": "$5.47 < MA20 $5.56"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 105.51 > 103，压制铜价"
+      "text": "DXY 105.52 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
@@ -46,7 +46,7 @@
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 156.7，工业景气预期强"
+      "text": "铜油比 155.4，工业景气预期强"
     },
     {
       "name": "利率环境友好",
@@ -69,6 +69,12 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSnF2MEVNcHBVTnh5VU5UMmVqZlZhMlg4cDFOdDZmakxnc1RZbHJhU2l4ZFdxOWxvQS0ydDUzcm16YUxlOHNrZEc0bkhoU2N3Q1hIeHpXY0pVYVFnOHlSQzlPNUtmamU5eGdRaWpZYjI1aUFnU2xUX3d3NVB0UlJRVDFNLUdwcEZIMWNXNXZIa0hIX2Vhak4yVkZCNU1UU0pJS3pTeXlpTE40Zw?oc=5"
     },
     {
+      "date": "2026-12-13",
+      "text": "America’s Copper Future Leans Heavily On The Mines That Already Exist",
+      "src": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTUdaS1dGX1UyOUV1amFzeTFuazJMTTJxNHI3VVEtVEhiYUF5Z0E2MHVLTGpPSEszTzR3aERuekJwXzFobHpVREhwcEhfMDhmOEQxcGZabXFZaXZ0dWhSVVpfN25uOFhDXzRfcFZLdEFZLUhjU2NTU09TZ0QwNE9JSlh2aVFLSVg5VzQ2andoaEEzeGxlU3pjeDFlU19XY3RRcnA0SXotT21jNXNtd2hrRFR6TDFWTFQ1Mmc1UU9YbzI?oc=5"
+    },
+    {
       "date": "2026-12-10",
       "text": "Morenci mine guide covers Freeport-McMoRan and the two Sumitomo companies that own it",
       "src": "Mugglehead Investment Magazine",
@@ -81,12 +87,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdzhQMEluOXcyYldUZm5tZnNrU2R1QTRGQkt6UVYzUEVpamVHcXJHWFJPaDF6b095Yk1iU0NlbU9YQlVONnhRb1l3M04xWFJmOVRLMFdSYTZDeDA?oc=5"
     },
     {
-      "date": "2026-12-06",
-      "text": "Weekly Market Kickoff",
-      "src": "Topstep",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14anRoTmc3aHpaSHc5ekRmRjJXV1Z6WHlGRVh6UldpU01xRmZmOXFxakw0OEUxcGhZNFlEU1V1OS1pWlFXbkpmZXVXV2xscWIySEZxOFk1V2dQaEZfVlE4?oc=5"
-    },
-    {
       "date": "2026-12-10",
       "text": "BRP Inc. (TSX:DOO) Lifts Q3 Revenue 9.8% to $2.47 Billion as Tariffs Weigh on Profit; Revises Fiscal 2027 Outlook",
       "src": "kalkine.ca",
@@ -95,5 +95,5 @@
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-13"
+  "ai_date": "2026-12-14"
 }
