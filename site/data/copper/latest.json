@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-14",
-  "copper": 5.4685,
-  "copper_chg": -0.36439828732806046,
-  "ma20": 5.5608249999999995,
-  "ma50": 6.1001,
-  "dxy": 105.52,
-  "vix": 23.25,
-  "tnx": 4.882999897003174,
-  "wti": 77.56999969482422,
-  "cu_oil_ratio": 155.42045271922854,
-  "shfe_cu": 92180.0,
-  "shfe_cu_date": "2026-12-11",
-  "shfe_lme_ratio": 1.062,
+  "date": "2026-12-15",
+  "copper": 5.316500186920166,
+  "copper_chg": 1.5568300158007586,
+  "ma20": 5.48247504234314,
+  "ma50": 6.051700010299682,
+  "dxy": 106.04000091552734,
+  "vix": 24.610000610351562,
+  "tnx": 4.859000205993652,
+  "wti": 77.83999633789062,
+  "cu_oil_ratio": 150.57635140692452,
+  "shfe_cu": 91020.0,
+  "shfe_cu_date": "2026-12-14",
+  "shfe_lme_ratio": 1.079,
   "lme_stock": null,
   "lme_stock_date": null,
-  "shfe_stock": 11280,
-  "shfe_stock_chg": 3901,
-  "shfe_stock_date": "2026-12-11",
-  "lymy": 12.46,
-  "lymy_chg": 0.0,
-  "tl": 4.4,
-  "tl_chg": 0.0,
-  "jxt": 29.5,
-  "jxt_chg": 0.0,
-  "cper": 32.49,
+  "shfe_stock": 23195,
+  "shfe_stock_chg": 11915,
+  "shfe_stock_date": "2026-12-14",
+  "lymy": 12.35,
+  "lymy_chg": -1.36,
+  "tl": 4.46,
+  "tl_chg": 0.22,
+  "jxt": 29.54,
+  "jxt_chg": -0.37,
+  "cper": 31.47,
   "cper_chg": 0.0,
-  "copx": 60.99,
+  "copx": 58.6,
   "copx_chg": 0.0,
   "signals": [
     {
       "name": "铜价低于MA20",
       "dir": "bear",
-      "text": "$5.47 < MA20 $5.56"
+      "text": "$5.32 < MA20 $5.48"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 105.52 > 103，压制铜价"
+      "text": "DXY 106.04 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 23.2"
+      "text": "VIX 24.6"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 155.4，工业景气预期强"
+      "text": "铜油比 150.6，工业景气预期强"
     },
     {
       "name": "利率环境友好",
       "dir": "bull",
-      "text": "10Y 4.88%"
+      "text": "10Y 4.86%"
     }
   ],
   "score": 0,
@@ -63,10 +63,10 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWF80RXVNek40Y1FnNjdWZlJVY1dHWEVwdTluMU9JNlNMYWxvM2VMRnJpdTdKUGh4dHNwd1JfS3hDTFBWUTRKV2c4aEpZdWFEbXhCUnl4SHA0N0ItT2U0d0UwdkREVGdTNk4xX0dHdFdJbjFUWVZ0eV8tSFNyQVJBc1pvdw?oc=5"
     },
     {
-      "date": "2026-12-08",
-      "text": "Copper Price Update: Q2 2025 Review - What's Next for the Red Metal?",
-      "src": "Investing News Network",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSnF2MEVNcHBVTnh5VU5UMmVqZlZhMlg4cDFOdDZmakxnc1RZbHJhU2l4ZFdxOWxvQS0ydDUzcm16YUxlOHNrZEc0bkhoU2N3Q1hIeHpXY0pVYVFnOHlSQzlPNUtmamU5eGdRaWpZYjI1aUFnU2xUX3d3NVB0UlJRVDFNLUdwcEZIMWNXNXZIa0hIX2Vhak4yVkZCNU1UU0pJS3pTeXlpTE40Zw?oc=5"
+      "date": "2026-12-14",
+      "text": "Closing the book on a disruptive year",
+      "src": "Recycling Today",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRC1Sdjh5ZGNXTEh0TGxIemFScE9oUklLRGp4SDctWEdzVjZPa0VfSUwwZnNYVklDWGdYQ0pNYm93YUNUN2NwZWNyczg0S0h5RTZpXzdaUHBIeUdiQmk2VGw3NU1rTXBDQng3a3NvS0dYV1ZJUVFKLWdVV3hPZWN5bnFYVUtGRXZSdDFSUkJ1RnlWLXNrVFpZUlVaZXpySl91U3pjUnBWdw?oc=5"
     },
     {
       "date": "2026-12-13",
@@ -81,19 +81,19 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SQ2Nabm03OUlIXzNjTTYyXzZRQjdCOTFlY0JkSWt3VHNtRXRYa0ZtTk1EMTlLTFN2dWQyN0VHVUVMRzhObkFfNmoxV1M?oc=5"
     },
     {
-      "date": "2026-12-07",
-      "text": "Commodities Quick-Take",
-      "src": "TD Economics",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdzhQMEluOXcyYldUZm5tZnNrU2R1QTRGQkt6UVYzUEVpamVHcXJHWFJPaDF6b095Yk1iU0NlbU9YQlVONnhRb1l3M04xWFJmOVRLMFdSYTZDeDA?oc=5"
+      "date": "2026-12-14",
+      "text": "Teck, Freeport and Southern Copper compared as copper nears 52-week lows",
+      "src": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRVVHaEZHY01ONGtQSGNXWU80TV9xd2czWlRTUFJUWHJzUWNVNDk1TkJQblVEaGpmYlJnWF9WWHM0amxjVV9YT2ZhWFB3ZU9QRm1pRHZ1MUxMZmNGcHJRNC0yUnNZX0FDb3NjczA0YWlja3lvRHNzNkVZaGlhd3lEOVlfVlpibGVISXU0NkdPbEVpby02NjM0UW90b0o5czFxOXVqbExJMDRFb1RzeVQ0VmlRbUhqYjZvYWN5QVRSZ2VERVNkUDNyOGs5RTA?oc=5"
     },
     {
       "date": "2026-12-10",
-      "text": "BRP Inc. (TSX:DOO) Lifts Q3 Revenue 9.8% to $2.47 Billion as Tariffs Weigh on Profit; Revises Fiscal 2027 Outlook",
-      "src": "kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZjNYa295TDJqaUt5bWljNWdnNzFkb1BrSlN6b3J1VktZR2hKdDNIak5Nc19yOUt6NFNBRWRKZE1wYi1GVzVxeUNZLXVqRkNfZEo5R0hrSVpGai1Qa0dLZlJnWVowYVY3ekVFekJvdzl2Wm1yenZ3d1NINWU0RWYtNE1jRURRUXFCS3VRSEJkQm9KOE1iaW5LZ1Z6VGV1cm1oMDktcGNLWEZnVUtBSDEwSXBoZlFRZlU1bkFNb3dtUWVhTGNvVXpJY1Z6eEZhd3JKVVhJdndrUQ?oc=5"
+      "text": "Mexico-US Exports Surge 22.6%, Trade Deal, SCJN VAT: Week Trade",
+      "src": "Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVNueFEwc0NNTExyVWZIcGgwRXJYV3lLQ0JZQWJKbzJPMXE1TVFPRzhpTHhHWTdzc1ZhR01rN2NiYWV0ejMtZGhlWllGTGNIUDdQZGlTODJEVk84UTNsZ0VZRW9jUGxxcDBseWVUV2MzdW1ldGthOFE5UHVINllMLThiS05mZWtlWUlUdFE1NEg3UWhiRGtkVl9RM3doTWVuVE1wa3RXeTkyYUlSVUkyM2ZR?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-14"
+  "ai_date": "2026-12-15"
 }

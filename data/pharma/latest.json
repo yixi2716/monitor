@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-14",
-  "hs300": 3989.75,
-  "hs300_chg": -0.68,
-  "med_etf": 0.388,
-  "med_etf_chg": 0.0,
-  "inn_etf": 0.793,
+  "date": "2026-12-15",
+  "hs300": 3991.54,
+  "hs300_chg": 0.21,
+  "med_etf": 0.385,
+  "med_etf_chg": -0.77,
+  "inn_etf": 0.788,
   "inn_etf_chg": -0.63,
-  "cxo_etf": 0.339,
-  "cxo_etf_chg": 0.3,
-  "tcm_etf": 0.904,
-  "tcm_etf_chg": -0.44,
+  "cxo_etf": 0.335,
+  "cxo_etf_chg": -1.18,
+  "tcm_etf": 0.926,
+  "tcm_etf_chg": 2.43,
   "meddev_etf": 0.437,
-  "meddev_etf_chg": 1.16,
-  "vaccine_etf": 1.822,
-  "vaccine_etf_chg": -0.65,
-  "hsi_health": 22227.41,
-  "hsi_health_chg": 0.0,
-  "hs_inn_etf": 1.22,
-  "hs_inn_etf_chg": -2.01,
-  "tnx": 4.88,
-  "usdcny": 6.6781,
-  "excess": 0.0,
-  "north_money": 291860.43,
-  "north_date": "20261211",
+  "meddev_etf_chg": 0.23,
+  "vaccine_etf": 1.844,
+  "vaccine_etf_chg": -0.02,
+  "hsi_health": 22103.03,
+  "hsi_health_chg": -1.03,
+  "hs_inn_etf": 1.202,
+  "hs_inn_etf_chg": -1.48,
+  "tnx": 4.86,
+  "usdcny": 6.6985,
+  "excess": -0.98,
+  "north_money": 189552.38,
+  "north_date": "20261214",
   "news": [
     {
-      "date": "2026-12-14",
-      "text": "追回医保基金312亿元；未来逐步实现集采药“定额报销” - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWGNsc3Z0bGdUbFdBSGZVV242V2YycEFLRk54aDFfYzhQQVd3VEN2N0xobV9ySkF1MW5pWTZfMkU3a29QUWtLVWc1QWJZTjdvSnhYSEF1V25XVVRkUUJ4Nlg2SnVqbG5INEtDSHJLaDlsdEFDWU1rbGRBRFRSSFZkNkhnamZvcHktSDBuaw?oc=5"
+      "date": "2026-12-15",
+      "text": "每周医药看点（12月7日—13日） - 中国食品药品网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42M3VBT3pGSHNQaFJ4Y2N4T1UzY3o3Q3RFdG83aDJVMS1BcDdVQ1lXa1BrMWc4NnRVVXNhLWFDNi1xM2lGWC1LU1c3YXhoLWpwRUo3V3VDeEJrMDdyTjJF?oc=5"
     },
     {
-      "date": "2026-12-14",
-      "text": "循规·观变：2026年医药合规新规下医药企业学术活动转型与医务人员行为洞察 - ByDrug",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVG1kdUxSWHZqSFhmOEZ4V0pJYjZvc1Y2WDh6WEh4MGo2eDdtUnQ4aDdDSWFYVkdfMlhCT21zdC1mVE1adUpkZXdHQ1BKMHU1S1pQXy1yOEhpZkJxZFRIVEFZNHB2SGVFdUNBVlYwMnhQN0tUTUh1SjFvU3BrTkhIMw?oc=5"
+      "date": "2026-12-15",
+      "text": "院企精准对接，“广货行天下”生物医药产销对接城市联盟专场举行 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUUtTN2FZMkxHcjRndEF1V3NLYWcwT2pfaEJvSFFmOXloZUF4NG1BYWxoc3dCZU1tTzJrX2VvYXVsZXhQeGJpZTZzbXo1WmZoS2RHY25Zbm1DVXRaMlNodGMxNEZWRXZrSHRsYU5UZVdHc0VQcm52c1JaRkhnb2xZQnFZX2tVbFlBMklxNA?oc=5"
     },
     {
-      "date": "2026-12-13",
-      "text": "新华健康｜广药科创：AI+医药从场景走向产业 - 经济参考报",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLWVhWkl2OTMzQzdnTHYxU3duX1ZtSTBTVklSdThJaUt5T0doTk84TV9ybnNZbEFHOUNURVlJV2VUUkh2dzA2NUFMd1UyZFpfdWlsb0dsa3ZOdy1IZkFkTVc5a0RzakhUTkRZVmEtbUtndGQtTWk2dGxuSkRNNzlwaw?oc=5"
+      "date": "2026-12-15",
+      "text": "多款原研药也享“团购价”！65种集采药品落地陕西 - 西部网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54SkJOOG9FaVR0ZmxWUXQwX0dKSVBseFRDUnJjQndKZjB1Qm1tUEFpcm1aZTh3UlZSYUVvY1N6bjV5eHJhQlQtUVB4d3Q3ZEk4aE1nUEtJVC1uVmtHYk9QWXBQQXE?oc=5"
     },
     {
-      "date": "2026-12-14",
-      "text": "来凯医药-B公布乳腺癌III期结果 进展或死亡风险降67% - 观点网",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92bUUzNjM2cjVHa2k4WHFJY2cyNW1BRmFFTUVscWlOdWlZYUptenNORWtPaVhOM2VncENObGxBM1ctSmotenlkSW1FQ2VvMGd2aEpFb2kwVUppWlRCZHRGNw?oc=5"
+      "date": "2026-12-15",
+      "text": "一品红：创新药APH04415片临床试验获受理 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VTzlJdDVPZGhGZzRYcm03VjcxSGtrMHAzNEhSUXREdzhPTVBYS0tzX3FtN2ZKcUtIUVR4VHR6ZHpWZFFwSmVDYmZvZVNrSWR5NmZSQk9HUGNmM3FScEtYc1Jn?oc=5"
     },
     {
-      "date": "2026-12-13",
-      "text": "北上海生物医药产业园启动2027年生态焕新行动 - 上观新闻",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZEYxYTA4OFFLRHMxeHhaa3A5aVBJZHVuSFdEVGVrcEZpUW1Zd3pVVEpsR2N4WnVlV0d5SGlFbTg5Zk83WDNWQ0M2MnAtbF9EZWg2NE5pQTFFdw?oc=5"
+      "date": "2026-12-15",
+      "text": "女性肿瘤负担沉重 中医药助力守护“她”健康 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kbC1FZjlwUnpsWUQ0amV1REVQOTNFQUEzZUk0WXJRVmttMW0wdFM5dTMzc0ltTGxRU2JTX2FQT1BaX1VzeVdVaThoWEFEMEdXbVIxbXlITjc3SURwWG51ampMN2hkXzdQQ0djTVBFN1I?oc=5"
     },
     {
-      "date": "2026-12-14",
-      "text": "迪哲医药公布2026 ASH血液管线最新进展， 持续夯实淋巴瘤和血液免疫领域差异化优势 - 美通社",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0weWNsTFBBRlNyZXdFQWRNWW5UVlRtQjN3YkxPeHpnSUhjUXpOaElPcHpLdVYwa005WlB0bTJtOVRiMGNkeDlPcVVZemlhOHY5eHBYaDQzSQ?oc=5"
+      "date": "2026-12-15",
+      "text": "里昂称中国创新药牛市成形 估今年医保体系创新药支出超3000亿元 - 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95NExqdWw2aUtrNXE4UnpzN2FxaE5ILWdLMnpGck1RSnRxXzZjZmVZdXVZNkdMbjBlWWxNeHBXRVdCY0xkMFd4Q3lBeXhtMkpiYmh0bk90TV80Sm5RNEJMLU1R?oc=5"
     },
     {
-      "date": "2026-12-13",
-      "text": "2027年哪些新惠民举措持续减轻百姓医药负担？ - 上海热线",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zSjZBMU15NE9rQnpEdTBmWGxHQzJpR2wzY2lYMmlFVS1KNUk5MU1FMWYyN0NYTGlpcXVGTVhNVmZWQ3pBb09SeGdHclptY09XUFZYTm01T3UwQXlSVGZPRWVZVzBZdjR0M1ZILWV1dFRlWTR1MG1CYm55NEF5dw?oc=5"
+      "date": "2026-12-15",
+      "text": "11:09:54【标的指数收涨0.15%，南方基金旗下港股通创新药ETF南方（159297）当日成交约1.85亿元】 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45Rko2WkxUdmtYWWtyM3Jvd0sydmwxNHNQSi1lQWtCMXBfWml4c3ItTmhCY3NfY0Jnd3lIQ0h4TFpwREs3Vy16eQ?oc=5"
     },
     {
-      "date": "2026-12-14",
-      "text": "国家新版医保药品目录下月执行 创新药惠及患者 - 中华网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xM2tHZEplcDZHM25ZZ05Vc1d5ZXh2N3BzcV9sd3N0RFZycUxJbkxlYmZPVC1oMzRCUjY0VndqSWQzNW13VHRrYTJqeTNLVVBMWWJtZC1ac3l2WjhGcGVuVExCVkhZUGZLWXBTbnVIR3g?oc=5"
+      "date": "2026-12-15",
+      "text": "医药生物行业周报（12月第2周）：医保赋能创新迈向机制闭环 - ByDrug",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVHlOVUw2ZEh3TXVRZmlSeWFqU3RYU1QxbE4teTk3djBvQ1NyZnhWRFVjTksyTk44TnpCbkwtUEx3NW4xTHZkSHdFY3M0NV9odDBhYmU4THJaRzVtQ1JzMDIwWnl0R09Pc1lJNzR3NjQ5QlRyV1E1Zl9nRU92TGhISQ?oc=5"
     }
   ],
   "ai_analysis": "",

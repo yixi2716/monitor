@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-11",
-  "hs300": 3989.75,
-  "hs300_chg": -0.68,
-  "solar_etf": 0.644,
-  "solar_etf_chg": -1.23,
-  "newenergy_etf": 1.822,
-  "newenergy_etf_chg": -0.65,
-  "storage_etf": 1.298,
-  "storage_etf_chg": -1.14,
-  "tnx": 4.88,
+  "date": "2026-12-14",
+  "hs300": 3998.25,
+  "hs300_chg": 0.21,
+  "solar_etf": 0.656,
+  "solar_etf_chg": 1.86,
+  "newenergy_etf": 1.842,
+  "newenergy_etf_chg": 1.1,
+  "storage_etf": 1.313,
+  "storage_etf_chg": 1.16,
+  "tnx": 4.86,
   "usdcny": 6.6781,
-  "excess": -0.55,
-  "dd_from_high": 0.4556,
-  "pb_ratio": 0.1333,
-  "turnover_ratio": 0.675,
+  "excess": 1.65,
+  "dd_from_high": 0.4455,
+  "pb_ratio": 0.1,
+  "turnover_ratio": 0.917,
   "stocks": {
     "tongwei": {
       "close": null,
@@ -46,44 +46,44 @@
   },
   "news": [
     {
-      "date": "2026-12-13",
-      "text": "国晟科技三家光伏子公司停产满三月被ST 组装产能先出清 - 同花顺",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zUDBYT3FjcmtMS1NXLVk5RDhOMDFDZ1E4TVN6VjlxYm5mZ0V4TG9OUHc2WXNtVHF5dHVUOFhveWhtUGtGSVR6SlRCZVRMVTdHeDFHb2pHOHZRVWhfblpKcQ?oc=5"
+      "date": "2026-12-15",
+      "text": "蒋鹏对话2026光伏行业年度大会：顺势而为，则无不治 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56T3Z3WDVUQkpDMmlRRXVsM3VhQ3ZrLVJFQjlTTzVtckRHVXdMUzVhR3NqMzNpQ25XVkEtZV9xOTNBQVZIWkIxdC0tam1qWWFTVzVoaWUyeWQxeHVl?oc=5"
     },
     {
-      "date": "2026-12-13",
-      "text": "洗牌浪潮下的江苏光伏：中小厂商排队破产重整、清算 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkdwbWFwYlR4ZlBMOGF5TWxnTi1OMnlOSklVbWhmREg2aHJxVnZSdDZ0TkdTWlgyU2Z4ZVhIU0NuVWxUUGlKX09ZN19ld3g0dWFOaGVuX2NnZks0dk50SE90R1k2RGNUVk9GX3E1c1RQNWpPNFB5a2RORWV3UjB2NFZTX0dqbmJGc0kwbWVmRHl0UGpYRFE?oc=5"
+      "date": "2026-12-15",
+      "text": "英杰电气：光伏订单转化及收入确认节奏受客户验收计划、项目调试进度等多种因素影响_公司新闻 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tWFp1dDBwRVFUeTBHZmtFOEQtN0JNQ0JJb0dSaHo1Q1E4MFdhc1hIbjlxbHNjTFlFcktVd1RXa0ZlbkdVS29qc2lRU0pYbW4zZnJRdk1pX0ZQbWcyTUtwWFp3?oc=5"
     },
     {
-      "date": "2026-12-13",
-      "text": "格力电器获得发明专利授权：“转子组件、电机、压缩机”_专利_经营动态_数据解析 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFRUZ3V3ZwbmV0Z0haZXEtWDZmLXdxeGdnYW5EZFpNU2h0clpSdVdzbHV5SmJIV25kTnJ3SWxwRXpaNmFEbm5yS0FPNmVHaUcxT3VKRnRCUU5tYlJ4Y1QwYVRB?oc=5"
+      "date": "2026-12-15",
+      "text": "又一HJT电池、组件企业成“失信人” - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3c1dHRjdGlQanUwUEkzWGFEOThSM0QtWWdjUUpTOUd6WkpBUElEdGstWlhuclZMQVJUSG5HNlFOWHllekJMbFdZSUJ4ZEdyLUpxMTB6RFRhNFRMNnRhVjVQUEtZSEMwQ0pRTEtyeDBiV1hNYmJCYzZiWW5BRGUtcGQ4a2VTVFds?oc=5"
     },
     {
-      "date": "2026-12-13",
-      "text": "大兴机场高速分布式光伏项目并网发电 - SEMI大半导体产业网",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TSzFuMUJzUzBWU1dpWmhpX1N1TUNtdEZzSjItLVY4UzI1NUh0alFBVl9pME5yN2lScV92dDBvVF9zM2xHQXBnWmk5TXJqdTdiMS1WalkxRHlNY2g1WGxj?oc=5"
+      "date": "2026-12-15",
+      "text": "预计2027至2028年硅片需求较旺盛，AI需求外溢至功率器件 - 国际电子商情",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RWHdlSWM4b3VGdWlrd3p3T2dmM2VtTWVPN2U1cVVHR0JOZHRXa1BEazdBMzl2d3ZXaHhJM2FhMzRnektELXNubmVkREUyU0lETHc?oc=5"
     },
     {
-      "date": "2026-12-13",
-      "text": "超7600万，又一上市公司“逃离”光伏 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFU3bm1fb3otRmlaR2lqNW1XOXliMHp2LW9EdTVQd2tDT1VIeVYtVFhFTUxkbUMzU2tGU295U1pYZWg0RXUtQWtySEhLbE9hQ1lWcmJFZXRWejdNS0haUGE4OUk5cXdUNnc1VEJHOWdPZ0ZBdVM0Q2Jja2MtNVFxaWE4ZS1Eb0ZS?oc=5"
+      "date": "2026-12-15",
+      "text": "27至28年将是需求较为旺盛的阶段 AI需求带动硅片行业景气回升 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhX0YzM3c0Y0hkaUwzTnY0SzZUMGE1RG9UcmpjdzdsQ21fQ19GZXA2blhKQW5iUW9Xek5IcHBaellkQV95VnllaQ?oc=5"
     },
     {
-      "date": "2026-12-12",
-      "text": "S214吴兴至建德公路胥高线边坡光伏项目并网投运 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iLThMZkZlc01PXy1tSVBGaENIRHdObzFuVTZCdGViVHpRcklZTmg4QTZ1TzVBNVRVZEx6eEpIUHpDTnlSak03dlV3Ui15SVR6cWplOGZlWThwVE52?oc=5"
+      "date": "2026-12-15",
+      "text": "7.6GW！国家电投2027年度光伏组件框架采购启动 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OOWhlb0JxZ1JyQ25XUU9HRjAtMDBtcXlwcDJjazBWcGI3TDQtT2tHSVJGRm5uRGFyd2lvNzY4cHFDa3ZSVWNZN0FEclUwcFpOOS1YcElTTHN1VE80?oc=5"
     },
     {
-      "date": "2026-12-13",
-      "text": "潮间带里的 “绣花工程”，连云港筑造海上光伏重器 - 凤凰网江苏",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5McWRpVEhKYW1sb1BnU2JPeXFnREduRlBFU0RJNENkNjhzM2FNWEVYejFVUWtScjlQV3UyOUhpRS1HYnlqVm1MMGxn?oc=5"
+      "date": "2026-12-14",
+      "text": "港股概念追踪｜光伏行业深度调整 供给出清推进叠加2027年需求预期改善 关注产业链修复机会(附概念股)-证券之星 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51MW0xMTlDc2steVlqTFJEcGRXaS16SkEzcm9mTlY1dERVNFJwMFgxc19fb19nZDRMSk42eUN4UFFNdGFINkZ6Q1BOOW1rTUUtaDExN0hTbFJpcE5DRmc?oc=5"
     },
     {
-      "date": "2026-12-13",
-      "text": "天合光能联合行业头部企业启动光伏组件质量提升工作 - www.mrjjxw.com",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3djVsUFdWOEtXTkxwMGExT2VYTURlUmNTcTFsS0ZpeERnaVhxd2Q1VnJqcWE0NFNQa0JEMmFRRWhKbXB1VEc3RDBhcU4teVcyemtaTnhKOTVQbjBZN1BxckNMNmJEQQ?oc=5"
+      "date": "2026-12-15",
+      "text": "14.6GW！国家电投2027年度光伏组件、逆变器框架招标 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CcXY1VkVBTnBYT0d3aE53dWZYOXpnWGtQUk82WXFoaEZ6ZEpDZlBOb1V5RFgydTJObkpvRVVYckFlSVJGaUdPSGJlNU5hbkx0SjVOcHdfQnNhbFdJ?oc=5"
     }
   ],
   "ai_analysis": "",
