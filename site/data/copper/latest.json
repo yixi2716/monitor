@@ -1,60 +1,60 @@
 {
   "date": "2026-12-16",
-  "copper": 5.3525,
-  "copper_chg": 0.7529411764705785,
-  "ma20": 5.528074999999999,
-  "ma50": 6.067420000000001,
-  "dxy": 105.99600219726562,
-  "vix": 25.399999618530273,
-  "tnx": 4.8389997482299805,
-  "wti": 76.66999816894531,
-  "cu_oil_ratio": 153.9093365307997,
-  "shfe_cu": 90000.0,
-  "shfe_cu_date": "2026-12-15",
-  "shfe_lme_ratio": 1.059,
+  "copper": 5.33050012588501,
+  "copper_chg": 1.6591949905137238,
+  "ma20": 5.462375044822693,
+  "ma50": 6.024920015335083,
+  "dxy": 106.61199951171875,
+  "vix": 23.479999542236328,
+  "tnx": 4.890999794006348,
+  "wti": 78.33000183105469,
+  "cu_oil_ratio": 150.0284298840591,
+  "shfe_cu": 91500.0,
+  "shfe_cu_date": "2026-12-16",
+  "shfe_lme_ratio": 1.081,
   "lme_stock": null,
   "lme_stock_date": null,
-  "shfe_stock": 33258,
-  "shfe_stock_chg": 10063,
-  "shfe_stock_date": "2026-12-15",
-  "lymy": 12.4,
-  "lymy_chg": 0.4,
-  "tl": 4.48,
-  "tl_chg": 0.67,
-  "jxt": 29.66,
-  "jxt_chg": 0.47,
-  "cper": 31.47,
-  "cper_chg": 0.0,
-  "copx": 58.6,
-  "copx_chg": 0.0,
+  "shfe_stock": 30056,
+  "shfe_stock_chg": -3202,
+  "shfe_stock_date": "2026-12-16",
+  "lymy": 12.35,
+  "lymy_chg": 0.0,
+  "tl": 4.45,
+  "tl_chg": 0.0,
+  "jxt": 29.52,
+  "jxt_chg": 0.0,
+  "cper": 31.63,
+  "cper_chg": 0.35,
+  "copx": 58.67,
+  "copx_chg": 0.32,
   "signals": [
     {
       "name": "铜价低于MA20",
       "dir": "bear",
-      "text": "$5.35 < MA20 $5.53"
+      "text": "$5.33 < MA20 $5.46"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 106.00 > 103，压制铜价"
+      "text": "DXY 106.61 > 103，压制铜价"
     },
     {
-      "name": "避险升温",
-      "dir": "bear",
-      "text": "VIX 25.4 > 25，风险偏好下降"
+      "name": "风险偏好正常",
+      "dir": "neutral",
+      "text": "VIX 23.5"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 153.9，工业景气预期强"
+      "text": "铜油比 150.0，工业景气预期强"
     },
     {
       "name": "利率环境友好",
       "dir": "bull",
-      "text": "10Y 4.84%"
+      "text": "10Y 4.89%"
     }
   ],
-  "score": -1,
+  "score": 0,
   "news": [
     {
       "date": "2026-12-14",
@@ -67,6 +67,12 @@
       "text": "America’s Copper Future Leans Heavily On The Mines That Already Exist",
       "src": "Forbes",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTUdaS1dGX1UyOUV1amFzeTFuazJMTTJxNHI3VVEtVEhiYUF5Z0E2MHVLTGpPSEszTzR3aERuekJwXzFobHpVREhwcEhfMDhmOEQxcGZabXFZaXZ0dWhSVVpfN25uOFhDXzRfcFZLdEFZLUhjU2NTU09TZ0QwNE9JSlh2aVFLSVg5VzQ2andoaEEzeGxlU3pjeDFlU19XY3RRcnA0SXotT21jNXNtd2hrRFR6TDFWTFQ1Mmc1UU9YbzI?oc=5"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Top 20 Stories of 2026: #8",
+      "src": "the Electrical Distributor magazine",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82QXB4b3B0UDBMUTR0ZEpobmtMYzVKNWZJQ3dIMUtZcUZaSWZyOUlQS0U3NVVQbHRpU3cwM0RmNDluYnZ5ZjNfb0JCSjF4WjhHd1pNVjJXYw?oc=5"
     },
     {
       "date": "2026-12-14",

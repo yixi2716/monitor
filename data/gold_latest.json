@@ -1,61 +1,61 @@
 {
   "date": "2026-12-16",
-  "fetched_at": "2026-12-16 12:35",
-  "gold": 3711.4,
-  "gold_chg": -0.36,
-  "ma20": 3689.96,
-  "ma50": 3904.37,
-  "above_ma20": true,
+  "fetched_at": "2026-12-17 03:43",
+  "gold": 3660.4,
+  "gold_chg": -2.08,
+  "ma20": 3680.7,
+  "ma50": 3899.55,
+  "above_ma20": false,
   "above_ma50": false,
-  "dxy": 106.0,
-  "dxy_chg": 0.17,
-  "vix": 25.4,
-  "vix_chg": 0.0,
-  "tip": 105.15,
-  "tnx": 4.84,
-  "corr_gold_dxy": -0.25,
-  "corr_gold_tip": -0.16,
-  "corr_gold_vix": -0.62,
-  "basis": 35.78,
-  "vol20": 30.0,
-  "gold_silver_ratio": 86.47,
-  "usdcny": 6.7092,
-  "shfe_au": 798.66,
-  "shfe_au_date": "2026-12-15",
+  "dxy": 106.61,
+  "dxy_chg": 0.84,
+  "vix": 23.48,
+  "vix_chg": -7.56,
+  "tip": 104.89,
+  "tnx": 4.89,
+  "corr_gold_dxy": 0.09,
+  "corr_gold_tip": -0.28,
+  "corr_gold_vix": -0.6,
+  "basis": 32.56,
+  "vol20": 31.3,
+  "gold_silver_ratio": 86.44,
+  "usdcny": 6.7105,
+  "shfe_au": 796.96,
+  "shfe_au_date": "2026-12-16",
   "cftc_gold_net": null,
   "cftc_gold_date": null,
   "mode": "M",
   "mode_name": "M · 混合驱动",
   "confidence": "低",
   "evidence": [
-    "黄金与 TIP 相关性 -0.16，与 DXY 相关性 -0.25",
-    "VIX 25.4，与 VIX 相关性 -0.62",
+    "黄金与 TIP 相关性 -0.28，与 DXY 相关性 +0.09",
+    "VIX 23.5，与 VIX 相关性 -0.60",
     "多因子混合驱动，无单一主导逻辑"
   ],
   "signals": [
     {
       "name": "美元信号",
-      "text": "DXY 106.0 > 101，压制金价",
+      "text": "DXY 106.6 > 101，压制金价",
       "dir": "bear"
     },
     {
       "name": "利率信号",
-      "text": "TIP 5日 +0.39%，实际利率平稳",
+      "text": "TIP 5日 +0.15%，实际利率平稳",
       "dir": "neutral"
     },
     {
       "name": "避险信号",
-      "text": "VIX 25.4 > 20，避险买盘 → 利好",
+      "text": "VIX 23.5 > 20，避险买盘 → 利好",
       "dir": "bull"
     },
     {
       "name": "情绪信号",
-      "text": "VIX 5日 +23%，情绪平稳",
+      "text": "VIX 5日 +13%，情绪平稳",
       "dir": "neutral"
     },
     {
       "name": "实物信号",
-      "text": "GLD 5日 -4.92% 弱于期货 -3.82%，期货投机偏热",
+      "text": "GLD 5日 -5.45% 弱于期货 -3.72%，期货投机偏热",
       "dir": "bear"
     }
   ],
@@ -64,83 +64,83 @@
   "recent10": [
     {
       "date": "2026-12-03",
-      "gold": 3758.8,
-      "gold_chg": 1.97,
+      "gold": 3770.9,
+      "gold_chg": 2.48,
       "dxy": 105.04,
       "vix": 18.46,
       "tip": 103.9
     },
     {
       "date": "2026-12-04",
-      "gold": 3820.1,
-      "gold_chg": 1.63,
-      "dxy": 104.95,
+      "gold": 3783.3,
+      "gold_chg": 0.33,
+      "dxy": 104.9,
       "vix": 21.67,
       "tip": 104.21
     },
     {
       "date": "2026-12-07",
-      "gold": 3805.7,
-      "gold_chg": -0.38,
-      "dxy": 104.65,
+      "gold": 3784.8,
+      "gold_chg": 0.04,
+      "dxy": 104.64,
       "vix": 23.26,
       "tip": 104.36
     },
     {
       "date": "2026-12-08",
-      "gold": 3783.6,
-      "gold_chg": -0.58,
-      "dxy": 104.73,
+      "gold": 3797.1,
+      "gold_chg": 0.32,
+      "dxy": 104.74,
       "vix": 21.83,
       "tip": 104.34
     },
     {
       "date": "2026-12-09",
-      "gold": 3858.8,
-      "gold_chg": 1.99,
-      "dxy": 104.56,
+      "gold": 3801.8,
+      "gold_chg": 0.12,
+      "dxy": 104.65,
       "vix": 20.73,
       "tip": 104.74
     },
     {
       "date": "2026-12-10",
-      "gold": 3705.4,
-      "gold_chg": -3.98,
-      "dxy": 105.68,
+      "gold": 3745.8,
+      "gold_chg": -1.47,
+      "dxy": 105.67,
       "vix": 26.23,
       "tip": 104.95
     },
     {
       "date": "2026-12-11",
-      "gold": 3753.4,
-      "gold_chg": 1.3,
-      "dxy": 105.49,
+      "gold": 3743.7,
+      "gold_chg": -0.06,
+      "dxy": 105.51,
       "vix": 23.25,
       "tip": 104.9
     },
     {
       "date": "2026-12-14",
-      "gold": 3686.5,
-      "gold_chg": -1.78,
+      "gold": 3689.6,
+      "gold_chg": -1.45,
       "dxy": 105.92,
       "vix": 24.61,
       "tip": 105.15
     },
     {
       "date": "2026-12-15",
-      "gold": 3724.9,
-      "gold_chg": 1.04,
-      "dxy": 105.82,
+      "gold": 3738.1,
+      "gold_chg": 1.31,
+      "dxy": 105.72,
       "vix": 25.4,
-      "tip": 105.15
+      "tip": 105.07
     },
     {
       "date": "2026-12-16",
-      "gold": 3711.4,
-      "gold_chg": -0.36,
-      "dxy": 106.0,
-      "vix": 25.4,
-      "tip": 105.15
+      "gold": 3660.4,
+      "gold_chg": -2.08,
+      "dxy": 106.61,
+      "vix": 23.48,
+      "tip": 104.89
     }
   ],
   "macro": {
@@ -161,10 +161,10 @@
         "dot_plot": true
       }
     ],
-    "zq_price": 95.66,
-    "zq_implied_rate": 4.34,
-    "market_bp_vs_current": 34.0,
-    "market_expectation": "市场预期加息 34bp",
+    "zq_price": 95.65,
+    "zq_implied_rate": 4.35,
+    "market_bp_vs_current": 35.0,
+    "market_expectation": "市场预期加息 35bp",
     "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   },
   "geopolitics": {
@@ -188,12 +188,6 @@
       },
       {
         "date": "2026-12-15",
-        "text": "What is Pickaxe Mountain? Trump says US will hit Iranian nuclear site 'pretty soon' - ABC News",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDBUM2pSVUtoLUJURTA4cTljdXU4czh6eVVsdHhIOTZOTC0zUS1ZVnkzbmo5bGtSc0V1XzZnUHFOal9IN2d6VFdqRV9Pb0pIUlBNdDVwMHR4enplWmxqRkpkMnNZMnh3VmdLTmRUWXo3RHNDT3R1OEM0MlJFZVpyQTVWdjBTLXJzdzI4TXVEVzM1aVdwY2pVV1YyM0EwX2vSAaQBQVVfeXFMUFVpcFM1Y2RpSUNoNTNFaU9QVjVIUFNKOTYwd25fM3pmOGNkeWpUbzViNENEVE5sM1RPazJQOTl5OHp5SC1seXZwbWNiNXhUUThLUFJzRHpZdkZNemZkMEFxUDlRejl0Vk84Qm9NeXJwREJrOXZxaXk3SEZrZ281enlDbGJmRXBBOV9fRlAtX2EyRVNRdVNYREY4bTZQZXNJT0ZQNG8?oc=5",
-        "src": "Breaking News, Latest News and Videos"
-      },
-      {
-        "date": "2026-12-15",
         "text": "Trump says Eisenkot ‘equal with Netanyahu’ on Iran’s nuclear threat",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2R3MEZXWXFYcVZlYjBYdkxmaHJZSmdQNTJGMVVJWDRGWVQ3cldBX3BpVlAta1N6VWFWVVM5WmtfVUg1WXF0OXgzOGhTaHlnRk9wM1pPekxqT2YzQlpnR3FiblhEU1Mtc0wwV1lIRWJzeEQ1RzNCcnRJeDlneHZzSl9fenJjb1U4MEU4QVNya0h3WkRwYzdmNnpfd1dGa0pIMkg0?oc=5",
         "src": "Al-Monitor"
@@ -205,6 +199,12 @@
         "src": "Newsweek"
       },
       {
+        "date": "2026-12-15",
+        "text": "Trump claims US 'essentially won the war' in Iran, vows it will 'never' have nuclear weapon",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVG5wNjhJM2pvUEpkbTkyQVdseWxoelJ4Rk5sNEd1cmdvY2tyLXIwM3NPLTFsUVJmdndaMm9hQnZjc04yV1V6X3Itc1NJTHhWYl83VEZMLVRibUxmejdlR1NfX1ByRHJLNzkyajFCdUZfb2VTeWNLWDVMVEppUzVfOTQ1blhadmFQQ0U5OEZINDRJc0dMX1dfTkZ0OTZWTXlRcU9mTzNibGRSZHl5cEtBNWVmSVNOWVFqNl9HOXBLaFc1Nk5RSWdTSTFvZnRnOEU?oc=5",
+        "src": "Anadolu Ajansı"
+      },
+      {
         "date": "2026-12-13",
         "text": "Iran slams IAEA chief for describing US-Israel attacks on nuclear sites 'military success'",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXNqamtTZFVCaU1zQkNaR1JMWHdOVXR2VktBN3E0OVRjSjQyZldZeWp2bWx3RDBzRk1BUEhSdENpTTJtandFMldiNmF2NlRfX3JzOHQwdTBKa2V3c1VNTXZoQUFyNURTb2laUU94blk1R0wtZTVKYU83a1BrekpxM3VFaVczZjRjOUxtU1ZVdDUtWE43WVFBdUswNW1kcjBpV05NMlI0ZjgxanJoTm02RG9ZT2Q1Q0poS3F3TEt3?oc=5",
@@ -212,8 +212,8 @@
       }
     ],
     "gold_impact": "双重作用：局势升级→避险买盘利多黄金；但同时油价飙升→通胀预期→美联储更难降息→利空黄金。当前谈判窗口期，油价波动会直接传导到金价。",
-    "wti_price": 76.67,
-    "wti_chg": 0.72,
+    "wti_price": 78.34,
+    "wti_chg": 2.97,
     "news_auto": true
   },
   "ai_analysis": "",

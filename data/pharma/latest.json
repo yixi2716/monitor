@@ -1,68 +1,68 @@
 {
   "date": "2026-12-16",
-  "hs300": 4003.67,
-  "hs300_chg": -0.17,
-  "med_etf": 0.386,
-  "med_etf_chg": -0.77,
-  "inn_etf": 0.792,
-  "inn_etf_chg": -0.38,
-  "cxo_etf": 0.336,
-  "cxo_etf_chg": -0.3,
-  "tcm_etf": 0.912,
-  "tcm_etf_chg": -1.62,
-  "meddev_etf": 0.434,
-  "meddev_etf_chg": -0.91,
-  "vaccine_etf": 1.865,
-  "vaccine_etf_chg": 1.25,
-  "hsi_health": 21943.49,
-  "hsi_health_chg": -1.74,
-  "hs_inn_etf": 1.219,
-  "hs_inn_etf_chg": -0.81,
-  "tnx": 4.84,
-  "usdcny": 6.7092,
-  "excess": -0.6,
-  "north_money": 171448.81,
-  "north_date": "20261215",
+  "hs300": 3995.2,
+  "hs300_chg": 0.1,
+  "med_etf": 0.385,
+  "med_etf_chg": 0.26,
+  "inn_etf": 0.789,
+  "inn_etf_chg": -0.13,
+  "cxo_etf": 0.335,
+  "cxo_etf_chg": 0.0,
+  "tcm_etf": 0.925,
+  "tcm_etf_chg": -1.95,
+  "meddev_etf": 0.438,
+  "meddev_etf_chg": -1.37,
+  "vaccine_etf": 1.845,
+  "vaccine_etf_chg": 0.54,
+  "hsi_health": 22126.36,
+  "hsi_health_chg": 0.0,
+  "hs_inn_etf": 1.203,
+  "hs_inn_etf_chg": 1.33,
+  "tnx": 4.89,
+  "usdcny": 6.7105,
+  "excess": 0.16,
+  "north_money": 175080.58,
+  "north_date": "20261216",
   "news": [
     {
       "date": "2026-12-16",
-      "text": "中国医药拟5.85亿元出售子公司股权 回笼资金支持医药工业研发及优质标的并购 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCenMwV2plTlU0R3lkV2J2R2lhRWw0MEdkbWFUVUZBZGJsTlhJNDVWYTZRcmJ3SUg0OVB4bk1JV2h0M0c5dXkxbW1QUk1iSFVJTW81QkROYmFHOENTbEQ1RXNB?oc=5"
+      "text": "“三进”集采药品省级清单扩围，药店前移如何接得住？ - 中国医药创新促进会",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9keWZKNmNNTGROUUV2QmVqVnlWclpZUmtIclV3U0wxOWVkejZIbDlMLWhRaFlVQ3BSdDA3cmE2djN4R25tck9jdjg3LUFMUm1FbnBicWswOGh3X0RSV0twRzBPbWJIX185U0prUWc5ZlNZUXhqMFk2R3VB?oc=5"
     },
     {
       "date": "2026-12-16",
-      "text": "中国中医药报整版刊发 | 仁术勤和 七秩宽街 - 北京市卫生健康委员会",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15LXU1VlBjbzMyUXpWekhacDZoY0liRmlXTVZZS0I3MHkteVFEUUQtQUVJWG5VX0ZPX0pTNUlMWXVLSnNyNWZfaDg3Z2hfdFplUUE2RWhrdnBCSllfbTZoamZRcEhiNFJSTlBab3ZhQjNCc1NxTE1mdVg1aDQ?oc=5"
+      "text": "聚焦中医药改革与发展，中华中医药学会改革与发展研究分会2026年学术年会在南京召开 - 经济参考报",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcTNHWkd5dWxTaEhzT1BkZkRuTTJlaUJRR0piTFBqbzlhSzZZeDk1b25BSk1UNmY5THBqWTRsWWI1QnpVRXVENWZCdklXUzlCaWZUV2N4YjZidVpOU2tQMmFUMTd2WmxYNmlCZnNCeE9uX04tcDZVSGh2UTJpeFVZaw?oc=5"
     },
     {
       "date": "2026-12-16",
-      "text": "【独家】美团医药健康会员卡付费用户超300万 - Jiemian.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zNVNfVHFmVUlFcC03NG5wVTI4NWpjaDZYa3RXYjU5Z1BhSkJCY2d6LW0yTDhSU0ZfTWNrbWRmQ0pNTUdpam9JdzQ5RkNCYnRFX0lXSWJobno?oc=5"
+      "text": "筑牢科转业务管理安全防线 市医药卫生科促中心召开优促计划风险管控工作会 - 北京市卫生健康委员会",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5QmRuNEhPN0dac1BvWm5FRDRvdGpCT09QTkdfaW9rMmhfRUFKQ01kMnNXaVoySm54UEFld2dqbDRCcEFBTTFqQmJ0TDFHNUJHUDVRRVFLakFHSjk1SWlQbkJVb0M3MVNWd09kcFNqX0V6NmtuSDhnT044Qkw?oc=5"
     },
     {
       "date": "2026-12-16",
-      "text": "绿十字制药刘松强：仿制药生意逻辑生变，药企加码创新药赛道 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORWIwT1hvVjVkYnBFVVhsWUJiMjQ1anYtZ2FxRlZnZlNaTGhONEotQ3hzUE91UmdHb0czYU84c3I0UE9vYzBpeFZ0MTBtbGcxdEZCOHllNzRWbmZ3ZWl3dXF2VzNaTTNzcEJVeVNnVjlmQzFfVXNTX3NhdHFEOTg3bm5mRnVPZTVEdTZlMw?oc=5"
+      "text": "聚焦生物医药赛道！ 宝山这场职工技能竞赛亮点满满2026-12-16 - 上海市人民政府",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTmRaRzloWGN5alVUNmRFdU1QT3VlQ3ZIOVJZbDFSbmludndUUDJobVpzNGZJb2U1NW5kbXcwLXhRZWhJaklPbTdVdVNXdjJSOWZ0YVl6U1ZYRlRvcWh4WEFuNXR3MXNrNVBhTG5ybmNtT05YM0g5ODFoWGM4LXNkbmgxc0lQZ3pOX2c?oc=5"
     },
     {
       "date": "2026-12-16",
-      "text": "10亿欧元大单提振医药股 瑞博生物和来凯医药均涨超6% - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlhsOGV0VmxwQ3VlRE91ZzhwYTMtS1o4UTJmYkJSRmNZcFl6OS0wVnBzQmwzbVg1TTktME5JQnd0RWp4U3RmRFNab1V5QXhxeUhyRmpqZlpGNGVjTWl3UjA0Yk9Tb3o1TnBNam1aSXdMeHRYZjlDSjJ0MnZUZnVvLVZlVTZjS09K?oc=5"
+      "text": "园区创新药企双药入医保，全球化布局提速 - 苏州工业园区管理委员会",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMkpuaUlid1RhTkVOb0kxYW5lTi1OakR3c25nbDZhdGlQSVRiQWpzSC1TRmNvRkoxOVFvOFNadHEzTE1uRzFueXUzOGowdnpZSkcwTmJ2d2RyT0xMRWJJQ1UxY25vcDZkOVk5YmNUSFNZWU16WG1kQlU1V29aUXV4czMxb19NeVk1LUE?oc=5"
     },
     {
       "date": "2026-12-16",
-      "text": "美团医药健康会员卡付费用户超300万 档案用户同比增20% - 观点网",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ITUYzX2M5TmVraElrdV9rbHYyNGFSU3UxYmxuQ2Fud2xWMVFyVnA0cVlRa3FKaEoxWFRpM3VNbzdxR1BpSjJ0NUlKSUZZN3RlSm5Vc0VzbEhfUV9IR2c5REN3?oc=5"
-    },
-    {
-      "date": "2026-12-15",
-      "text": "每周医药看点（12月7日—13日） - 中国食品药品网",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42M3VBT3pGSHNQaFJ4Y2N4T1UzY3o3Q3RFdG83aDJVMS1BcDdVQ1lXa1BrMWc4NnRVVXNhLWFDNi1xM2lGWC1LU1c3YXhoLWpwRUo3V3VDeEJrMDdyTjJF?oc=5"
+      "text": "中国医药：拟出售三家医药商业流通资产 推动“创新驱动”战略转变 - 证券日报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tSTJGdkFZQjVLQXpyelJOVmdHeF9LdlYtQm5VWEVUUU9mQmlBdTl4RWNoeEUwMGFESkR3OWMxZDFjMzB1a1ZFS2o5QlVFOGRabFJEMU01NUtUM2RPYXZxNExwWlpuQ1lra2d3?oc=5"
     },
     {
       "date": "2026-12-16",
-      "text": "从“数据可信”到“智能可信”：以可信AI空间释放医保数据要素价值 - 财新",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sNFlIejVQVU9ScmFQZ3BGd2d1MzFjSDNSdGE1dF9hV01JRlFhSHVhbUdyWXByTXp4d1pvV3o2MFBlSXMtUW5VcWhKcjZ4clJlZTJtREt6Vlo4aHpnRlFLeXNB?oc=5"
+      "text": "国家药监局批准1类创新药上市 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDajVscVJCbmZHLUFrN1hxNlV1T1ZpX09JdEk5M1owckhoQ2QxSEFSOUpXU214cnk4eGVETFNXb0xSeXFJc05DeHljeVNEUEl3U092ZktIbDRlTF9aR0JWdDg2U0RjUVox?oc=5"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "港股收盘 | 三大指数集体调整 光通信和医药股逆势走强 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QTC1KYzA0N1loMzFtWDNCQWo5OHFKTU0xaFoxeDlvaGkxcV9ZT2NvQ3ZBSjhITlhyWXZfT3B1eGxBUTVrZ1o3Ug?oc=5"
     }
   ],
   "ai_analysis": "",
