@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-14",
-  "hs300": 3998.25,
-  "hs300_chg": 0.21,
-  "solar_etf": 0.656,
-  "solar_etf_chg": 1.86,
-  "newenergy_etf": 1.842,
-  "newenergy_etf_chg": 1.1,
-  "storage_etf": 1.313,
-  "storage_etf_chg": 1.16,
-  "tnx": 4.86,
+  "date": "2026-12-15",
+  "hs300": 3991.33,
+  "hs300_chg": -0.17,
+  "solar_etf": 0.651,
+  "solar_etf_chg": -0.76,
+  "newenergy_etf": 1.845,
+  "newenergy_etf_chg": 0.16,
+  "storage_etf": 1.312,
+  "storage_etf_chg": -0.08,
+  "tnx": 4.84,
   "usdcny": 6.6781,
-  "excess": 1.65,
-  "dd_from_high": 0.4455,
+  "excess": -0.59,
+  "dd_from_high": 0.4497,
   "pb_ratio": 0.1,
-  "turnover_ratio": 0.917,
+  "turnover_ratio": 0.783,
   "stocks": {
     "tongwei": {
       "close": null,
@@ -46,44 +46,44 @@
   },
   "news": [
     {
-      "date": "2026-12-15",
-      "text": "蒋鹏对话2026光伏行业年度大会：顺势而为，则无不治 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56T3Z3WDVUQkpDMmlRRXVsM3VhQ3ZrLVJFQjlTTzVtckRHVXdMUzVhR3NqMzNpQ25XVkEtZV9xOTNBQVZIWkIxdC0tam1qWWFTVzVoaWUyeWQxeHVl?oc=5"
+      "date": "2026-12-16",
+      "text": "光伏0.360元/度，涨8.11%，湖北机制电价竞价结果公示 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41RnJBbDlMRzJ5WV9qNWZaUDZuU3NFQ3ptRU5pX09kcEtjVjhBWGNWc25pX2FhZmRPNVgwcFA2c0NnXzgxZnotXzNxZWt3cjVuSEJTSFNDNDViUk5V?oc=5"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "青海骅麦光伏电站年累计发电量达1.8亿千瓦时 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Kc0tmcFpHWWFTZGxJWUd6M090aUpVaWtrRHRVME81aDkzLWNIMVkyOXlxZzFQWDBmaHREYjJGQmFJSUpIa3c3ZzR1WXhQWEthRk0zWXBrZDUxd2Z3SXViV0N4WnFtbUs0bzlXamhMOHI?oc=5"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "国家统计局：2026年11月光伏电池产量同比下降1.1% - 上海有色金属网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAycWpGeFQ3bGFKeHFkdEtDU1ZGd3ZwMVNQeHlBZzBJS3h0MU5VY3pLNFFudmtMOUpYM2dBLUJsektEOEdtX0x1TmJQdklxT2JVaDBORUFPdGdZM01MeU82OXkxeVd0ZndTbVpnbExzRnhUUQ?oc=5"
     },
     {
       "date": "2026-12-15",
-      "text": "英杰电气：光伏订单转化及收入确认节奏受客户验收计划、项目调试进度等多种因素影响_公司新闻 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tWFp1dDBwRVFUeTBHZmtFOEQtN0JNQ0JJb0dSaHo1Q1E4MFdhc1hIbjlxbHNjTFlFcktVd1RXa0ZlbkdVS29qc2lRU0pYbW4zZnJRdk1pX0ZQbWcyTUtwWFp3?oc=5"
+      "text": "英杰电气12月15日回应光伏话题：无法预判四季度光伏收入是否环比大幅增长_公司新闻 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QV0I3TmI2MzJWS0pGYUkxLUE2TUVuaTFVY3FwWDYyRlRkNVdVcE9MVFZsWk1HREZoc2JTQmxzb21haE1zd05TTHhoMEVGbWdaM0R3Um1UYURMR2w5RmZLUktn?oc=5"
     },
     {
-      "date": "2026-12-15",
-      "text": "又一HJT电池、组件企业成“失信人” - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3c1dHRjdGlQanUwUEkzWGFEOThSM0QtWWdjUUpTOUd6WkpBUElEdGstWlhuclZMQVJUSG5HNlFOWHllekJMbFdZSUJ4ZEdyLUpxMTB6RFRhNFRMNnRhVjVQUEtZSEMwQ0pRTEtyeDBiV1hNYmJCYzZiWW5BRGUtcGQ4a2VTVFds?oc=5"
+      "date": "2026-12-16",
+      "text": "期货午评：能源金属大涨！多晶硅涨超7%，碳酸锂涨超5% - 同花顺",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yZm90aHcxN1pId1RlSm5famd2TTVjNEtkQVk5TFA1NjlBNjFuU2tzWWlyZmNua0doSWE4MVl1SEhrUlJ0bU14MzFRdWtOVy1zYS15S1E5UHNwR1Rubnc?oc=5"
     },
     {
-      "date": "2026-12-15",
-      "text": "预计2027至2028年硅片需求较旺盛，AI需求外溢至功率器件 - 国际电子商情",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RWHdlSWM4b3VGdWlrd3p3T2dmM2VtTWVPN2U1cVVHR0JOZHRXa1BEazdBMzl2d3ZXaHhJM2FhMzRnektELXNubmVkREUyU0lETHc?oc=5"
+      "date": "2026-12-16",
+      "text": "专访张敏：从“闯入者”到“坐席者” 英发睿能以专业化路线穿越光伏调整周期 - 中国金融信息网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLeDZoaFljckw5RXFpemUxeDFHR1FQYU5Lb2hUOXBaaXdENnJoZGJxZmFBSWpXWUtWbVZpTTlRbnV5cXc5QXJIbXR5YnNuQUdRN2J2eGhRQ1U2Y0tQU21hZFI3ODd1cGxwaWMxMW9wNUR1UQ?oc=5"
     },
     {
-      "date": "2026-12-15",
-      "text": "27至28年将是需求较为旺盛的阶段 AI需求带动硅片行业景气回升 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhX0YzM3c0Y0hkaUwzTnY0SzZUMGE1RG9UcmpjdzdsQ21fQ19GZXA2blhKQW5iUW9Xek5IcHBaellkQV95VnllaQ?oc=5"
+      "date": "2026-12-16",
+      "text": "湖北2027年新能源机制电价竞价结果：光伏0.36元/度，风电0.387元/度，单体50% - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN3Z3NEh4OW9KMGc1ZlQ5SWZ3b1V3YjJ2TDYyNndoZWRMWmstNUhvYmNYYk9hUGRRZkVHLWhGS0tmckU5cGJHUU8xZFBBZ3NFLVFWX3NLTHBmOVE0eGtyTUdEMFc0cl9uNF9sSDhhRDdNRTk3RWFnQTltU1ZVVmZ4QmVkRnhpOUlY?oc=5"
     },
     {
-      "date": "2026-12-15",
-      "text": "7.6GW！国家电投2027年度光伏组件框架采购启动 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OOWhlb0JxZ1JyQ25XUU9HRjAtMDBtcXlwcDJjazBWcGI3TDQtT2tHSVJGRm5uRGFyd2lvNzY4cHFDa3ZSVWNZN0FEclUwcFpOOS1YcElTTHN1VE80?oc=5"
-    },
-    {
-      "date": "2026-12-14",
-      "text": "港股概念追踪｜光伏行业深度调整 供给出清推进叠加2027年需求预期改善 关注产业链修复机会(附概念股)-证券之星 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51MW0xMTlDc2steVlqTFJEcGRXaS16SkEzcm9mTlY1dERVNFJwMFgxc19fb19nZDRMSk42eUN4UFFNdGFINkZ6Q1BOOW1rTUUtaDExN0hTbFJpcE5DRmc?oc=5"
-    },
-    {
-      "date": "2026-12-15",
-      "text": "14.6GW！国家电投2027年度光伏组件、逆变器框架招标 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CcXY1VkVBTnBYT0d3aE53dWZYOXpnWGtQUk82WXFoaEZ6ZEpDZlBOb1V5RFgydTJObkpvRVVYckFlSVJGaUdPSGJlNU5hbkx0SjVOcHdfQnNhbFdJ?oc=5"
+      "date": "2026-12-16",
+      "text": "协合运维获鉴衡新版光伏运维服务五星级认证 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56SnVlVFdWM3FJMU1HMTUtQy1GUWFMRnlpcDBlRjlXTUtHb2ZrdXUxd2wtSDZVNmZ3azBOV1pDT2NORGhYNWdsTFMzWkRBY0lkVkZrY2JKYnNrNWRu?oc=5"
     }
   ],
   "ai_analysis": "",

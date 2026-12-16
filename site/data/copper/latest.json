@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-15",
-  "copper": 5.316500186920166,
-  "copper_chg": 1.5568300158007586,
-  "ma20": 5.48247504234314,
-  "ma50": 6.051700010299682,
-  "dxy": 106.04000091552734,
-  "vix": 24.610000610351562,
-  "tnx": 4.859000205993652,
-  "wti": 77.83999633789062,
-  "cu_oil_ratio": 150.57635140692452,
-  "shfe_cu": 91020.0,
-  "shfe_cu_date": "2026-12-14",
-  "shfe_lme_ratio": 1.079,
+  "date": "2026-12-16",
+  "copper": 5.3525,
+  "copper_chg": 0.7529411764705785,
+  "ma20": 5.528074999999999,
+  "ma50": 6.067420000000001,
+  "dxy": 105.99600219726562,
+  "vix": 25.399999618530273,
+  "tnx": 4.8389997482299805,
+  "wti": 76.66999816894531,
+  "cu_oil_ratio": 153.9093365307997,
+  "shfe_cu": 90000.0,
+  "shfe_cu_date": "2026-12-15",
+  "shfe_lme_ratio": 1.059,
   "lme_stock": null,
   "lme_stock_date": null,
-  "shfe_stock": 23195,
-  "shfe_stock_chg": 11915,
-  "shfe_stock_date": "2026-12-14",
-  "lymy": 12.35,
-  "lymy_chg": -1.36,
-  "tl": 4.46,
-  "tl_chg": 0.22,
-  "jxt": 29.54,
-  "jxt_chg": -0.37,
+  "shfe_stock": 33258,
+  "shfe_stock_chg": 10063,
+  "shfe_stock_date": "2026-12-15",
+  "lymy": 12.4,
+  "lymy_chg": 0.4,
+  "tl": 4.48,
+  "tl_chg": 0.67,
+  "jxt": 29.66,
+  "jxt_chg": 0.47,
   "cper": 31.47,
   "cper_chg": 0.0,
   "copx": 58.6,
@@ -31,37 +31,31 @@
     {
       "name": "铜价低于MA20",
       "dir": "bear",
-      "text": "$5.32 < MA20 $5.48"
+      "text": "$5.35 < MA20 $5.53"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 106.04 > 103，压制铜价"
+      "text": "DXY 106.00 > 103，压制铜价"
     },
     {
-      "name": "风险偏好正常",
-      "dir": "neutral",
-      "text": "VIX 24.6"
+      "name": "避险升温",
+      "dir": "bear",
+      "text": "VIX 25.4 > 25，风险偏好下降"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 150.6，工业景气预期强"
+      "text": "铜油比 153.9，工业景气预期强"
     },
     {
       "name": "利率环境友好",
       "dir": "bull",
-      "text": "10Y 4.86%"
+      "text": "10Y 4.84%"
     }
   ],
-  "score": 0,
+  "score": -1,
   "news": [
-    {
-      "date": "2026-12-08",
-      "text": "Copper Market Forecast: Top Trends for Copper in 2027",
-      "src": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWF80RXVNek40Y1FnNjdWZlJVY1dHWEVwdTluMU9JNlNMYWxvM2VMRnJpdTdKUGh4dHNwd1JfS3hDTFBWUTRKV2c4aEpZdWFEbXhCUnl4SHA0N0ItT2U0d0UwdkREVGdTNk4xX0dHdFdJbjFUWVZ0eV8tSFNyQVJBc1pvdw?oc=5"
-    },
     {
       "date": "2026-12-14",
       "text": "Closing the book on a disruptive year",
@@ -75,25 +69,25 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTUdaS1dGX1UyOUV1amFzeTFuazJMTTJxNHI3VVEtVEhiYUF5Z0E2MHVLTGpPSEszTzR3aERuekJwXzFobHpVREhwcEhfMDhmOEQxcGZabXFZaXZ0dWhSVVpfN25uOFhDXzRfcFZLdEFZLUhjU2NTU09TZ0QwNE9JSlh2aVFLSVg5VzQ2andoaEEzeGxlU3pjeDFlU19XY3RRcnA0SXotT21jNXNtd2hrRFR6TDFWTFQ1Mmc1UU9YbzI?oc=5"
     },
     {
-      "date": "2026-12-10",
-      "text": "Morenci mine guide covers Freeport-McMoRan and the two Sumitomo companies that own it",
-      "src": "Mugglehead Investment Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SQ2Nabm03OUlIXzNjTTYyXzZRQjdCOTFlY0JkSWt3VHNtRXRYa0ZtTk1EMTlLTFN2dWQyN0VHVUVMRzhObkFfNmoxV1M?oc=5"
-    },
-    {
       "date": "2026-12-14",
       "text": "Teck, Freeport and Southern Copper compared as copper nears 52-week lows",
       "src": "Investing.com",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRVVHaEZHY01ONGtQSGNXWU80TV9xd2czWlRTUFJUWHJzUWNVNDk1TkJQblVEaGpmYlJnWF9WWHM0amxjVV9YT2ZhWFB3ZU9QRm1pRHZ1MUxMZmNGcHJRNC0yUnNZX0FDb3NjczA0YWlja3lvRHNzNkVZaGlhd3lEOVlfVlpibGVISXU0NkdPbEVpby02NjM0UW90b0o5czFxOXVqbExJMDRFb1RzeVQ0VmlRbUhqYjZvYWN5QVRSZ2VERVNkUDNyOGs5RTA?oc=5"
     },
     {
-      "date": "2026-12-10",
-      "text": "Mexico-US Exports Surge 22.6%, Trade Deal, SCJN VAT: Week Trade",
+      "date": "2026-12-15",
+      "text": "USMCA Rules Reshape Asian-Mexican Mineral Deals",
       "src": "Mexico Business News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVNueFEwc0NNTExyVWZIcGgwRXJYV3lLQ0JZQWJKbzJPMXE1TVFPRzhpTHhHWTdzc1ZhR01rN2NiYWV0ejMtZGhlWllGTGNIUDdQZGlTODJEVk84UTNsZ0VZRW9jUGxxcDBseWVUV2MzdW1ldGthOFE5UHVINllMLThiS05mZWtlWUlUdFE1NEg3UWhiRGtkVl9RM3doTWVuVE1wa3RXeTkyYUlSVUkyM2ZR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRHRlem00ZUlWOVBvMlI3bko3SUxEZGxlQkdOaGktQ3dMZTBoaGNONHRDY3RneHBCc1lCa2lqUVBDWjZpRE9OVUF6cDZMcEE2LWltZ2pNY2tOWU9SVnl3V1dVdE56dTUweEVzVEk3cWtIdmFNUzlmd1MxWXAtZTR6cnRpU0lxMmNwejJBSm52c0xfbEVUbHd5eEFnLThscXhxS2I0?oc=5"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "As Leg session wraps, impacts of large-scale projects produce sharp political divide",
+      "src": "620 CKRM",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMWdKd3ZaN0VZbUlDSER5UnN5MWdwdEZOellrMWxSUVJENDRZVEpxVFRvZ3FqcXc4Y2d6WTRkWS1OM3gtTzlFWFZHT3VxbFl2cEFJdzQ0cGNOaFhqazZVekpZY29Sd1FXLUw5ZDJzTDNlamlQS0daeFgwalpMZVlvblRnQXZwbmlGWHFEdU5nb2lGMGtzMG1EQThMRHF2VnNjT2M4YlFXcGRZOUg4OU1NZ1NEbEhuVFRvNUc4?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-15"
+  "ai_date": "2026-12-16"
 }

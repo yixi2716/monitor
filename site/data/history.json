@@ -1246,5 +1246,11 @@
     "spot_pig": 8.87,
     "lh_close": 8965.0,
     "pig_grain_ratio": 4.06
+  },
+  {
+    "date": "2026-12-16",
+    "spot_pig": 8.87,
+    "lh_close": 8920.0,
+    "pig_grain_ratio": 4.06
   }
 ]
