@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-16",
-  "hs300": 3995.2,
-  "hs300_chg": 0.1,
-  "med_etf": 0.385,
-  "med_etf_chg": 0.26,
-  "inn_etf": 0.789,
-  "inn_etf_chg": -0.13,
+  "date": "2026-12-17",
+  "hs300": 3992.54,
+  "hs300_chg": -0.07,
+  "med_etf": 0.386,
+  "med_etf_chg": -1.55,
+  "inn_etf": 0.788,
+  "inn_etf_chg": -0.63,
   "cxo_etf": 0.335,
-  "cxo_etf_chg": 0.0,
-  "tcm_etf": 0.925,
-  "tcm_etf_chg": -1.95,
-  "meddev_etf": 0.438,
-  "meddev_etf_chg": -1.37,
-  "vaccine_etf": 1.845,
-  "vaccine_etf_chg": 0.54,
-  "hsi_health": 22126.36,
+  "cxo_etf_chg": 0.3,
+  "tcm_etf": 0.907,
+  "tcm_etf_chg": -1.1,
+  "meddev_etf": 0.432,
+  "meddev_etf_chg": 0.69,
+  "vaccine_etf": 1.855,
+  "vaccine_etf_chg": -0.65,
+  "hsi_health": 21956.81,
   "hsi_health_chg": 0.0,
-  "hs_inn_etf": 1.203,
-  "hs_inn_etf_chg": 1.33,
-  "tnx": 4.89,
-  "usdcny": 6.7105,
-  "excess": 0.16,
-  "north_money": 175080.58,
-  "north_date": "20261216",
+  "hs_inn_etf": 1.219,
+  "hs_inn_etf_chg": 1.23,
+  "tnx": 4.97,
+  "usdcny": 6.7047,
+  "excess": -1.48,
+  "north_money": 160284.91,
+  "north_date": "20261217",
   "news": [
     {
-      "date": "2026-12-16",
-      "text": "“三进”集采药品省级清单扩围，药店前移如何接得住？ - 中国医药创新促进会",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9keWZKNmNNTGROUUV2QmVqVnlWclpZUmtIclV3U0wxOWVkejZIbDlMLWhRaFlVQ3BSdDA3cmE2djN4R25tck9jdjg3LUFMUm1FbnBicWswOGh3X0RSV0twRzBPbWJIX185U0prUWc5ZlNZUXhqMFk2R3VB?oc=5"
+      "date": "2026-12-17",
+      "text": "以全链生态赋能生物医药出海行稳致远 - 苏州工业园区管理委员会",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUHVKc09id182YXJMYUVqOHRUXzU0WE13SC1xYlNpSmhPQVJBZ2xIak9OdU1lT09uTlpCc3pwR0NTRko3Q00tODR4Qmg4TmlPSTExUEExTzJRVV9jdERFS2UwNkZDb3ExQVM4bEtvZHE4WjBDSDgwMWh3enA1QUJxVE5RYjZRWk1T?oc=5"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "对话银华基金马君：技术突破是创新药产业向上的重要动力 - 中国基金报",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xekYwTmpXdnk1UkFPellqc25HUmpqU2lBdjdJMzNFSUlVZm9NRnFqLVctSTVELUVITEJmNGYtNC1vbTdlRGdmS1ZOUG0xR0MyQXIwcXducGlKSWg4dUwzMVRhQ3hJaFdHMHdpOVFXRWdybGIteFF3c0RB?oc=5"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "近6亿出手收购，重药控股再扩医药流通网络｜健闻 - 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jYWx5OGtySUxBeGE3WXhqdVlGbEZHckVvc0MwdlRvVDgyQlpyVEFaSUs2R2lGSU9OYzhkTlhKSTB6eGo4aE92QU8zS053eXRtX1BiVVZFd1FaY2lBX2NpOFVFdGg?oc=5"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "北京中医医院汪红兵当选北京中医药学会第七届脾胃病专业委员会主任委员 - 北京市卫生健康委员会",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtVnVZZ1dVM3JNUElfNGc0UlV4MFVCNmxIQkllLVlOWmoyV1dORF9aM3BXMmRYZy1Kai1iSUNTc21xUURCdkJjbXZnZ0gxLUhwanozVlVTdklySWc5NDRMczNmUVdzX2xOQXJsaWJIeUhBZTVWek55bkxnQmI?oc=5"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "湖南中医药大学举办大中小学思政课一体化成果展示 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaaEI1Y2dwTTR2UXIyaFliaGpuVFJDeWJaUHY2V1hkcDFfUVlOVWxOWll3bWJnUlY2VHJyMWM3QkFTbVlxazZyRDktMlFRVnNGdXBsTnR1eGxOeUhnTHlDdWhmUDQ2WW90N280aU9JNF9YUElkN2FGVFhKZw?oc=5"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "对话联邦制药｜一家30多年药企的集采答卷：抢占机会，创新求变 - 每日经济新闻",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92ZElqaXhxbUQ4c0FneG8yZUpMQ05vX1RrbW9BazRkT2xaMFJNN0ZNdEpWWjFDWEFZcGVuU0hNaENwaTJpcm8yUjlSU09ucFVpTk1MZDg1MzZHS3hsaFlsWFNuYnB0QQ?oc=5"
     },
     {
       "date": "2026-12-16",
-      "text": "聚焦中医药改革与发展，中华中医药学会改革与发展研究分会2026年学术年会在南京召开 - 经济参考报",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcTNHWkd5dWxTaEhzT1BkZkRuTTJlaUJRR0piTFBqbzlhSzZZeDk1b25BSk1UNmY5THBqWTRsWWI1QnpVRXVENWZCdklXUzlCaWZUV2N4YjZidVpOU2tQMmFUMTd2WmxYNmlCZnNCeE9uX04tcDZVSGh2UTJpeFVZaw?oc=5"
+      "text": "国家药监局：暂停进口、销售和使用瑞士Vifor羧基麦芽糖铁注射液 - 中国经营网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PT0daOXhEbzloQ2Nuc1ZyMGM1RU5Ga3NRbkt4Mkw1N1VMOUpjY1UzVU9DS3NLVFRWT19tSGxaLWxEUXl1c2FqbU5jS1hqak9oQU12Qll3Nlczc1NxSjlBY1JB?oc=5"
     },
     {
-      "date": "2026-12-16",
-      "text": "筑牢科转业务管理安全防线 市医药卫生科促中心召开优促计划风险管控工作会 - 北京市卫生健康委员会",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5QmRuNEhPN0dac1BvWm5FRDRvdGpCT09QTkdfaW9rMmhfRUFKQ01kMnNXaVoySm54UEFld2dqbDRCcEFBTTFqQmJ0TDFHNUJHUDVRRVFLakFHSjk1SWlQbkJVb0M3MVNWd09kcFNqX0V6NmtuSDhnT044Qkw?oc=5"
-    },
-    {
-      "date": "2026-12-16",
-      "text": "聚焦生物医药赛道！ 宝山这场职工技能竞赛亮点满满2026-12-16 - 上海市人民政府",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTmRaRzloWGN5alVUNmRFdU1QT3VlQ3ZIOVJZbDFSbmludndUUDJobVpzNGZJb2U1NW5kbXcwLXhRZWhJaklPbTdVdVNXdjJSOWZ0YVl6U1ZYRlRvcWh4WEFuNXR3MXNrNVBhTG5ybmNtT05YM0g5ODFoWGM4LXNkbmgxc0lQZ3pOX2c?oc=5"
-    },
-    {
-      "date": "2026-12-16",
-      "text": "园区创新药企双药入医保，全球化布局提速 - 苏州工业园区管理委员会",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMkpuaUlid1RhTkVOb0kxYW5lTi1OakR3c25nbDZhdGlQSVRiQWpzSC1TRmNvRkoxOVFvOFNadHEzTE1uRzFueXUzOGowdnpZSkcwTmJ2d2RyT0xMRWJJQ1UxY25vcDZkOVk5YmNUSFNZWU16WG1kQlU1V29aUXV4czMxb19NeVk1LUE?oc=5"
-    },
-    {
-      "date": "2026-12-16",
-      "text": "中国医药：拟出售三家医药商业流通资产 推动“创新驱动”战略转变 - 证券日报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tSTJGdkFZQjVLQXpyelJOVmdHeF9LdlYtQm5VWEVUUU9mQmlBdTl4RWNoeEUwMGFESkR3OWMxZDFjMzB1a1ZFS2o5QlVFOGRabFJEMU01NUtUM2RPYXZxNExwWlpuQ1lra2d3?oc=5"
-    },
-    {
-      "date": "2026-12-16",
-      "text": "国家药监局批准1类创新药上市 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDajVscVJCbmZHLUFrN1hxNlV1T1ZpX09JdEk5M1owckhoQ2QxSEFSOUpXU214cnk4eGVETFNXb0xSeXFJc05DeHljeVNEUEl3U092ZktIbDRlTF9aR0JWdDg2U0RjUVox?oc=5"
-    },
-    {
-      "date": "2026-12-16",
-      "text": "港股收盘 | 三大指数集体调整 光通信和医药股逆势走强 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QTC1KYzA0N1loMzFtWDNCQWo5OHFKTU0xaFoxeDlvaGkxcV9ZT2NvQ3ZBSjhITlhyWXZfT3B1eGxBUTVrZ1o3Ug?oc=5"
+      "date": "2026-12-17",
+      "text": "恒瑞医药：子公司获RSS0343胶囊临床试验批准 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wUWZISEhoTXlFVmpZMlRaQ1pMUHRYOEViWWJPWlNmYXdNdHJVMTNHOW8tOHpsXy1DR0UxSDR6eFJYdXh4eEVaNlFTckRoa0tOSVpfdmlKZ2h5NUpCU3NSYw?oc=5"
     }
   ],
   "ai_analysis": "",
