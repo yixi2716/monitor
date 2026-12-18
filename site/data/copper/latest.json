@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-17",
-  "copper": 5.469,
-  "copper_chg": 2.473299606520518,
-  "ma20": 5.52115,
-  "ma50": 6.04548,
-  "dxy": 106.28700256347656,
-  "vix": 21.18000030517578,
-  "tnx": 4.9670000076293945,
-  "wti": 80.58000183105469,
-  "cu_oil_ratio": 149.62852452248683,
-  "shfe_cu": 93100.0,
-  "shfe_cu_date": "2026-12-17",
-  "shfe_lme_ratio": 1.072,
+  "date": "2026-12-18",
+  "copper": 5.443999767303467,
+  "copper_chg": 0.6005689795640645,
+  "ma20": 5.444650006294251,
+  "ma50": 5.976640005111694,
+  "dxy": 106.40599822998047,
+  "vix": 18.739999771118164,
+  "tnx": 4.986999988555908,
+  "wti": 81.38999938964844,
+  "cu_oil_ratio": 147.46222947532092,
+  "shfe_cu": 92900.0,
+  "shfe_cu_date": "2026-12-18",
+  "shfe_lme_ratio": 1.075,
   "lme_stock": null,
   "lme_stock_date": null,
-  "shfe_stock": 22771,
-  "shfe_stock_chg": -7285,
-  "shfe_stock_date": "2026-12-17",
-  "lymy": 12.4,
-  "lymy_chg": 0.0,
-  "tl": 4.45,
-  "tl_chg": 0.0,
-  "jxt": 29.53,
-  "jxt_chg": 0.0,
-  "cper": 32.49,
-  "cper_chg": 2.64,
-  "copx": 60.68,
-  "copx_chg": 3.2,
+  "shfe_stock": 13406,
+  "shfe_stock_chg": -9365,
+  "shfe_stock_date": "2026-12-18",
+  "lymy": 12.53,
+  "lymy_chg": 0.24,
+  "tl": 4.46,
+  "tl_chg": -0.89,
+  "jxt": 29.48,
+  "jxt_chg": -1.11,
+  "cper": 32.37,
+  "cper_chg": -0.84,
+  "copx": 60.74,
+  "copx_chg": -1.06,
   "signals": [
     {
       "name": "铜价低于MA20",
       "dir": "bear",
-      "text": "$5.47 < MA20 $5.52"
+      "text": "$5.44 < MA20 $5.44"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 106.29 > 103，压制铜价"
+      "text": "DXY 106.41 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 21.2"
+      "text": "VIX 18.7"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 149.6，工业景气预期强"
+      "text": "铜油比 147.5，工业景气预期强"
     },
     {
       "name": "利率环境友好",
       "dir": "bull",
-      "text": "10Y 4.97%"
+      "text": "10Y 4.99%"
     }
   ],
   "score": 0,
@@ -75,25 +75,25 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82QXB4b3B0UDBMUTR0ZEpobmtMYzVKNWZJQ3dIMUtZcUZaSWZyOUlQS0U3NVVQbHRpU3cwM0RmNDluYnZ5ZjNfb0JCSjF4WjhHd1pNVjJXYw?oc=5"
     },
     {
+      "date": "2026-12-18",
+      "text": "Citi’s December Copper Outlook: Short-Term Caution Does Not Impede Upside to 2027, with Electrification Remaining a Structural Support",
+      "src": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYi03clNTM0xpV3dzemdYdEQ2dUNWQ2h5cktnNGxjdEl1SmM5QXBZTlV1ckNINkxNU3YwX2M1R3BhcEtiS1pGVXFOVmxwLUh3MlRzaDRGVWRFWGx5d25SNzJ6a3E5Y2VleG5yVnlrVEFKdUhSaGhhSWthOEhTcWtVeEhnbnd5TUVXTHFiUHRlTjAzT2RtS2k1OFFGRjZaOEpfNFo0?oc=5"
+    },
+    {
       "date": "2026-12-14",
       "text": "Teck, Freeport and Southern Copper compared as copper nears 52-week lows",
       "src": "Investing.com",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRVVHaEZHY01ONGtQSGNXWU80TV9xd2czWlRTUFJUWHJzUWNVNDk1TkJQblVEaGpmYlJnWF9WWHM0amxjVV9YT2ZhWFB3ZU9QRm1pRHZ1MUxMZmNGcHJRNC0yUnNZX0FDb3NjczA0YWlja3lvRHNzNkVZaGlhd3lEOVlfVlpibGVISXU0NkdPbEVpby02NjM0UW90b0o5czFxOXVqbExJMDRFb1RzeVQ0VmlRbUhqYjZvYWN5QVRSZ2VERVNkUDNyOGs5RTA?oc=5"
     },
     {
-      "date": "2026-12-15",
-      "text": "USMCA Rules Reshape Asian-Mexican Mineral Deals",
-      "src": "Mexico Business News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRHRlem00ZUlWOVBvMlI3bko3SUxEZGxlQkdOaGktQ3dMZTBoaGNONHRDY3RneHBCc1lCa2lqUVBDWjZpRE9OVUF6cDZMcEE2LWltZ2pNY2tOWU9SVnl3V1dVdE56dTUweEVzVEk3cWtIdmFNUzlmd1MxWXAtZTR6cnRpU0lxMmNwejJBSm52c0xfbEVUbHd5eEFnLThscXhxS2I0?oc=5"
-    },
-    {
-      "date": "2026-12-14",
-      "text": "As Leg session wraps, impacts of large-scale projects produce sharp political divide",
-      "src": "620 CKRM",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMWdKd3ZaN0VZbUlDSER5UnN5MWdwdEZOellrMWxSUVJENDRZVEpxVFRvZ3FqcXc4Y2d6WTRkWS1OM3gtTzlFWFZHT3VxbFl2cEFJdzQ0cGNOaFhqazZVekpZY29Sd1FXLUw5ZDJzTDNlamlQS0daeFgwalpMZVlvblRnQXZwbmlGWHFEdU5nb2lGMGtzMG1EQThMRHF2VnNjT2M4YlFXcGRZOUg4OU1NZ1NEbEhuVFRvNUc4?oc=5"
+      "date": "2026-12-18",
+      "text": "India-US trade deal: Aerospace gets tariff relief, auto parts preferential access",
+      "src": "India Today",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWjZLRm9DbG9QNzU4a0FZdjV2eTNrSU5ZRXFUTWhlS2daempIREs0R25EMGFvRlFpMEpNbzN0eHZvd3dkV20teElORmlOekhEUzdHeTl5ZVNPdk1DQkhQT0k5dDBxZGRsSWFnUjg2UV9JZlFpOHoxaXo1cHBJV1pNbFFKcHBfdVQ3VUtldURpak4zVTNlT19FYWpMVVNneEdjV1R3cENhbnU3cFVnMXptVDZyd0dzWkRlX1FsWTJ2aWtuZkxLdzhNUWJHcy1MWEXSAc8BQVVfeXFMTlo2S0ZvQ2xvUDc1OGtBWXY1dnkza0lOWUVxVE1oZUtnWnpqSERLNEduRDBhb0ZRaTBKTW8zdHh2b3d3ZFdtLXhJTkZpTnpIRFM3R3k5eWVTT3ZNQ0JIUE9JOXQwcWRkbElhZ1I4NlFfSWZRaTh6MWl6NXBwSVdaTWxRSnBwX3VUN1VLZXVEaWpOM1UzZU9fRWFqTFVTZ3hHY1dUd3BDYW51N3BVZzF6bVQ2cndHc1pEZV9RbFkydmlrbmZMS3c4TVFiR3MtTFhF?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-17"
+  "ai_date": "2026-12-18"
 }

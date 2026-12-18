@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-17",
-  "hs300": 3992.54,
-  "hs300_chg": -0.07,
-  "solar_etf": 0.648,
-  "solar_etf_chg": -1.07,
-  "newenergy_etf": 1.843,
-  "newenergy_etf_chg": -0.65,
-  "storage_etf": 1.313,
-  "storage_etf_chg": -0.3,
-  "tnx": 4.97,
-  "usdcny": 6.7047,
-  "excess": -1.0,
-  "dd_from_high": 0.4522,
-  "pb_ratio": 0.1,
-  "turnover_ratio": 0.675,
+  "date": "2026-12-18",
+  "hs300": 3990.7,
+  "hs300_chg": -0.05,
+  "solar_etf": 0.638,
+  "solar_etf_chg": -1.54,
+  "newenergy_etf": 1.82,
+  "newenergy_etf_chg": -1.25,
+  "storage_etf": 1.29,
+  "storage_etf_chg": -1.75,
+  "tnx": 4.99,
+  "usdcny": 6.6953,
+  "excess": -1.49,
+  "dd_from_high": 0.4607,
+  "pb_ratio": 0.1333,
+  "turnover_ratio": 0.705,
   "stocks": {
     "tongwei": {
       "close": null,
@@ -46,44 +46,44 @@
   },
   "news": [
     {
-      "date": "2026-12-17",
-      "text": "别只盯着防眩光组件单价！东方日升拆解其全生命周期成本 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56RldZTGd2aFdOMFhmOVFNeEdDUDVKU0VncXJ3ZDk3am93eC13MXN6a0lEQThGZzNDcl80dTFVMXNua1E2QnJ0aHh2Z2JGa1lsZU05d09UN3RZRktV?oc=5"
+      "date": "2026-12-18",
+      "text": "巅峰期IPO失败！知名光伏设备企业，作价10.74亿卖给机器人上市公司 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlTDZXTWVoQXd0SHFsS3JaZEpIVkNkcFRXdXRwZmo4MFZqNmNVbTcyU2FnVDNmUXNjWjAwUE1ScDM5M0tzZndNcW1jdXhYVDFsSEpHYWNzS1pneEN4?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "我校在大面积钙钛矿太阳能电池组件研究领域取得系列进展 - 合肥工业大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxLXE3azRka1lvemRqXzRLRUJMYWE0RjhmcVlqMS16SnRTY1A1bVN0NWNEbHJqTjczVzE3QUJJXzl0dGJfdExmTUh3OGRLMVVyNlE2Y1BlVQ?oc=5"
     },
     {
       "date": "2026-12-17",
-      "text": "德国 Buchenau 独栋别墅光伏项目 - AIKO Website",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qTzZDOU5HT3Zfb0JrblZoX2lrVFlBY05seDdMdm5zckFaZ0ZVbGo1MUZRRU5tai1yQnZ6Z2c1Smp2TGg5WFVXS1dsN0NENmNMeWNxSkNyNGphQVk?oc=5"
+      "text": "哥伦比亚埃斯科巴勒斯光伏项目生物多样性保护实践亮相COP17中国角 - 中国电力建设集团",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbWZTSGI5VVFWU2cxWThLZGdnQkFCQnF2TnJ4cHBEWjZFUUFzUGU0MU5tUW1BT0RIanozUXB2TF8tR1pCc2V2Zk1PYnRpUzZyOUFQbVdub05FYVVNcnY3NWRhNll5Q3ZqNmhYU2I2MHEwOVV4UVVoLWJORUFpOGZxRWxFOXRSSm1wN3lzWWdoSQ?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "深能上海庙250MW光伏制氢项目投产 年产绿氢6000吨 - 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yNGpYSEVHbnk0UkQxbFNaX0tlaDBpLV9HZjhMUjFIY3g3dFN4TVBsQTMyazVPSmVTR1BkWHY0bXpuZUtMZ1I0V0Z5a2RpMGMwYktHVVpJR3JxRkpsQXR5YkxB?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "拉普拉斯：光伏行业发展模式转向技术创新驱动的“高质量发展” - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93QnBxalpRVmFvOGJEMXRGYlRGc0NvbHlhcmdnekl2dDFfdHozektLYVJMalZsWko4R1Y1TGx6SWV0cW9PenQ2czFOY1RUd1JlbmFVNFJ1alY4M1h6TDlhQjlB?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "连续多年全省第一！佛山分布式光伏装机容量627万千瓦 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFRUbHVKM1Q3MVgtMndBT3hBUGNKUVFZRFFKVmltTFd4aWZGcEdnMmQ0QmNTS05TWHVpa084RzBYTDhPUWN4V2pSMlNWRENtY3VfOEZNSmdibURHd0g5U3lxOGtTU3dab082dzRVV3VFZXRyRW1FSTR1RFNaekdnZXd3MHo5cjlHbjdOcw?oc=5"
     },
     {
       "date": "2026-12-17",
-      "text": "多晶硅有价无市，硅片、电池跌势未止（12.16光伏价格） - 集邦新能源网",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tSE5pX1REeENtaFo1WFBKd25ma3lxOHJzOUoycDY2MWpyUE50WTVwMmFfeWRXZ19HdmJ2eWY2c19xRVF1MjNhOHBQSkV4eXlqNlhCaERNdVR2VHZBMG5wSGU2RUJCOG1aQV9z?oc=5"
+      "text": "国家能源集团青海骅麦光伏电站发电量同比增长69.65%-政务公开 - 青海省人民政府",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jU0dpWTIzWExqOWt6NFFyRGhTVFJfUnQzbmtSZ05DNDhQdEl3cnZoWVNKbXlfTGFfcUJlWkJSTlVhWHpueW9NRV91czRWaXl6V2NlZ1NTeno3UFJfVVBnTUsxZlhrUkU4QkVKWS14cllEUQ?oc=5"
     },
     {
-      "date": "2026-12-17",
-      "text": "分布式光伏发电站 - 江苏省委新闻网",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeFczTnI0bEZhSk9hVVRXbTZKOGNucHdveXNKQ0RvTkhNX1lIMzNuZ0V5WHFrNndnSGd5UTVIY3h3ODNneVhMTWNkVWNMWWs4bFZBSnpCbUVVbkdRajJvYjg2akV5UE5QM1RwZkZnbWoxTEhySk1ta3d5TXV6TzJ1ek5yWGlXNW8?oc=5"
-    },
-    {
-      "date": "2026-12-17",
-      "text": "安徽芜湖：雪后特巡光伏电站 迎峰度冬有保障 - 中国能源新闻网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95Qk5MV0NyRzJfeFI2Y3NyOHVwWF9xdUtvN1Jtdk5UZlZhUEhDTGFYc0EzT3VSS0dXQ3hGZFlncTRtME4zWVNZUnl5TTdxc0NQYVdVQkc4cHZib09mOE5wZ3hzdGs1Zkh2UW1PcXNXaFhsUQ?oc=5"
-    },
-    {
-      "date": "2026-12-17",
-      "text": "全国工商联副主席、通威集团董事局主席刘汉元：四川千亿光伏走廊崛起，风光还有90%市场待开发 - 四川新闻",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByRVpUM1Y0cEhvc2ZSbDVQMnMwaEhvbWZtaTd6QnhtX2U2cUZJOHo1eFJhXzBpYkRUY18wZDVIcFoxYzh5TjJoWUQ1V29yTHh1Y0JLYmprQjRSTFZ1Y3hVY3RISQ?oc=5"
-    },
-    {
-      "date": "2026-12-17",
-      "text": "15:02:47【ETF收盘：能源化工ETF建信领涨4.99% 光伏ETF浦银领跌1.82%】 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBLVhzT0NEbURsQ0d1TVc1U2JWUE1mN2t1WjFMcHZ2SExJQUZ0MW9rYzJkbXUxeDEyR01nTUlkMHJlWXJmbGVmVw?oc=5"
-    },
-    {
-      "date": "2026-12-17",
-      "text": "喀斯特山地上，架起200兆瓦光伏 - 人民政协网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQVmdYd19SUGM0akdTMnFTVGNpZGUwRE54d3k1WlBsT2lUeG8ycDQwWU5nWkZkSDVGdTBMX3A3Q1p0XzNLS3YwVFBjXzgwVzFKV0hFb09GbTRMMm1Lb2g4V3dTZ2pBbU9U?oc=5"
+      "date": "2026-12-18",
+      "text": "国能米东区600MW光伏项目组件设备补充采购中标候选人公示 - 上海有色金属网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CZ3lGSTF1QzJYMU5XcWlJU3M0TDVnSXFoalFwaXQ4Mk14NklZNWdLOFhvTERzWG9aZnY3VmRoR3oycVBGWDJ2VXYyVTdIZXJLWkdkWjJ4US0zWU1wc1RWNEZPNEwwRTU3NUhmMEp3Y2dVZw?oc=5"
     }
   ],
   "ai_analysis": "",

@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-17",
-  "hs300": 3992.54,
-  "hs300_chg": -0.07,
-  "med_etf": 0.386,
-  "med_etf_chg": -1.55,
-  "inn_etf": 0.788,
-  "inn_etf_chg": -0.63,
-  "cxo_etf": 0.335,
+  "date": "2026-12-18",
+  "hs300": 3990.7,
+  "hs300_chg": -0.05,
+  "med_etf": 0.383,
+  "med_etf_chg": 0.79,
+  "inn_etf": 0.785,
+  "inn_etf_chg": 0.26,
+  "cxo_etf": 0.337,
   "cxo_etf_chg": 0.3,
-  "tcm_etf": 0.907,
-  "tcm_etf_chg": -1.1,
-  "meddev_etf": 0.432,
-  "meddev_etf_chg": 0.69,
-  "vaccine_etf": 1.855,
-  "vaccine_etf_chg": -0.65,
-  "hsi_health": 21956.81,
+  "tcm_etf": 0.901,
+  "tcm_etf_chg": 0.45,
+  "meddev_etf": 0.433,
+  "meddev_etf_chg": -0.46,
+  "vaccine_etf": 1.82,
+  "vaccine_etf_chg": -1.25,
+  "hsi_health": 22006.64,
   "hsi_health_chg": 0.0,
-  "hs_inn_etf": 1.219,
-  "hs_inn_etf_chg": 1.23,
-  "tnx": 4.97,
-  "usdcny": 6.7047,
-  "excess": -1.48,
-  "north_money": 160284.91,
-  "north_date": "20261217",
+  "hs_inn_etf": 1.247,
+  "hs_inn_etf_chg": 1.05,
+  "tnx": 4.99,
+  "usdcny": 6.6953,
+  "excess": 0.0,
+  "north_money": 183572.47,
+  "north_date": "20261218",
   "news": [
     {
-      "date": "2026-12-17",
-      "text": "以全链生态赋能生物医药出海行稳致远 - 苏州工业园区管理委员会",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUHVKc09id182YXJMYUVqOHRUXzU0WE13SC1xYlNpSmhPQVJBZ2xIak9OdU1lT09uTlpCc3pwR0NTRko3Q00tODR4Qmg4TmlPSTExUEExTzJRVV9jdERFS2UwNkZDb3ExQVM4bEtvZHE4WjBDSDgwMWh3enA1QUJxVE5RYjZRWk1T?oc=5"
+      "date": "2026-12-18",
+      "text": "全国首发！《生物医药企业出海数据合规白皮书》为生物医药企业出海立起“合规坐标” - 苏州工业园区管理委员会",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN2VQV3VhOU1MWGIwdndRamJvNEI0WjFTS0dJQzlPVlVoRndCMHpKdmVYRExSQk0xTVJsM0RQOVlMLW45VHpFdmg2M0Q2TmFLckxiVHlUdTNRRjFYWXlRTVBYcUw3RmIyY2ZZYTRMejhiUE8xVUFCYjA4Wkx3MXp1cXpCYjlxUlBl?oc=5"
     },
     {
-      "date": "2026-12-17",
-      "text": "对话银华基金马君：技术突破是创新药产业向上的重要动力 - 中国基金报",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xekYwTmpXdnk1UkFPellqc25HUmpqU2lBdjdJMzNFSUlVZm9NRnFqLVctSTVELUVITEJmNGYtNC1vbTdlRGdmS1ZOUG0xR0MyQXIwcXducGlKSWg4dUwzMVRhQ3hJaFdHMHdpOVFXRWdybGIteFF3c0RB?oc=5"
+      "date": "2026-12-18",
+      "text": "港股创新药ETF连续上涨，当前布局机会如何？ - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMmNaSi1qRHBNV01EZlJPLTdFRjFDQi1PMjFacHA0aG93N0ZKSGxqQ2ZEbWNaMW9xTzNjaWhDVlhvNW9mVkotQmR1OXFIVTY4UG1xTC1saTBOV21TRFBPQUI4N2ZlVHJYai11SE1idlFMVVdpU0NhZFVBb1NYZVgwUG42N21kVklVVTVPUQ?oc=5"
     },
     {
-      "date": "2026-12-17",
-      "text": "近6亿出手收购，重药控股再扩医药流通网络｜健闻 - 新京报",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jYWx5OGtySUxBeGE3WXhqdVlGbEZHckVvc0MwdlRvVDgyQlpyVEFaSUs2R2lGSU9OYzhkTlhKSTB6eGo4aE92QU8zS053eXRtX1BiVVZFd1FaY2lBX2NpOFVFdGg?oc=5"
+      "date": "2026-12-18",
+      "text": "成都举办“进解优促”面对面——生物医药产业链企业专场活动 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSWtqSUtrU0tyQmFkN2wxT0tGa0FGT0FheXI2RlAydmRNSDhPZmk4Rm5JbGhNbWhEWmJtQ3VPT2tPcV9JaXFEY0s2b0NOOTFZT1dVTEt4a21CTi1FeW1DdWpwYW1IVTQ0M1Z6cTdiQlFQMGIwVkVWeFd1U1RVaVFwbFBrWS01WXRR?oc=5"
     },
     {
-      "date": "2026-12-17",
-      "text": "北京中医医院汪红兵当选北京中医药学会第七届脾胃病专业委员会主任委员 - 北京市卫生健康委员会",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtVnVZZ1dVM3JNUElfNGc0UlV4MFVCNmxIQkllLVlOWmoyV1dORF9aM3BXMmRYZy1Kai1iSUNTc21xUURCdkJjbXZnZ0gxLUhwanozVlVTdklySWc5NDRMczNmUVdzX2xOQXJsaWJIeUhBZTVWek55bkxnQmI?oc=5"
+      "date": "2026-12-18",
+      "text": "mRNA肿瘤疫苗临床迎新进展，港股创新药板块获催化，港股通创新药ETF易方达（159316）标的指数收涨1.3% - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zLVJ6TmpHSW5YaHJGQUlySzZVbGZXTkNMeUpGSi1UUFNybkhIbk1xQlFzZ3ZXVV9GSFhNQy0wbXJqYW1wZ2NmMw?oc=5"
     },
     {
-      "date": "2026-12-17",
-      "text": "湖南中医药大学举办大中小学思政课一体化成果展示 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaaEI1Y2dwTTR2UXIyaFliaGpuVFJDeWJaUHY2V1hkcDFfUVlOVWxOWll3bWJnUlY2VHJyMWM3QkFTbVlxazZyRDktMlFRVnNGdXBsTnR1eGxOeUhnTHlDdWhmUDQ2WW90N280aU9JNF9YUElkN2FGVFhKZw?oc=5"
+      "date": "2026-12-18",
+      "text": "免挂号免预约 乐山市中医医院中医药集市开集义诊 - 四川在线",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82LW1lVVNaLXNWbl9RMTN0dHBLLWE4YTRsMWtPM1RuczQ5YWxxaUZnWlQ3OGZhcVNtc04tQnZTMTN0V2Zob2poYVJZWUJPTWVEdFgzRjBrd3RJVG5YR2dFREhn?oc=5"
     },
     {
-      "date": "2026-12-17",
-      "text": "对话联邦制药｜一家30多年药企的集采答卷：抢占机会，创新求变 - 每日经济新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92ZElqaXhxbUQ4c0FneG8yZUpMQ05vX1RrbW9BazRkT2xaMFJNN0ZNdEpWWjFDWEFZcGVuU0hNaENwaTJpcm8yUjlSU09ucFVpTk1MZDg1MzZHS3hsaFlsWFNuYnB0QQ?oc=5"
+      "date": "2026-12-18",
+      "text": "CDE发布《已上市中药变更规格研究技术指导原则》 - ByDrug",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PaFJFQjVhSHhMMHhuN01saDZoX3ByS3Bxd0p0eVEwLVI2a3hWRVBBWkhIQ0FNZGhESlhCeXNrZkVXb2psTllmeTc3a0hianl3d1BUNXhlbUllZGNYNS1XRGZsRk5CRldoTVFNTlBGUm4yeTdzVlpKVjdwQWhQZw?oc=5"
     },
     {
-      "date": "2026-12-16",
-      "text": "国家药监局：暂停进口、销售和使用瑞士Vifor羧基麦芽糖铁注射液 - 中国经营网",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PT0daOXhEbzloQ2Nuc1ZyMGM1RU5Ga3NRbkt4Mkw1N1VMOUpjY1UzVU9DS3NLVFRWT19tSGxaLWxEUXl1c2FqbU5jS1hqak9oQU12Qll3Nlczc1NxSjlBY1JB?oc=5"
+      "date": "2026-12-18",
+      "text": "医药一哥突发大跌，2个鬼故事又来？ - 中国医药创新促进会",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90SHFvdnV3WG55aGhGdVNabWk2S3g0X1pBb1ExYURoQWFzandvdG9hdkp2SWJqamptejR3TGlMSTdZZlVMdWFRV2FNMDlOOHVITlVSYjRkem5FdGVvYU1VX2ZNY0ZocG9FbGx2R0NXcnBJaVlMV2FmNWNR?oc=5"
     },
     {
-      "date": "2026-12-17",
-      "text": "恒瑞医药：子公司获RSS0343胶囊临床试验批准 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wUWZISEhoTXlFVmpZMlRaQ1pMUHRYOEViWWJPWlNmYXdNdHJVMTNHOW8tOHpsXy1DR0UxSDR6eFJYdXh4eEVaNlFTckRoa0tOSVpfdmlKZ2h5NUpCU3NSYw?oc=5"
+      "date": "2026-12-18",
+      "text": "和黄医药领导层变动，代CEO郑泽锋将转正 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2SUlXRklnSzBnZjlxMk84YXE4bHJxd0FUOXZhaXNvdFFINi1PT2hleXZOd0VPV2ZOYlJfeUlQcGRIV3hNb21XYTBPT09EOElkd29ZcWZFaEZNRU9hVFJreA?oc=5"
     }
   ],
   "ai_analysis": "",
