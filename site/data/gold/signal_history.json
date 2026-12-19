@@ -886,5 +886,17 @@
       "neutral",
       "neutral"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "score": -2,
+    "mode": "M",
+    "dirs": [
+      "bear",
+      "neutral",
+      "neutral",
+      "bear",
+      "neutral"
+    ]
   }
 ]

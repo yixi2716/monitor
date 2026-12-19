@@ -8,8 +8,8 @@
   "newenergy_etf_chg": -1.25,
   "storage_etf": 1.29,
   "storage_etf_chg": -1.75,
-  "tnx": 4.99,
-  "usdcny": 6.6953,
+  "tnx": 4.98,
+  "usdcny": 6.7052,
   "excess": -1.49,
   "dd_from_high": 0.4607,
   "pb_ratio": 0.1333,
@@ -46,9 +46,34 @@
   },
   "news": [
     {
+      "date": "2026-12-19",
+      "text": "光伏组件退役潮来了！回收产业爆发 - 大河财立方",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96eW50d2dsM3J3NEFuQUJIM2lacmJuTUdaRktKMFhibk9MLWhYOWRheXI3aklXc2ZTRllOeG93clpJck92Z2VnV0tqS1Y0ODVsRzdBWFlxaTJfTlZTTWg2VGZTVFBWQWo5LXc?oc=5"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "开创光伏新价值——爱旭董事长陈刚在2026全球BC峰会发表主题演讲 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jOXVLZk1PTElOUDlZRW9PaUNYWC1kNGtjNkM3akp1TndxLUxtMUlxZUJ1R1VfWTI0VkJYLW9kVWdQSjV1bkZwbU9fNEIyUG11YUx1VFBEYUdRSC01OWJ1SA?oc=5"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "河南：促进退役风电、光伏设备和废旧动力电池等废弃物综合利用 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNmhTNHhIX1lidDZhRC1veEJOQWpkbEZHaDAzbFlaaDRIREZaRDRaZmE4YV9pSDBleWFLUnMycFZLWVNpc0xGX21mNEhLby1uaEFINWVFdl91RTFIeFpfOFIwQURSbXJiMWdrVW9KR2xyMlZ2N1R3RWxYaDNaVHJHQ3F6T1RNUDFQU2ZaNw?oc=5"
+    },
+    {
       "date": "2026-12-18",
-      "text": "巅峰期IPO失败！知名光伏设备企业，作价10.74亿卖给机器人上市公司 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlTDZXTWVoQXd0SHFsS3JaZEpIVkNkcFRXdXRwZmo4MFZqNmNVbTcyU2FnVDNmUXNjWjAwUE1ScDM5M0tzZndNcW1jdXhYVDFsSEpHYWNzS1pneEN4?oc=5"
+      "text": "拉普拉斯12月18日回应光伏话题：行业自律政策下发展模式转向高质量发展_公司新闻 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uRmhINTdkMVlieDZDcTlodjJFeGM4WkxqYzN0SzJSaWo3OFUySUhXMXp3Sk01Qi1Jc2RiMkxfVnNXVFhrZjBlVmowUEk1cTMwLVhLOGJhS1h3Nm5RWEhmUzR3?oc=5"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "【早报】特朗普：对多晶硅及其衍生产品加征关税；美存储股再遭重挫；原油走强、黄金微跌；宇树科技发行价定了 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKOGZ6ejN0YWR3YkZWVXU3YndmcUwyUGF0WFFRc2xGRkhSUm5lTjNSbm9LZlo2Mmx0WklVdWxSOFMxYnRHZnVsYw?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "新疆油田：绿电之光 熠熠生辉 - 中国能源新闻网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZZ1ozYnBiMC14WmhEUUtydXFHVm5RZ0FuazBYejA2VUNhanMxbWVDVDJRaW5kTVA2RXcwTDIzc3FMYXhGY3R1TVpxS3RodmNZRHM1TFVVYjl0bmljNjlXNnRGZjR6enpIVEo0VnFQN1Brdw?oc=5"
     },
     {
       "date": "2026-12-18",
@@ -56,34 +81,9 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxLXE3azRka1lvemRqXzRLRUJMYWE0RjhmcVlqMS16SnRTY1A1bVN0NWNEbHJqTjczVzE3QUJJXzl0dGJfdExmTUh3OGRLMVVyNlE2Y1BlVQ?oc=5"
     },
     {
-      "date": "2026-12-17",
-      "text": "哥伦比亚埃斯科巴勒斯光伏项目生物多样性保护实践亮相COP17中国角 - 中国电力建设集团",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbWZTSGI5VVFWU2cxWThLZGdnQkFCQnF2TnJ4cHBEWjZFUUFzUGU0MU5tUW1BT0RIanozUXB2TF8tR1pCc2V2Zk1PYnRpUzZyOUFQbVdub05FYVVNcnY3NWRhNll5Q3ZqNmhYU2I2MHEwOVV4UVVoLWJORUFpOGZxRWxFOXRSSm1wN3lzWWdoSQ?oc=5"
-    },
-    {
-      "date": "2026-12-18",
-      "text": "深能上海庙250MW光伏制氢项目投产 年产绿氢6000吨 - 观点网",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yNGpYSEVHbnk0UkQxbFNaX0tlaDBpLV9HZjhMUjFIY3g3dFN4TVBsQTMyazVPSmVTR1BkWHY0bXpuZUtMZ1I0V0Z5a2RpMGMwYktHVVpJR3JxRkpsQXR5YkxB?oc=5"
-    },
-    {
-      "date": "2026-12-18",
-      "text": "拉普拉斯：光伏行业发展模式转向技术创新驱动的“高质量发展” - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93QnBxalpRVmFvOGJEMXRGYlRGc0NvbHlhcmdnekl2dDFfdHozektLYVJMalZsWko4R1Y1TGx6SWV0cW9PenQ2czFOY1RUd1JlbmFVNFJ1alY4M1h6TDlhQjlB?oc=5"
-    },
-    {
-      "date": "2026-12-18",
-      "text": "连续多年全省第一！佛山分布式光伏装机容量627万千瓦 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFRUbHVKM1Q3MVgtMndBT3hBUGNKUVFZRFFKVmltTFd4aWZGcEdnMmQ0QmNTS05TWHVpa084RzBYTDhPUWN4V2pSMlNWRENtY3VfOEZNSmdibURHd0g5U3lxOGtTU3dab082dzRVV3VFZXRyRW1FSTR1RFNaekdnZXd3MHo5cjlHbjdOcw?oc=5"
-    },
-    {
-      "date": "2026-12-17",
-      "text": "国家能源集团青海骅麦光伏电站发电量同比增长69.65%-政务公开 - 青海省人民政府",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jU0dpWTIzWExqOWt6NFFyRGhTVFJfUnQzbmtSZ05DNDhQdEl3cnZoWVNKbXlfTGFfcUJlWkJSTlVhWHpueW9NRV91czRWaXl6V2NlZ1NTeno3UFJfVVBnTUsxZlhrUkU4QkVKWS14cllEUQ?oc=5"
-    },
-    {
-      "date": "2026-12-18",
-      "text": "国能米东区600MW光伏项目组件设备补充采购中标候选人公示 - 上海有色金属网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CZ3lGSTF1QzJYMU5XcWlJU3M0TDVnSXFoalFwaXQ4Mk14NklZNWdLOFhvTERzWG9aZnY3VmRoR3oycVBGWDJ2VXYyVTdIZXJLWkdkWjJ4US0zWU1wc1RWNEZPNEwwRTU3NUhmMEp3Y2dVZw?oc=5"
+      "date": "2026-12-19",
+      "text": "控产35%！光伏再传小作文，这次有用吗？ - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0VEVRSFpMSzdjVE1tZTgtUFBaUGhUUHJ6YWw5TjJIQm5zNUVNVi1RbXkzUTliNzgtcFhZRTRaQ2ViUjV6MUJ5QXB5QjFVX2FZOEM4UlpLTXQ4YmctTWVHN3VXZENBYjhNekRoTDdZWjZWYXRCS2c?oc=5"
     }
   ],
   "ai_analysis": "",
