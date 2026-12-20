@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-19",
-  "copper": 5.382999897003174,
-  "copper_chg": -0.5266576777083087,
-  "ma20": 5.441600012779236,
-  "ma50": 5.975420007705688,
-  "dxy": 106.29000091552734,
+  "date": "2026-12-20",
+  "copper": 5.449999809265137,
+  "copper_chg": 0.7114447439001692,
+  "ma20": 5.444950008392334,
+  "ma50": 5.976760005950927,
+  "dxy": 106.44,
   "vix": 17.389999389648438,
   "tnx": 4.979000091552734,
-  "wti": 81.25,
-  "cu_oil_ratio": 146.06115978992167,
+  "wti": 80.69000244140625,
+  "cu_oil_ratio": 148.90541846528055,
   "shfe_cu": 92900.0,
   "shfe_cu_date": "2026-12-18",
-  "shfe_lme_ratio": 1.087,
+  "shfe_lme_ratio": 1.074,
   "lme_stock": null,
   "lme_stock_date": null,
   "shfe_stock": 13406,
@@ -29,14 +29,14 @@
   "copx_chg": -0.65,
   "signals": [
     {
-      "name": "铜价低于MA20",
-      "dir": "bear",
-      "text": "$5.38 < MA20 $5.44"
+      "name": "铜价站上MA20",
+      "dir": "bull",
+      "text": "$5.45 > MA20 $5.44"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 106.29 > 103，压制铜价"
+      "text": "DXY 106.44 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
@@ -46,7 +46,7 @@
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 146.1，工业景气预期强"
+      "text": "铜油比 148.9，工业景气预期强"
     },
     {
       "name": "利率环境友好",
@@ -54,19 +54,13 @@
       "text": "10Y 4.98%"
     }
   ],
-  "score": 0,
+  "score": 2,
   "news": [
     {
       "date": "2026-12-14",
       "text": "Closing the book on a disruptive year",
       "src": "Recycling Today",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRC1Sdjh5ZGNXTEh0TGxIemFScE9oUklLRGp4SDctWEdzVjZPa0VfSUwwZnNYVklDWGdYQ0pNYm93YUNUN2NwZWNyczg0S0h5RTZpXzdaUHBIeUdiQmk2VGw3NU1rTXBDQng3a3NvS0dYV1ZJUVFKLWdVV3hPZWN5bnFYVUtGRXZSdDFSUkJ1RnlWLXNrVFpZUlVaZXpySl91U3pjUnBWdw?oc=5"
-    },
-    {
-      "date": "2026-12-13",
-      "text": "America’s Copper Future Leans Heavily On The Mines That Already Exist",
-      "src": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTUdaS1dGX1UyOUV1amFzeTFuazJMTTJxNHI3VVEtVEhiYUF5Z0E2MHVLTGpPSEszTzR3aERuekJwXzFobHpVREhwcEhfMDhmOEQxcGZabXFZaXZ0dWhSVVpfN25uOFhDXzRfcFZLdEFZLUhjU2NTU09TZ0QwNE9JSlh2aVFLSVg5VzQ2andoaEEzeGxlU3pjeDFlU19XY3RRcnA0SXotT21jNXNtd2hrRFR6TDFWTFQ1Mmc1UU9YbzI?oc=5"
     },
     {
       "date": "2026-12-16",
@@ -91,9 +85,15 @@
       "text": "Copper price slump – TACO the key reason?",
       "src": "Moneycontrol.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnN3WW53VHk4NGRjeWVJRHZpeWZKeHdLVVo2c1Zvd1pGQjdFN2ExVFJKakVFUlpZWmNBWWJUWnAtbFhpbTY3bE1TVHlGNDZIQmozaDAzckxxZm90bHp2dEZ5aDBFdEd4aUgtQmhTTFRHUE43YnZJVElqQmdZTko4Vzg0aG1RSms0UndJQnFmYmtfaFNtUkk0VlBQMDc5QVJnRnpNdnBKSGZmSEUySTBnSG5RNE40QQ?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "India-US trade deal: Aerospace gets tariff relief, auto parts preferential access",
+      "src": "India Today",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcVFYVUdjbnU4TUM1a2ZOS1JLcnVlT1drQmpkVVRrQ1pQM01WalFuMU9tX2F2WlFpei1yZS12eWZid1paMUJfYXQ0MzBJTnRVb01qQ0N2bjFIdHJSNk5YY0djOUstdE5RYUMycXFMSU1YUVhIaXJmTXpUTURmcGhBS1R3ZEUyS3R4S1VqTV9KbGJldHNPUjNGRURoVjhRR1AzVG1XelRpVXIxdlFwRVhhaTZ1enFKWXNMZE5Famg4SnlCYXVhSG9DOVRB0gHPAUFVX3lxTE5aNktGb0Nsb1A3NThrQVl2NXZ5M2tJTllFcVRNaGVLZ1p6akhESzRHbkQwYW9GUWkwSk1vM3R4dm93d2RXbS14SU5GaU56SERTN0d5OXllU092TUNCSFBPSTl0MHFkZGxJYWdSODZRX0lmUWk4ejFpejVwcElXWk1sUUpwcF91VDdVS2V1RGlqTjNVM2VPX0VhakxVU2d4R2NXVHdwQ2FudTdwVWcxem1UNnJ3R3NaRGVfUWxZMnZpa25mTEt3OE1RYkdzLUxYRQ?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-19"
+  "ai_date": "2026-12-20"
 }
