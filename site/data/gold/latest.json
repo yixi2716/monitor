@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-20",
-  "fetched_at": "2026-12-20 23:28",
-  "gold": 3675.1,
-  "gold_chg": 0.0,
-  "ma20": 3701.37,
-  "ma50": 3873.47,
+  "date": "2026-12-21",
+  "fetched_at": "2026-12-22 03:36",
+  "gold": 3634.6,
+  "gold_chg": -1.1,
+  "ma20": 3699.35,
+  "ma50": 3872.66,
   "above_ma20": false,
   "above_ma50": false,
-  "dxy": 106.44,
-  "dxy_chg": 0.0,
-  "vix": 17.39,
-  "vix_chg": 0.0,
-  "tip": 104.23,
-  "tnx": 4.98,
-  "corr_gold_dxy": -0.51,
+  "dxy": 106.19,
+  "dxy_chg": -0.23,
+  "vix": 17.11,
+  "vix_chg": -1.61,
+  "tip": 104.12,
+  "tnx": 5.01,
+  "corr_gold_dxy": -0.47,
   "corr_gold_tip": 0.03,
-  "corr_gold_vix": -0.33,
-  "basis": 33.52,
-  "vol20": 26.1,
-  "gold_silver_ratio": 85.26,
-  "usdcny": 6.7034,
-  "shfe_au": 794.08,
-  "shfe_au_date": "2026-12-18",
+  "corr_gold_vix": -0.32,
+  "basis": 32.02,
+  "vol20": 26.4,
+  "gold_silver_ratio": 85.98,
+  "usdcny": 6.7055,
+  "shfe_au": 790.66,
+  "shfe_au_date": "2026-12-21",
   "cftc_gold_net": null,
   "cftc_gold_date": null,
   "mode": "M",
   "mode_name": "M · 混合驱动",
   "confidence": "低",
   "evidence": [
-    "黄金与 TIP 相关性 +0.03，与 DXY 相关性 -0.51",
-    "VIX 17.4，与 VIX 相关性 -0.33",
+    "黄金与 TIP 相关性 +0.03，与 DXY 相关性 -0.47",
+    "VIX 17.1，与 VIX 相关性 -0.32",
     "多因子混合驱动，无单一主导逻辑"
   ],
   "signals": [
     {
       "name": "美元信号",
-      "text": "DXY 106.4 > 101，压制金价",
+      "text": "DXY 106.2 > 101，压制金价",
       "dir": "bear"
     },
     {
       "name": "利率信号",
-      "text": "TIP 5日 -0.87%，实际利率平稳",
+      "text": "TIP 5日 -0.97%，实际利率平稳",
       "dir": "neutral"
     },
     {
       "name": "避险信号",
-      "text": "VIX 17.4，中性",
+      "text": "VIX 17.1，中性",
       "dir": "neutral"
     },
     {
       "name": "情绪信号",
-      "text": "VIX 5日 -29%，恐慌退潮 → 利空",
+      "text": "VIX 5日 -30%，恐慌退潮 → 利空",
       "dir": "bear"
     },
     {
       "name": "实物信号",
-      "text": "GLD 与期货同步（5日 -0.41% vs -0.31%）",
+      "text": "GLD 与期货同步（5日 -1.17% vs -1.41%）",
       "dir": "neutral"
     }
   ],
@@ -135,12 +135,12 @@
       "tip": 104.23
     },
     {
-      "date": "2026-12-20",
-      "gold": 3675.1,
-      "gold_chg": 0.0,
-      "dxy": 106.44,
-      "vix": 17.39,
-      "tip": 104.23
+      "date": "2026-12-21",
+      "gold": 3634.6,
+      "gold_chg": -1.1,
+      "dxy": 106.19,
+      "vix": 17.11,
+      "tip": 104.12
     }
   ],
   "macro": {
@@ -148,7 +148,7 @@
     "last_change": "2026-09-16 加息 25bp",
     "next_label": "10/27–28 议息会议",
     "next_date": "2026-10-28",
-    "days_to_next": -53,
+    "days_to_next": -54,
     "upcoming": [
       {
         "date": "2026-10-28",
@@ -175,19 +175,13 @@
     "updated": "2026-09-28",
     "events": [
       {
-        "date": "2026-12-13",
-        "text": "Lessons of the Iran case for nuclear negotiations with North Korea",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSmJ0Q0Roa2o0WEsxMld1ZkpXeGZBb25NUDcyaHZxZDJGVVVGMlQ4b3YtdFlfOExFVFEtT2dXOUJ0b1VzeVJxRmMyTlllcTE2MXJENlFWS2pKeUtRTXktSU0zd2hSQjRub1hpMFhNUWVHd3NVNTQ0MUZGb0hKLWcxQTVUZlZQV2x6SjVyMXdndjhyWlB6OWR4MUJxZzBscm5VUklyYWFUUFM?oc=5",
-        "src": "Fondation pour la Recherche Stratégique"
-      },
-      {
         "date": "2026-12-18",
         "text": "How Iran Can Rapidly Acquire Nuclear Weapons Without Developing Them",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcEZ4SWx0S2tPclBQb1lBdUV2ZnFlbEczRXJ2dnJjQmdGd2oyZTlTX2doQlh6bDBvWkVfXzBiNjN4YjN6UnF5TGkzTDVzRjE3RTBPSHlVT3NMSER1b1cyclBxQnlncm1UdUpYOE15bENCZktPUm9nd3JDYjgzRWRiVjZ4MkNteUtLN1FYZ3hnTG1ZNWNfQmhVUm9rbVBUZ3RZcG1XRkxaNXlZTW0zQ3E3T3FKYzczWi0yblMwUzh6VERJdDVRUV9yTXM3SnZtblBF?oc=5",
         "src": "Hudson Institute"
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-17",
         "text": "Iran’s Nuclear Dilemma",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZNEFhYXNpYlJfcURYR2NtdXNvMWd0VURaLTRFRGwzYVlQTTlRUERoS3E4QTNiSW45SWlwQnA1dkJ0RGxfUUpsUGo4UC0zY1dnQVNybkEycm1xbmdGVU9GclNkTEJ5Zw?oc=5",
         "src": "Middle East Council on Global Affairs"
@@ -209,14 +203,20 @@
         "text": "Trump says Eisenkot ‘equal with Netanyahu’ on Iran’s nuclear threat",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2R3MEZXWXFYcVZlYjBYdkxmaHJZSmdQNTJGMVVJWDRGWVQ3cldBX3BpVlAta1N6VWFWVVM5WmtfVUg1WXF0OXgzOGhTaHlnRk9wM1pPekxqT2YzQlpnR3FiblhEU1Mtc0wwV1lIRWJzeEQ1RzNCcnRJeDlneHZzSl9fenJjb1U4MEU4QVNya0h3WkRwYzdmNnpfd1dGa0pIMkg0?oc=5",
         "src": "Al-Monitor"
+      },
+      {
+        "date": "2026-12-17",
+        "text": "Conflict With Iran | Global Conflict Tracker",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMWduRExjZXhMUjFuYjV4Zzc0LS11OHVKUEhXSlpUNUdFMm9MVGlJeFd5eGh1ZWpEWWhFNEdJX0tOVTlJbnZ5NmpBQ3dYeGNpSTBOSWtISUduak5WSHhfQUhQcHBKbVpLdG1IVi1ySWVGd05NM18yektrem1TM3ZvaV9xVjR2eC04cE9RZ3FZajNCZWFHNzBaS0hhSS02dw?oc=5",
+        "src": "Council on Foreign Relations"
       }
     ],
     "gold_impact": "双重作用：局势升级→避险买盘利多黄金；但同时油价飙升→通胀预期→美联储更难降息→利空黄金。当前谈判窗口期，油价波动会直接传导到金价。",
-    "wti_price": 81.05,
-    "wti_chg": 0.0,
+    "wti_price": 81.46,
+    "wti_chg": 0.51,
     "news_auto": true
   },
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-20"
+  "ai_date": "2026-12-21"
 }

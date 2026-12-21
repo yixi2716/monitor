@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-20",
-  "copper": 5.449999809265137,
-  "copper_chg": 0.7114447439001692,
-  "ma20": 5.444950008392334,
-  "ma50": 5.976760005950927,
-  "dxy": 106.44,
-  "vix": 17.389999389648438,
-  "tnx": 4.979000091552734,
-  "wti": 80.69000244140625,
-  "cu_oil_ratio": 148.90541846528055,
-  "shfe_cu": 92900.0,
-  "shfe_cu_date": "2026-12-18",
-  "shfe_lme_ratio": 1.074,
+  "date": "2026-12-21",
+  "copper": 5.4885,
+  "copper_chg": 0.40245129424678616,
+  "ma20": 5.515949999999999,
+  "ma50": 5.99543,
+  "dxy": 106.19,
+  "vix": 17.110000610351562,
+  "tnx": 5.013000011444092,
+  "wti": 81.44000244140625,
+  "cu_oil_ratio": 148.5763323583597,
+  "shfe_cu": 92220.0,
+  "shfe_cu_date": "2026-12-21",
+  "shfe_lme_ratio": 1.059,
   "lme_stock": null,
   "lme_stock_date": null,
-  "shfe_stock": 13406,
-  "shfe_stock_chg": -9365,
-  "shfe_stock_date": "2026-12-18",
+  "shfe_stock": 11375,
+  "shfe_stock_chg": -2031,
+  "shfe_stock_date": "2026-12-21",
   "lymy": 12.53,
-  "lymy_chg": 0.24,
+  "lymy_chg": 0.0,
   "tl": 4.46,
-  "tl_chg": -0.89,
+  "tl_chg": 0.0,
   "jxt": 29.48,
-  "jxt_chg": -1.11,
-  "cper": 32.37,
-  "cper_chg": -0.83,
-  "copx": 60.99,
-  "copx_chg": -0.65,
+  "jxt_chg": 0.0,
+  "cper": 32.62,
+  "cper_chg": 0.77,
+  "copx": 60.86,
+  "copx_chg": -0.21,
   "signals": [
     {
-      "name": "铜价站上MA20",
-      "dir": "bull",
-      "text": "$5.45 > MA20 $5.44"
+      "name": "铜价低于MA20",
+      "dir": "bear",
+      "text": "$5.49 < MA20 $5.52"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 106.44 > 103，压制铜价"
+      "text": "DXY 106.19 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 17.4"
+      "text": "VIX 17.1"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 148.9，工业景气预期强"
+      "text": "铜油比 148.6，工业景气预期强"
     },
     {
-      "name": "利率环境友好",
-      "dir": "bull",
-      "text": "10Y 4.98%"
+      "name": "实际利率高企",
+      "dir": "bear",
+      "text": "10Y 5.01%，压制金属估值"
     }
   ],
-  "score": 2,
+  "score": -2,
   "news": [
     {
-      "date": "2026-12-14",
-      "text": "Closing the book on a disruptive year",
-      "src": "Recycling Today",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRC1Sdjh5ZGNXTEh0TGxIemFScE9oUklLRGp4SDctWEdzVjZPa0VfSUwwZnNYVklDWGdYQ0pNYm93YUNUN2NwZWNyczg0S0h5RTZpXzdaUHBIeUdiQmk2VGw3NU1rTXBDQng3a3NvS0dYV1ZJUVFKLWdVV3hPZWN5bnFYVUtGRXZSdDFSUkJ1RnlWLXNrVFpZUlVaZXpySl91U3pjUnBWdw?oc=5"
+      "date": "2026-12-20",
+      "text": "Tariff Expectations Trigger Copper Hoarding: 200,000 Tons Flooded Into US in July, Prices Stay Elevated",
+      "src": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QSUk1WDBZcjg0Y0tTSF9iczhxOGJJdUJLTHRIMmc5djI4dkk1cUZTWEFYX1FMTnc4WHlxMjB5eGN6SnR3ZkVIQ3UxRzI4TXhqZ0ZaNVljSFlzdF9pQ2w1Yk16SHVQRl9jaXJNQ1cxOGhhWXNETlE?oc=5"
     },
     {
       "date": "2026-12-16",
@@ -95,5 +95,5 @@
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-20"
+  "ai_date": "2026-12-21"
 }
