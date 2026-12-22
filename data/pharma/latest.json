@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-21",
-  "hs300": 3987.46,
-  "hs300_chg": -0.08,
+  "date": "2026-12-22",
+  "hs300": 3956.55,
+  "hs300_chg": -0.78,
   "med_etf": 0.384,
-  "med_etf_chg": 1.04,
+  "med_etf_chg": -0.52,
   "inn_etf": 0.786,
-  "inn_etf_chg": 1.78,
+  "inn_etf_chg": -1.25,
   "cxo_etf": 0.337,
-  "cxo_etf_chg": 2.97,
+  "cxo_etf_chg": -1.15,
   "tcm_etf": 0.901,
-  "tcm_etf_chg": -0.22,
+  "tcm_etf_chg": 0.33,
   "meddev_etf": 0.433,
-  "meddev_etf_chg": 1.62,
+  "meddev_etf_chg": -0.91,
   "vaccine_etf": 1.821,
-  "vaccine_etf_chg": 1.54,
-  "hsi_health": 22006.64,
+  "vaccine_etf_chg": -0.97,
+  "hsi_health": 22214.8,
   "hsi_health_chg": 0.0,
   "hs_inn_etf": 1.25,
-  "hs_inn_etf_chg": 1.2,
+  "hs_inn_etf_chg": -0.32,
   "tnx": 5.01,
-  "usdcny": 6.7055,
-  "excess": 1.12,
-  "north_money": 168431.79,
-  "north_date": "20261221",
+  "usdcny": 6.6955,
+  "excess": 0.26,
+  "north_money": 169302.76,
+  "north_date": "20261222",
   "news": [
     {
-      "date": "2026-12-21",
-      "text": "2025年度中医药十大学术进展的遴选与发布 - EurekAlert!",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IX1ZRNnU5blBVeG1wR3dwajJRWkNxekdKdU84SDJCVHBMdlJjZF80RE8xSnlkSVVrSEg3VHZRQ1o5cElINDV4QndpbzZxekF1MWJ2c2tVVmdwZDdoVGcwRmxNWVY1NU9KVk9kU05aTTFTQ1E?oc=5"
+      "date": "2026-12-22",
+      "text": "国家医保局建立创新药等新上市药品首发价格形成机制 - 中国基金报",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhSXNiVUJ2VmhYV3c2cnlod2F0aUIyU3lGVE54ZkF2RTRDaUhHWUxmcmNpN0hkVDJuVGszRFRkUXhrcnVCSGhiMnV6RkhmTFItZlVZbm1STzBJM1Jpc3VLMEU0N2ZwNl9PVjBTb1pKV1o0UE9uLXBoMUN3?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "text": "皓元医药试剂产品“现身”Anthropic论文股价涨停 AI带动CXO新需求？ - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iMnFwYUhnQXdsWF9VRDdaeHFKWl9qNm02b1hma0s1X3lZSXp4eFZpOVdWdlJSaG92emZXeXM3N19PYWswMXMtNw?oc=5"
+      "date": "2026-12-22",
+      "text": "澜湄地区传统医药文化交流推介大会在金边举行 - 习近平外交思想和新时代中国外交",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ONDdMTVYwbkVjekVPbzZ6TVRDcUhELWx0Qm1xSC1iV2Zjb1ZKUVA3aGRIUVBkNzBhTkE5OEktNFE5aWM3ajI3cnlDa2JBRkllbEtPMEIwVkhSZTRRYkY4cTh0Z3BYdWNJTVJlanRTQ28xVW5VR0E?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "text": "国产创新药临床数据密集兑现，关注港股通创新药ETF易方达（159316）配置价值 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1takpsZTEzTXFhbldiQndsMHlJMzlBQUZ6RXlRMlozS2lCRW1SeGEyRUlyTS1YQkV3ZDlkY3BWMGlDMF9Bcmx0ZE5lU25hX3cxUGd1aXJMcEpMSVhGbU5JQw?oc=5"
+      "date": "2026-12-22",
+      "text": "国家医保局公布新药首发价格新规，对百姓买药有何影响？ - 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wbks2UXZkWjJyQ1ZwTXdaUUdEb2NDV0lOM2FzTktVa2dHY3o0VzZYYXExLXJ0WmV3SWxUNzI5QTdCTHBVTmFJOXFlRUpuV1FuWlZ6TWRMMWVGZkRjZDNJZXQ2Q2E?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "text": "澜湄地区传统医药文化交流推介大会在金边举行 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMURfbl9BOWRneFBaSmZSQzVULXBVdHNhakxJMjZmREJrSzBmVnFrbEdCcmVjU0lxejFfQUJ0dWRKTmNieE9VeVpzVFNlVjFZTEJUXy1IR09XQ3JMZmotVnVrbmgweWYtY2VOc1NvZFpEcjg1dElXVlYwNDZYcmVzMzBwUDZlQjh2YWVXQ2Nmdk5DMUtPTTR4VGJB?oc=5"
+      "date": "2026-12-22",
+      "text": "国家医保局：新药首发价格定了，一省办理全国通行 - 中国医药创新促进会",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNOTViUDYzVmczN2hjRU10dFFQUDc0dXBJSG40b0pwRFlLWmFXZTRDNTlEekhfM2c1MFhMVG1WYThLZDhCakVLXzZ6WUlUSl9QS0dSeFpoMENyWGEzOV9rN3JyZHRKZHVTVkVmR2toYWc5cVl4WVZXNXRB?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "text": "围标串标，“华润系”医药公司被暂停相关军采资格 - 观察者网",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEV0ZrOXNWcVZsLVlMLU1VQnVLSWtjb2VKWDdvUFVLV2Y5UGNpYWlmM1JadzVRNmpXVUM0a3VSUTRNMTY4eHZaV0tHV2RZcWpsSFdoQ1VRUUJRTjhnc3NmOU5SOWJzSEhlWUU4?oc=5"
+      "date": "2026-12-22",
+      "text": "创新药首发定价机制重大调整 行业有望迎内需修复+出海加速共振 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1SSHBmaWhkZ1BtSnNCdktHU2xJYUhWYW02QzluX250RmRDaWoyX0c3b05xblJidnZ6TmlUWVQ0TTF3ZXdBNVZrdA?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "text": "商保创新药目录首年：进院通道初开，放量仍待验证 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFR2dGhGNUFMbXpZNXBTVW41eUhUcHlVRjNLLV9QeEFhMkg3M1JuTUFJeEN2SWl1RmU4akJnX3BrX2ZWTHJYb2laRlp2aEZwV1plcEF3LWMtZ0hPclpnNHhxRTQ1Rkp1dkJaQkQwZzhkd3l3UVEybmFKUjdyZGtFM0l2dGlvTzgwQzhZaQ?oc=5"
+      "date": "2026-12-22",
+      "text": "聚力商保创新药目录生态，共探商业健康险高质量发展路径 - 上观",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjVTk2YXh1SXJyb0JySHRINlk3Z3BwR05QbjJYQmRiWVlnbVdWTVQwTE5kd2FaYWZUZUZRM1JoUTdDbzRRcUtZNWxXSXZFbnBDUUFXbWVhcHJjdw?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "text": "CXO板块走强，皓元医药早盘20cm涨停 - 中国经营网",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4X1MtbWVESW1Mb3Q0VC04aHQyYVh0c2ZsUHlVaDJtUi1WaFVHLVVBYWtDbGtOVURObzhJX2JFUVJRbTFNUzRWc1ZqUldvMWhPNmVEdllGZlU2UGgzWV8yQUdR?oc=5"
+      "date": "2026-12-22",
+      "text": "印尼食药监局局长到访广州，提出加强供应链数字技术合作 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzdMTXlNamVyQ1h6eVJxWmQ5eV85U2ZjczZYUEd0dUJmTjd6aXVhQ25iaVVCSk45MWVhTkxnbEwwaWNJN2pwMDN3c3p1ZFcyTVltRnRGX0l2VlZCSk5kb0toUmhrbUNNSnhhaFd0TXBWbmx5Uy11M2xWMGthcklMMHBnZlJ3TEhQbUlOQw?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "text": "国家医保局：建立新药首发价格形成机制，除麻醉药品和第一类精神药品外，其余新上市药品实行市场调节价；明年1月1日起实施 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YQk9jTElQRnNzTGRhNVcxN3dLdS1GT1NVd2RrZWVyMUFURXBRVkpJVVlzMVhzODJuT0NjanJ3NHVmblhya0ZyWHJldjlUQ3J2aEZfNmVxM3MtV3BhTXhZYQ?oc=5"
+      "date": "2026-12-22",
+      "text": "国家医保局优化创新药价格形成机制 好药更快惠及患者 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yNU41RFNKVVVPT3RSbmJnT1l1dmNLMUFxdnhIaEF1c0RjRFNfSllONEkzYi1jR2dkUzJ6UktJVTV2enBnUm5iNXc0VEdOTlV1ajZ6aXJxUHlJZS1lclVYYWNzV3VRc2N1?oc=5"
     }
   ],
   "ai_analysis": "",
