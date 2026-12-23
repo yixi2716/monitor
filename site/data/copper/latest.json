@@ -1,60 +1,60 @@
 {
-  "date": "2026-12-22",
-  "copper": 5.452000141143799,
-  "copper_chg": 0.6647018557118578,
-  "ma20": 5.435525012016297,
-  "ma50": 5.925250005722046,
-  "dxy": 106.15899658203125,
-  "vix": 17.8799991607666,
-  "tnx": 5.006999969482422,
-  "wti": 84.12000274658203,
-  "cu_oil_ratio": 142.88621206276437,
-  "shfe_cu": 91150.0,
-  "shfe_cu_date": "2026-12-22",
-  "shfe_lme_ratio": 1.053,
+  "date": "2026-12-23",
+  "copper": 5.4455,
+  "copper_chg": -0.6476920270023667,
+  "ma20": 5.5186,
+  "ma50": 5.9473199999999995,
+  "dxy": 106.39299774169922,
+  "vix": 16.350000381469727,
+  "tnx": 5.039999961853027,
+  "wti": 81.47,
+  "cu_oil_ratio": 147.35802393519086,
+  "shfe_cu": 90850.0,
+  "shfe_cu_date": "2026-12-23",
+  "shfe_lme_ratio": 1.051,
   "lme_stock": null,
   "lme_stock_date": null,
-  "shfe_stock": 9674,
-  "shfe_stock_chg": -1701,
-  "shfe_stock_date": "2026-12-22",
-  "lymy": 12.56,
+  "shfe_stock": 9248,
+  "shfe_stock_chg": -426,
+  "shfe_stock_date": "2026-12-23",
+  "lymy": 12.55,
   "lymy_chg": 0.0,
-  "tl": 4.44,
+  "tl": 4.4,
   "tl_chg": 0.0,
-  "jxt": 29.52,
+  "jxt": 29.11,
   "jxt_chg": 0.0,
-  "cper": 32.43,
-  "cper_chg": -0.64,
-  "copx": 59.86,
-  "copx_chg": -1.68,
+  "cper": 32.38,
+  "cper_chg": -0.81,
+  "copx": 60.5,
+  "copx_chg": -0.62,
   "signals": [
     {
-      "name": "铜价站上MA20",
-      "dir": "bull",
-      "text": "$5.45 > MA20 $5.44"
+      "name": "铜价低于MA20",
+      "dir": "bear",
+      "text": "$5.45 < MA20 $5.52"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 106.16 > 103，压制铜价"
+      "text": "DXY 106.39 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 17.9"
+      "text": "VIX 16.4"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 142.9，工业景气预期强"
+      "text": "铜油比 147.4，工业景气预期强"
     },
     {
       "name": "实际利率高企",
       "dir": "bear",
-      "text": "10Y 5.01%，压制金属估值"
+      "text": "10Y 5.04%，压制金属估值"
     }
   ],
-  "score": 0,
+  "score": -2,
   "news": [
     {
       "date": "2026-12-20",
@@ -81,19 +81,19 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2VQX2FyeDVld1JTZHhZS0ZuWTVVcURPLW9Ddl9CX1oxTFNJa19ja3VMZnlOOFY1OXI3aWVCNThQb0I3OGlwSGp0TjE5ZEpOQ0dHVXRFQThkSDV0cDZDNC1GYzVXZVlpcnJwRHVWMXlzcmdUcmJGWXZjaUloNnhSYmNBckFXRmlnSmtTSW1qOG5wLW1JZGd1ZWIyYW9FSVk0WTM1azNfSWxQRGtNeWl6eExHaw?oc=5"
     },
     {
-      "date": "2026-12-22",
-      "text": "US tariff measures shift to four trade laws as Section 232 remains central to aluminium duties",
-      "src": "AL Circle",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRFlEaW0tcFh2WGxvUk1HQkRnZHN1N0wzc3daYURDQU1nUnpEaTlFR3ZHclZJLXQxQlZDamctczlIN2tpeHJTMHlSY1lkR04waVVnZzYtUy1nTUlwd29STl84cW9JZGw4WGNabk8wSF9iRE5UZGQxVEtsNWotbnA5Z0U4VHpjRmxfdDRRbm5FQ2pjSFhUR2lNVktTZ0FDUjZiaDRWV3FQQ2JpWndBbkk0UGc4MGRGMkx0RDNlMjM2dmw4cWMxZlhlWUo2WQ?oc=5"
-    },
-    {
       "date": "2026-12-18",
       "text": "Copper price slump – TACO the key reason?",
       "src": "Moneycontrol.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnN3WW53VHk4NGRjeWVJRHZpeWZKeHdLVVo2c1Zvd1pGQjdFN2ExVFJKakVFUlpZWmNBWWJUWnAtbFhpbTY3bE1TVHlGNDZIQmozaDAzckxxZm90bHp2dEZ5aDBFdEd4aUgtQmhTTFRHUE43YnZJVElqQmdZTko4Vzg0aG1RSms0UndJQnFmYmtfaFNtUkk0VlBQMDc5QVJnRnpNdnBKSGZmSEUySTBnSG5RNE40QQ?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Congo lifts temporary export restrictions for some copper firms",
+      "src": "Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTTVQUUVHdUd6cjdCdnlzQ2ZDWjd4cG9wNThnWDB5SzllQmhJN1BENHhyVkRHanRsWHZndS1RTjEza2tCM3dBUW83YXo2QnZ4bEtGUzkzeFdUb3RhQXRUZDNIQU82eUNIZjlzaEEtdU9KSlBEaWQyYS1yMU1aU3AwVjFLWmxXeGMxbm0zeFpKSk03azJPT2c?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-22"
+  "ai_date": "2026-12-23"
 }

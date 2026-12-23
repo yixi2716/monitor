@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-22",
-  "hs300": 3956.55,
-  "hs300_chg": -0.78,
-  "solar_etf": 0.639,
-  "solar_etf_chg": -2.14,
-  "newenergy_etf": 1.83,
-  "newenergy_etf_chg": -0.97,
-  "storage_etf": 1.293,
-  "storage_etf_chg": -2.12,
-  "tnx": 5.01,
-  "usdcny": 6.6955,
-  "excess": -1.36,
-  "dd_from_high": 0.4598,
-  "pb_ratio": 0.1,
-  "turnover_ratio": 0.65,
+  "date": "2026-12-23",
+  "hs300": 3929.45,
+  "hs300_chg": -0.68,
+  "solar_etf": 0.627,
+  "solar_etf_chg": -1.88,
+  "newenergy_etf": 1.801,
+  "newenergy_etf_chg": -1.58,
+  "storage_etf": 1.266,
+  "storage_etf_chg": -2.09,
+  "tnx": 5.04,
+  "usdcny": 6.6946,
+  "excess": -1.2,
+  "dd_from_high": 0.47,
+  "pb_ratio": 0.1333,
+  "turnover_ratio": 0.731,
   "stocks": {
     "tongwei": {
       "close": null,
@@ -46,44 +46,44 @@
   },
   "news": [
     {
-      "date": "2026-12-21",
-      "text": "技术上新！皖能投用光伏电站电数据与视觉融合巡检诊断平台 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KZ212ODU1TnVkeVdVTnpOYTNlM0pOUTBtUmt2Qk9vUWNHSExhSWV5UGFGZHNLQWs3U3VqNGQ5Z2JiYmRrb3hKbEFzTGRWLXVnX0VobGg5M0hVcjc0?oc=5"
+      "date": "2026-12-23",
+      "text": "大唐海南新能源公司“光伏组件及系统户外实证中试平台”入选国家级目录！ - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KeENxaEpybkFDRWQ5YXZvaGR1LVhSZ2RONGJEa0o2d2hXakNieHdETkM0VFEtQjhEYWdxR1lMQW5mVmF4YXlyUE1vcS1yLVJHU3ZmTjd1Tm9LaFZ5?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "text": "11月全国新增建档立卡新能源发电项目2125个 - 中国能源新闻网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwYVFBYldRSkNnSWpLczR2OGRaMG82VUJuNG9wd0FtV2tFVmFUVElfZDhhc0w2Z3V6TW9WdkVVWHBuWVc0UHB1OTNCb2J0LXZNWmZ5clpNM2pVZkVjd2Y4VjhMYldYV1VaS004OXpmMDI?oc=5"
+      "date": "2026-12-23",
+      "text": "东南网架：多个分布式光伏项目持续落地 有望形成新利润增长点 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlZWRRTkxiTk82WmU2bUhtUHh0TFRHeWRsV2QwTnJMYkIxZXY4UDdOQ3JvZ0FDYkZEVUhIT0dtYmVpU0FadHc3M1FzWUFlemRwdm9FbDJfdURyMU5vODVMUg?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "text": "云南能源集团怒江大密扣95MW光伏项目顺利并网投产 - 国有资产监督管理委员会",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0ya1V2NWJqZ1pXQThSRE9TcTQzclViLVhJYWJHdkpacVhzeTBrZ2VlVWxkaEhDOUpkbEtTR0JPa2p6aVZvaGRyODRtRW9DZFVoSC1uWWlDa0pDdVNmalNJNzRxemlFTHFWN0E2WHp2R3FiZw?oc=5"
+      "date": "2026-12-23",
+      "text": "创新与市场双向印证 中来股份跻身组件中标企业TOP10 - 同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JU1dsNFNZVHMxS3o3TVRFOTVsNlBQaVJIWkF3WEM5TEhwNHo1ZkFVcUt4ZGw2dndfZlNtQmF6cUhRV2xSLTk1X0JyY09WV25jSnFFYlpSeTVhXzdaZWFhclFn?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "text": "美的集团公开消音结构、压缩机组件及热泵设备专利_商业资讯 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wS0x2ellSNHpMOEZMWVZaNElLUkE1VzJXUlhka1V4NlN0VWJuWmh0dm5tRGJ0VE5jT01oTkVYTHVRaUIxaGl4LUoxXzVVNXp0SGx6MUhJal9VT2JfQ3ZrbA?oc=5"
+      "date": "2026-12-23",
+      "text": "“光伏组件第一股”8连跌停，锁定退市 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdXAxekxyWDd3eVAzQkdSRTlPd2sxNDZkRkZZS1gxUFJGRXhTblhRVm82bTRXRzh4NGFJdGtDazFlMmVuNkhmeVprOS1PUW9fX0xLZG1tV2FJTk5wV3Q1bFlKQU80dzJkenBxUkd6MFBlNDducFVGcXdpMThma1hJU1d5cE9xdGwyWGdhMQ?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "text": "绿色燃料，正在成为光伏的 “另一种电网” - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tcDlUUWE5YVphYjRETGtOU21Dc0lTQlpRSkNHLVdwcklJWVY0enhPV0o2ZGFCeHluX2FSMVVQczAtWEI1RXF5NXJnTjFjeVFvSHlYWDhlOTJzSFlWVElFZg?oc=5"
+      "date": "2026-12-22",
+      "text": "西宁（国家级）经济技术开发区加快布局退役光伏组件回收产业-政务公开 - 青海省人民政府",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XZFh0QnFDT0tZc1U5cGZXblkyazlRSGFtZVR4VE5LTERtUHlpZGpGOHhxYzE1Yk1mSEgxZmFhNnFOc2hSQnlSdklvUVZia2tWZDY4N1I2dnJLb0dyeG9tbWtfZXhMYU9ZSHBYTFROTGdSUQ?oc=5"
     },
     {
-      "date": "2026-12-20",
-      "text": "新疆喀什疏附80万千瓦光伏发电项目竣工验收 - 中国电力建设集团",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSlFublpTenp4MXJmdzdLRWhpZU0tWk14bGdZek9lMXY0b1hUNG52X05KR2FLbmdvY3YycldlTGl0ejc2NnJOYjZjTl9DVHJLaldJTHZIOHVEdm5xR01tRllOc0docnpIWWxuNWhyM09Cckt0eFJEM201NHcxTC1QWGl3QjFONEZJTnlPMDEycw?oc=5"
+      "date": "2026-12-23",
+      "text": "云南又一超高海拔山地光伏项目并网发电- 云南新闻 - 云南日报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tekJKR05pUFBVWVhBbE0zc29lVDdJNUVOUUtFcHJpVTdZMndtWnlEWFhuTW1oakxCaUVpRE5qZmJaOXNYUktpZ2w0c204eTc2bzlDc1JkRTRIZTgzb1ZRQmxXQ3VOc3hxZ2NJ?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "text": "中山公用：拟收购百世能光伏100%股权并增资 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUa0h6eWkyZjBIRnBkNTdJNVRpN0plQjVYV3c3eUQ0amlWSGV1S2lkTVM1aTlxcFVGZ1c1cnhUS2pEYktOa01wWkEwbml3Sm1LWmZyV25wUWxFeUMzeXM0Mmp1RQ?oc=5"
+      "date": "2026-12-23",
+      "text": "紫昊5GW高效光伏组件制造项目建设工程规划许可证变更批前公示 - SOLARZOOM",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSTDlzTG9hNU1vTm5zZWFvVjllQ29ZUklXa2tuSHgxWjVlZF9fN05BRUhoaVdyakRNNUdRREt5cEZsc2ItWWZzZFh4ZWlpRElGODNydTFZYw?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "text": "在川央企破解高海拔光伏建设行业难题 - 自贡网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zU2V3U2dGNTlSLTJNdlF4VXk0Tjd4cUZiNE9hWG5jUlc4dXBfMVBya0gwUms0VWhLS3VXR0loZzVmQXFOblYtWW9uNV83MGhpWXc?oc=5"
+      "date": "2026-12-23",
+      "text": "亏损光伏企业，分红5亿 - OFweek",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82RFFDOFNwdE1WT3ZzOFRoQXFhSGx1TVloTy1iUmxfVUdJMThJSjNtQUtXS3hxZUlud0tkTktvLWNjTEVDOTk2OUJKLWR3TXluSzJOU2tDdlJmWVdYZXh1ZzJFQ0xDemJWamNJRjlxOA?oc=5"
     }
   ],
   "ai_analysis": "",
