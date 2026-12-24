@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-23",
-  "hs300": 3929.45,
-  "hs300_chg": -0.68,
-  "med_etf": 0.385,
-  "med_etf_chg": -0.52,
-  "inn_etf": 0.789,
-  "inn_etf_chg": -1.14,
-  "cxo_etf": 0.343,
-  "cxo_etf_chg": -1.17,
-  "tcm_etf": 0.902,
-  "tcm_etf_chg": -0.44,
-  "meddev_etf": 0.436,
-  "meddev_etf_chg": -1.15,
-  "vaccine_etf": 1.83,
-  "vaccine_etf_chg": -1.58,
-  "hsi_health": 22214.8,
+  "date": "2026-12-24",
+  "hs300": 3929.5,
+  "hs300_chg": 0.0,
+  "med_etf": 0.383,
+  "med_etf_chg": 0.26,
+  "inn_etf": 0.78,
+  "inn_etf_chg": 0.38,
+  "cxo_etf": 0.339,
+  "cxo_etf_chg": 1.18,
+  "tcm_etf": 0.898,
+  "tcm_etf_chg": -0.33,
+  "meddev_etf": 0.431,
+  "meddev_etf_chg": 0.46,
+  "vaccine_etf": 1.801,
+  "vaccine_etf_chg": -0.06,
+  "hsi_health": 22593.49,
   "hsi_health_chg": 0.0,
-  "hs_inn_etf": 1.258,
-  "hs_inn_etf_chg": -0.72,
-  "tnx": 5.04,
-  "usdcny": 6.6946,
-  "excess": 0.16,
-  "north_money": 148708.32,
-  "north_date": "20261223",
+  "hs_inn_etf": 1.249,
+  "hs_inn_etf_chg": 0.72,
+  "tnx": 5.03,
+  "usdcny": 6.6683,
+  "excess": 0.26,
+  "north_money": 124912.7,
+  "north_date": "20261224",
   "news": [
     {
-      "date": "2026-12-23",
-      "text": "皓元医药试剂产品“现身”Anthropic论文股价涨停 AI带动CXO新需求？ - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iMnFwYUhnQXdsWF9VRDdaeHFKWl9qNm02b1hma0s1X3lZSXp4eFZpOVdWdlJSaG92emZXeXM3N19PYWswMXMtNw?oc=5"
+      "date": "2026-12-24",
+      "text": "CAR-T进医保后如何报销？国家医保局详解 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FS1psRGxtcDJxb2VVYlNRNEdLMzU1RE1xSjZISlNHTnFoOTdSUldRc0FNVFgxWWJkWkpTVDdzemRmV24xc1h4NEVrdmRuQkx4MHhfaGR4LU9ZWU9hVVhNMg?oc=5"
     },
     {
-      "date": "2026-12-23",
-      "text": "沪蒙携手推动生物医药协同创新，人才成果对接会在上海举办 - 中华人民共和国科学技术部",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFWXlWSlRyYk51R2toMEdrOU1xM1BFS21LMXJVNWhySk5PSVdDV1dKNTJmRWxnV0I0UmxCeklRSnRhODdsSjVQOGNTZWtHdzV2WUhJM1NFSGFOcjU4MVlBWE1hUllMNlI5eXJNbkxSZlBmNW8?oc=5"
+      "date": "2026-12-24",
+      "text": "国新办举行吹风会 介绍新版国家医保药品目录有关情况 - 中华人民共和国国务院新闻办公室",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4ya0U2VUV1MHB3VzA0LUYxa3dvZk5Zd3BHSG5mLVlfbDlieXVWZnhKOFBmTjNVN1BQNDBlVmpoNHRveGpjYkowNGtuaWtoaW1KQUlOSWVSWXZobjdrR3c?oc=5"
     },
     {
-      "date": "2026-12-22",
-      "text": "新闻1+1丨创新药首发价格，由哪些因素决定？ - 北京日报",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3lyMExjZXpyZFBFd25mbWxMdEt3aXdfa0dhVTN3Z3JHUUJUSWxkYW9pT1BZSC1sdGwxTmx6b3c2S3FHdjd2RWNLdGE3eW5BSDZNLXpXclN3XzZxcjFUckxfdlV5WTIwUE5IWlFpR3RRMzFWLTJPeEcwa3lreXBwSXVmNnZoaEM3Y180b3VZTnc4bjFWc24xNU84UWdVVFlRcTNXQlg1MEp4alEwWVE?oc=5"
+      "date": "2026-12-24",
+      "text": "2027医保政策纵深推进，创新药商业化环境或持续改善？ - 中国基金报",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFb3hGa3VhaG9CanNuWWhOT3RtY3BtRThVQXBiNU5TRGFHNVBzcHdnNTU0MFVxZjdZd0dxWUNCcTlDSWZYRXl0QjJtZy1PYkNOTm93cjFIcjh1WDVRbWlDdjFvalVWYWlJQ2ZDSml5dTBFc2tWbnFhc3Jn?oc=5"
     },
     {
-      "date": "2026-12-23",
-      "text": "国家医保局征集两类集采药品信息，企业需填报最高挂网价 - 新京报",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNSVI4RUV2R1pPYURKOWdBM0FqeWIyQUFDZHhCVDkzQ21qYjE2SGM4S2FxVjZkYTRXNVM5VVJLMFRqVDB2TlBleG5aMlh4WWRlQU1CamR6WnpYZXpfVlIwSjd3?oc=5"
+      "date": "2026-12-24",
+      "text": "江苏省医保局局长答澎湃：抓紧医疗服务价格和支付政策落地，让更多患者尽快用上创新药品 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NYVRUWXQyQkZfMGFWQVU1NzhtOHJrOWV0RU04blZfQzVKVUxCbkN1N0tBbEVGT1ZlVDJFV3BKbjhRSW8yYWlXcGZDc2N6Nld0VVRYVzJ6RHNybWRnUVN2ZQ?oc=5"
     },
     {
-      "date": "2026-12-23",
-      "text": "中国日报社与国家中医药管理局签署国际传播战略合作框架协议 - 中国日报网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGZkNvRVItdnlpY3hKMWY1WTBqV19IU3o4ak9jeGp1dHNzcWR2LXV1OXlXZGZ0NW5vZUR2ZGdnX1BVMXFYVzMzOHJmblNpLVJlNHBMV2FJSjBfWlpuTGhoU3VtSTlGa0FuQVpCZ1o0UVJsbEJwTnhnSjFpRmM?oc=5"
+      "date": "2026-12-24",
+      "text": "国家医保局：部分地区将增加医院使用创新药、高价药的额度 - 中国青年网",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uQzhaZUhzcDZNODN4ajd1cVJoOGlRRG45U1gxY3BMQ28zRnByRlZWVnQ0VUtmNW1GcmdFNGZyYVB6YWZ3aXpPYWJ1dW1fdkVOdWpnQ0FQRXFxLTRiRVIydnEyd2VoYm8?oc=5"
     },
     {
-      "date": "2026-12-23",
-      "text": "绿叶制药创新药LY03015治疗迟发性运动障碍的美国Ⅲ期临床开发获FDA积极反馈 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxSTZRNGl5LXd2RlVOZ3hub25KY204ZFlpTDBQVVZOM1YxWEhHMXZORTJvNWhrYXYxRGRkR2taZ0dnSHRYZUJfNjBiZHNJYnRvdjdoNlF6R2hUd3VfYWoxdUFwRjFGZw?oc=5"
+      "date": "2026-12-24",
+      "text": "“天价药”“全球新”同进医保 创新治疗加速可及 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lbmxLdFdfZjZhRGY1T1FDYWN2c0tCM19nVDBPREtDVUI5U0RvSl8xbVF6SUpvbml2T1o4U3hrVkJ1Z1J0TTBldlFOM2JPb1ZLMms4Z0VfT0lEUHRTOFEwcldlWEpNaDl4OUdnb0FEalM?oc=5"
     },
     {
-      "date": "2026-12-23",
-      "text": "百诚医药助力合作伙伴富马酸贝达喹啉片获批，为耐多药肺结核治疗增添新选择！ - 同花顺财经",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56WV9UQUV4eG43QXg4MFZ3bXk2U29iSDdFV3Y2ZE55bUFHajJad1RDWDRIUUJuN2tPcWh3V3NRZHdLd0JJc0FsNVJwd1dOdzlmNDJwZXlOSV9DMnpSU215bzVR?oc=5"
+      "date": "2026-12-24",
+      "text": "药品进医保了，去哪儿买？怎么比价？国家医保局一一解答 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wLVByY2pXWFFsV0pSbkp3SUlNRnY3T25aOWFoYnFRY1RZZmVQWXNlM2E3bjZsZk5PMXRIMndkd1htaWF4bjNhOGlaYWRCUXE2SnpKVEotRF9abFZrMjExQ1RtRmdzUUFySkE2WFNsamp0UQ?oc=5"
     },
     {
-      "date": "2026-12-23",
-      "text": "和铂医药附属公司诺纳生物与阿斯利康达成授权合作，全人源仅重链抗体技术赋能下一代TCE开发 - 摩熵医药",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ON1hPUmhGMktnRWRxLUltUm1yYXF5aUptWmwxVmJvZy1hamhzbllHT1J2Uzl4MndGajZ4Yk1Pb09zT3llU3BZcjQ4THhvT1hOY1lyb2xJMA?oc=5"
+      "date": "2026-12-24",
+      "text": "创新药首发定价机制重大调整 行业有望迎内需修复+出海加速共振 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1SSHBmaWhkZ1BtSnNCdktHU2xJYUhWYW02QzluX250RmRDaWoyX0c3b05xblJidnZ6TmlUWVQ0TTF3ZXdBNVZrdA?oc=5"
     }
   ],
   "ai_analysis": "",

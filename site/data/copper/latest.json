@@ -1,73 +1,61 @@
 {
-  "date": "2026-12-23",
-  "copper": 5.4455,
-  "copper_chg": -0.6476920270023667,
-  "ma20": 5.5186,
-  "ma50": 5.9473199999999995,
-  "dxy": 106.39299774169922,
-  "vix": 16.350000381469727,
-  "tnx": 5.039999961853027,
-  "wti": 81.47,
-  "cu_oil_ratio": 147.35802393519086,
-  "shfe_cu": 90850.0,
-  "shfe_cu_date": "2026-12-23",
-  "shfe_lme_ratio": 1.051,
+  "date": "2026-12-24",
+  "copper": 5.51200008392334,
+  "copper_chg": 1.866573890066947,
+  "ma20": 5.445250010490417,
+  "ma50": 5.879980010986328,
+  "dxy": 106.09600067138672,
+  "vix": 15.010000228881836,
+  "tnx": 5.0279998779296875,
+  "wti": 80.80999755859375,
+  "cu_oil_ratio": 150.37577022828137,
+  "shfe_cu": 91870.0,
+  "shfe_cu_date": "2026-12-24",
+  "shfe_lme_ratio": 1.05,
   "lme_stock": null,
   "lme_stock_date": null,
-  "shfe_stock": 9248,
-  "shfe_stock_chg": -426,
-  "shfe_stock_date": "2026-12-23",
-  "lymy": 12.55,
+  "shfe_stock": 8519,
+  "shfe_stock_chg": -729,
+  "shfe_stock_date": "2026-12-24",
+  "lymy": 12.47,
   "lymy_chg": 0.0,
-  "tl": 4.4,
+  "tl": 4.37,
   "tl_chg": 0.0,
-  "jxt": 29.11,
+  "jxt": 28.76,
   "jxt_chg": 0.0,
-  "cper": 32.38,
-  "cper_chg": -0.81,
-  "copx": 60.5,
-  "copx_chg": -0.62,
+  "cper": 32.77,
+  "cper_chg": 0.46,
+  "copx": 61.37,
+  "copx_chg": 0.29,
   "signals": [
     {
-      "name": "铜价低于MA20",
-      "dir": "bear",
-      "text": "$5.45 < MA20 $5.52"
+      "name": "铜价站上MA20",
+      "dir": "bull",
+      "text": "$5.51 > MA20 $5.45"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 106.39 > 103，压制铜价"
+      "text": "DXY 106.10 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 16.4"
+      "text": "VIX 15.0"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 147.4，工业景气预期强"
+      "text": "铜油比 150.4，工业景气预期强"
     },
     {
       "name": "实际利率高企",
       "dir": "bear",
-      "text": "10Y 5.04%，压制金属估值"
+      "text": "10Y 5.03%，压制金属估值"
     }
   ],
-  "score": -2,
+  "score": 0,
   "news": [
-    {
-      "date": "2026-12-20",
-      "text": "Tariff Expectations Trigger Copper Hoarding: 200,000 Tons Flooded Into US in July, Prices Stay Elevated",
-      "src": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QSUk1WDBZcjg0Y0tTSF9iczhxOGJJdUJLTHRIMmc5djI4dkk1cUZTWEFYX1FMTnc4WHlxMjB5eGN6SnR3ZkVIQ3UxRzI4TXhqZ0ZaNVljSFlzdF9pQ2w1Yk16SHVQRl9jaXJNQ1cxOGhhWXNETlE?oc=5"
-    },
-    {
-      "date": "2026-12-16",
-      "text": "Top 20 Stories of 2026: #8",
-      "src": "the Electrical Distributor magazine",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82QXB4b3B0UDBMUTR0ZEpobmtMYzVKNWZJQ3dIMUtZcUZaSWZyOUlQS0U3NVVQbHRpU3cwM0RmNDluYnZ5ZjNfb0JCSjF4WjhHd1pNVjJXYw?oc=5"
-    },
     {
       "date": "2026-12-18",
       "text": "Citi’s December Copper Outlook: Short-Term Caution Does Not Impede Upside to 2027, with Electrification Remaining a Structural Support",
@@ -75,25 +63,37 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYi03clNTM0xpV3dzemdYdEQ2dUNWQ2h5cktnNGxjdEl1SmM5QXBZTlV1ckNINkxNU3YwX2M1R3BhcEtiS1pGVXFOVmxwLUh3MlRzaDRGVWRFWGx5d25SNzJ6a3E5Y2VleG5yVnlrVEFKdUhSaGhhSWthOEhTcWtVeEhnbnd5TUVXTHFiUHRlTjAzT2RtS2k1OFFGRjZaOEpfNFo0?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "text": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
-      "src": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2VQX2FyeDVld1JTZHhZS0ZuWTVVcURPLW9Ddl9CX1oxTFNJa19ja3VMZnlOOFY1OXI3aWVCNThQb0I3OGlwSGp0TjE5ZEpOQ0dHVXRFQThkSDV0cDZDNC1GYzVXZVlpcnJwRHVWMXlzcmdUcmJGWXZjaUloNnhSYmNBckFXRmlnSmtTSW1qOG5wLW1JZGd1ZWIyYW9FSVk0WTM1azNfSWxQRGtNeWl6eExHaw?oc=5"
+      "date": "2026-12-22",
+      "text": "US tariff measures shift to four trade laws as Section 232 remains central to aluminium duties",
+      "src": "AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRFlEaW0tcFh2WGxvUk1HQkRnZHN1N0wzc3daYURDQU1nUnpEaTlFR3ZHclZJLXQxQlZDamctczlIN2tpeHJTMHlSY1lkR04waVVnZzYtUy1nTUlwd29STl84cW9JZGw4WGNabk8wSF9iRE5UZGQxVEtsNWotbnA5Z0U4VHpjRmxfdDRRbm5FQ2pjSFhUR2lNVktTZ0FDUjZiaDRWV3FQQ2JpWndBbkk0UGc4MGRGMkx0RDNlMjM2dmw4cWMxZlhlWUo2WQ?oc=5"
     },
     {
-      "date": "2026-12-18",
-      "text": "Copper price slump – TACO the key reason?",
-      "src": "Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnN3WW53VHk4NGRjeWVJRHZpeWZKeHdLVVo2c1Zvd1pGQjdFN2ExVFJKakVFUlpZWmNBWWJUWnAtbFhpbTY3bE1TVHlGNDZIQmozaDAzckxxZm90bHp2dEZ5aDBFdEd4aUgtQmhTTFRHUE43YnZJVElqQmdZTko4Vzg0aG1RSms0UndJQnFmYmtfaFNtUkk0VlBQMDc5QVJnRnpNdnBKSGZmSEUySTBnSG5RNE40QQ?oc=5"
+      "date": "2026-12-24",
+      "text": "Fed Rate Hikes and a Strong Dollar Converge, Keeping Pressure on Shanghai Copper Valuations",
+      "src": "Sunsirs",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QOEJpTHF6S2llUUc3eUFyZlNSQ2NOMFAtVmxSNVA5aWhFOWhCb0VGdGJRb1JFQkpuTUp2b3NLRE5rQkdiSUhCU1FoeGQ2NFBDWktqY1JDa3BCSy1jRGc?oc=5"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Fed Rate Hike Plus Stronger Dollar Pushes SHFE Copper to Second Bottom Near 86,500 Yuan, While Spot Premium Surges to 3,500 Yuan",
+      "src": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45d2I1eXEzR1hPV2hQalNxUjRyMk9TbGtpUHlmemVmT2tfQVZmRjNSRzJRVWZUMGNQcXlzVFQ2QjZjQ0c3eUk2aXNTXzVXaDVzTEI2bE40anIySDNGSWxWU3FvZURvYV9mMkV1aGFaYUN1WS0tZVE?oc=5"
     },
     {
       "date": "2026-12-22",
       "text": "Congo lifts temporary export restrictions for some copper firms",
       "src": "Mining.com",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTTVQUUVHdUd6cjdCdnlzQ2ZDWjd4cG9wNThnWDB5SzllQmhJN1BENHhyVkRHanRsWHZndS1RTjEza2tCM3dBUW83YXo2QnZ4bEtGUzkzeFdUb3RhQXRUZDNIQU82eUNIZjlzaEEtdU9KSlBEaWQyYS1yMU1aU3AwVjFLWmxXeGMxbm0zeFpKSk03azJPT2c?oc=5"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Why electrification remains copper’s biggest demand driver",
+      "src": "Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOekxfczRNWkRTRlFoek8yd242WmhsRnVVSTF6THQxOWVHNThPaWFBNkJRazB6OWNjWDRqcGVuX0tsNENxdGN1cDRya2wxNTRfRTZtTFBWVUtCZkUzbUdmZlMtdDJsbGJod0xBNjAwOG1FWXp5MFlUdTMwWkJ6YVdySGI3dFZxNXc?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-23"
+  "ai_date": "2026-12-24"
 }
