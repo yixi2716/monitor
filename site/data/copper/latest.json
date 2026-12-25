@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-24",
-  "copper": 5.51200008392334,
-  "copper_chg": 1.866573890066947,
-  "ma20": 5.445250010490417,
-  "ma50": 5.879980010986328,
-  "dxy": 106.09600067138672,
-  "vix": 15.010000228881836,
+  "date": "2026-12-25",
+  "copper": 5.5125,
+  "copper_chg": 0.0,
+  "ma20": 5.5207250000000005,
+  "ma50": 5.90659,
+  "dxy": 106.05999755859375,
+  "vix": 14.819999694824219,
   "tnx": 5.0279998779296875,
-  "wti": 80.80999755859375,
-  "cu_oil_ratio": 150.37577022828137,
-  "shfe_cu": 91870.0,
-  "shfe_cu_date": "2026-12-24",
-  "shfe_lme_ratio": 1.05,
+  "wti": 80.93000030517578,
+  "cu_oil_ratio": 150.16641176538795,
+  "shfe_cu": 92830.0,
+  "shfe_cu_date": "2026-12-25",
+  "shfe_lme_ratio": 1.061,
   "lme_stock": null,
   "lme_stock_date": null,
   "shfe_stock": 8519,
-  "shfe_stock_chg": -729,
-  "shfe_stock_date": "2026-12-24",
-  "lymy": 12.47,
+  "shfe_stock_chg": 0,
+  "shfe_stock_date": "2026-12-25",
+  "lymy": 12.52,
   "lymy_chg": 0.0,
-  "tl": 4.37,
+  "tl": 4.36,
   "tl_chg": 0.0,
-  "jxt": 28.76,
+  "jxt": 28.9,
   "jxt_chg": 0.0,
-  "cper": 32.77,
-  "cper_chg": 0.46,
-  "copx": 61.37,
-  "copx_chg": 0.29,
+  "cper": 32.75,
+  "cper_chg": 0.0,
+  "copx": 61.24,
+  "copx_chg": 0.0,
   "signals": [
     {
-      "name": "铜价站上MA20",
-      "dir": "bull",
-      "text": "$5.51 > MA20 $5.45"
+      "name": "铜价低于MA20",
+      "dir": "bear",
+      "text": "$5.51 < MA20 $5.52"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 106.10 > 103，压制铜价"
+      "text": "DXY 106.06 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 15.0"
+      "text": "VIX 14.8"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 150.4，工业景气预期强"
+      "text": "铜油比 150.2，工业景气预期强"
     },
     {
       "name": "实际利率高企",
@@ -54,14 +54,8 @@
       "text": "10Y 5.03%，压制金属估值"
     }
   ],
-  "score": 0,
+  "score": -2,
   "news": [
-    {
-      "date": "2026-12-18",
-      "text": "Citi’s December Copper Outlook: Short-Term Caution Does Not Impede Upside to 2027, with Electrification Remaining a Structural Support",
-      "src": "富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYi03clNTM0xpV3dzemdYdEQ2dUNWQ2h5cktnNGxjdEl1SmM5QXBZTlV1ckNINkxNU3YwX2M1R3BhcEtiS1pGVXFOVmxwLUh3MlRzaDRGVWRFWGx5d25SNzJ6a3E5Y2VleG5yVnlrVEFKdUhSaGhhSWthOEhTcWtVeEhnbnd5TUVXTHFiUHRlTjAzT2RtS2k1OFFGRjZaOEpfNFo0?oc=5"
-    },
     {
       "date": "2026-12-22",
       "text": "US tariff measures shift to four trade laws as Section 232 remains central to aluminium duties",
@@ -91,9 +85,15 @@
       "text": "Why electrification remains copper’s biggest demand driver",
       "src": "Mining.com.au",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOekxfczRNWkRTRlFoek8yd242WmhsRnVVSTF6THQxOWVHNThPaWFBNkJRazB6OWNjWDRqcGVuX0tsNENxdGN1cDRya2wxNTRfRTZtTFBWVUtCZkUzbUdmZlMtdDJsbGJod0xBNjAwOG1FWXp5MFlUdTMwWkJ6YVdySGI3dFZxNXc?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Copper price slump – TACO the key reason?",
+      "src": "Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnN3WW53VHk4NGRjeWVJRHZpeWZKeHdLVVo2c1Zvd1pGQjdFN2ExVFJKakVFUlpZWmNBWWJUWnAtbFhpbTY3bE1TVHlGNDZIQmozaDAzckxxZm90bHp2dEZ5aDBFdEd4aUgtQmhTTFRHUE43YnZJVElqQmdZTko4Vzg0aG1RSms0UndJQnFmYmtfaFNtUkk0VlBQMDc5QVJnRnpNdnBKSGZmSEUySTBnSG5RNE40QQ?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-24"
+  "ai_date": "2026-12-25"
 }

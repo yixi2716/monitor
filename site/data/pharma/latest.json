@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-24",
-  "hs300": 3929.5,
-  "hs300_chg": 0.0,
-  "med_etf": 0.383,
-  "med_etf_chg": 0.26,
-  "inn_etf": 0.78,
-  "inn_etf_chg": 0.38,
-  "cxo_etf": 0.339,
-  "cxo_etf_chg": 1.18,
-  "tcm_etf": 0.898,
-  "tcm_etf_chg": -0.33,
-  "meddev_etf": 0.431,
-  "meddev_etf_chg": 0.46,
-  "vaccine_etf": 1.801,
-  "vaccine_etf_chg": -0.06,
-  "hsi_health": 22593.49,
+  "date": "2026-12-25",
+  "hs300": 3902.84,
+  "hs300_chg": -0.68,
+  "med_etf": 0.384,
+  "med_etf_chg": -0.78,
+  "inn_etf": 0.783,
+  "inn_etf_chg": -1.28,
+  "cxo_etf": 0.343,
+  "cxo_etf_chg": -1.75,
+  "tcm_etf": 0.895,
+  "tcm_etf_chg": 0.78,
+  "meddev_etf": 0.433,
+  "meddev_etf_chg": -1.62,
+  "vaccine_etf": 1.8,
+  "vaccine_etf_chg": -0.83,
+  "hsi_health": 22697.41,
   "hsi_health_chg": 0.0,
-  "hs_inn_etf": 1.249,
-  "hs_inn_etf_chg": 0.72,
+  "hs_inn_etf": 1.258,
+  "hs_inn_etf_chg": -0.08,
   "tnx": 5.03,
-  "usdcny": 6.6683,
-  "excess": 0.26,
+  "usdcny": 6.6702,
+  "excess": -0.1,
   "north_money": 124912.7,
   "north_date": "20261224",
   "news": [
     {
-      "date": "2026-12-24",
-      "text": "CAR-T进医保后如何报销？国家医保局详解 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FS1psRGxtcDJxb2VVYlNRNEdLMzU1RE1xSjZISlNHTnFoOTdSUldRc0FNVFgxWWJkWkpTVDdzemRmV24xc1h4NEVrdmRuQkx4MHhfaGR4LU9ZWU9hVVhNMg?oc=5"
+      "date": "2026-12-25",
+      "text": "全球首个！顺义企业创新药获批上市 - 国际科技创新中心",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTEd4Y2NkR19keWZqNWdnZWZUWndwYlJIUXhnYUloQzFUU1ZwUG9TZWcxZUVwYXBnY2tGakd3YkhtVElRMkgzdHZhLXRfZ2VLUUxwTXowTEdKaHJNWXlnbnBYVWJvTC1PQ2dCcnRwMlZrQThxSXh5VHRCOEVPd19pdmlWZjh3UnR3Q0E?oc=5"
     },
     {
-      "date": "2026-12-24",
-      "text": "国新办举行吹风会 介绍新版国家医保药品目录有关情况 - 中华人民共和国国务院新闻办公室",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4ya0U2VUV1MHB3VzA0LUYxa3dvZk5Zd3BHSG5mLVlfbDlieXVWZnhKOFBmTjNVN1BQNDBlVmpoNHRveGpjYkowNGtuaWtoaW1KQUlOSWVSWXZobjdrR3c?oc=5"
+      "date": "2026-12-25",
+      "text": "专家解读丨我国首部中医药传统知识保护行政法规将施行 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WLU56ejhZTzJTU3kyTlZfRzdYUDVlbmFVbE83SkJzMTI4MlNHVGtLV0E5SFlQdUQ0alNkQUtyRGF0VU11VlVmeTFSYlUwMWlSLWNPaGtydmthUnFGb0FpLWJUV1ZLMzAzWGlXSV9TQl9aZFdIeC1V?oc=5"
     },
     {
-      "date": "2026-12-24",
-      "text": "2027医保政策纵深推进，创新药商业化环境或持续改善？ - 中国基金报",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFb3hGa3VhaG9CanNuWWhOT3RtY3BtRThVQXBiNU5TRGFHNVBzcHdnNTU0MFVxZjdZd0dxWUNCcTlDSWZYRXl0QjJtZy1PYkNOTm93cjFIcjh1WDVRbWlDdjFvalVWYWlJQ2ZDSml5dTBFc2tWbnFhc3Jn?oc=5"
+      "date": "2026-12-25",
+      "text": "湖北召开新闻发布会解读《湖北省中医药发展“十五五”规划》 - 湖北省人民政府",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LQ2Jramc3bEZUUGVycFNaRVFkbWN2RVRWc1VjSEI1U090eUJJNkF5cW1XX3otdjB1UTZDc2YwcV9ia1Ffcy13NElXbVBlR21Vdzc0TXNMcHVibHVFZkw1M3Z5X0tLM0I0WU1EY3BCMEQ3SWQ0?oc=5"
     },
     {
-      "date": "2026-12-24",
-      "text": "江苏省医保局局长答澎湃：抓紧医疗服务价格和支付政策落地，让更多患者尽快用上创新药品 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NYVRUWXQyQkZfMGFWQVU1NzhtOHJrOWV0RU04blZfQzVKVUxCbkN1N0tBbEVGT1ZlVDJFV3BKbjhRSW8yYWlXcGZDc2N6Nld0VVRYVzJ6RHNybWRnUVN2ZQ?oc=5"
+      "date": "2026-12-25",
+      "text": "创新药指数近一个月涨1.77% 机构普遍关注业绩兑现对板块表现影响 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZW5FTG9PbjZmXzFzQk5tY19EcEtFejlRT2pBQUNZNVFqNHhuSkxfXzBqXzU1UkEtWjNGVzlsZ2x2bm1uU25DQkc4SkxJczN1VzYzWGtWUExOUVJGcXN6V0RCV0ZVbW9TOHpRLXkwRkpvSG9YaUEtT0hfeGJqWDJuZ1J1a1lfalllQUIwZw?oc=5"
     },
     {
-      "date": "2026-12-24",
-      "text": "国家医保局：部分地区将增加医院使用创新药、高价药的额度 - 中国青年网",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uQzhaZUhzcDZNODN4ajd1cVJoOGlRRG45U1gxY3BMQ28zRnByRlZWVnQ0VUtmNW1GcmdFNGZyYVB6YWZ3aXpPYWJ1dW1fdkVOdWpnQ0FQRXFxLTRiRVIydnEyd2VoYm8?oc=5"
+      "date": "2026-12-25",
+      "text": "两批商保创新药目录公布之后，保险公司要接的活是什么？ - 上观",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00bVhXc3JwTUFaRVBJTnNNY01UQmxNLWQtaWhYaU56Wm9UbTdLM1VfNGQ0OXBPNTQ4LTJyMWtCaS1CZ0ZkbzFIWGNZMll1Z1J6Rlk4VVZENHhWdw?oc=5"
     },
     {
-      "date": "2026-12-24",
-      "text": "“天价药”“全球新”同进医保 创新治疗加速可及 - 中国科技网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lbmxLdFdfZjZhRGY1T1FDYWN2c0tCM19nVDBPREtDVUI5U0RvSl8xbVF6SUpvbml2T1o4U3hrVkJ1Z1J0TTBldlFOM2JPb1ZLMms4Z0VfT0lEUHRTOFEwcldlWEpNaDl4OUdnb0FEalM?oc=5"
+      "date": "2026-12-25",
+      "text": "医保目录“上新” 这些药纳入报销范围 - 求是",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KUlIzbE1BM3VuclBtRERYN0tPc2xuQWhYUng0b2xiVndBU3E3T0FmSjhrUng5MWRYN1pjX0VYbnNndGR5V21jeFhfTWdOUmZENU15Uy02WF9XdF95d094R3Jhd2FkMGx4cDQwLTB5S2oxbnFfWGlUY2NWTWQ?oc=5"
     },
     {
-      "date": "2026-12-24",
-      "text": "药品进医保了，去哪儿买？怎么比价？国家医保局一一解答 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wLVByY2pXWFFsV0pSbkp3SUlNRnY3T25aOWFoYnFRY1RZZmVQWXNlM2E3bjZsZk5PMXRIMndkd1htaWF4bjNhOGlaYWRCUXE2SnpKVEotRF9abFZrMjExQ1RtRmdzUUFySkE2WFNsamp0UQ?oc=5"
+      "date": "2026-12-25",
+      "text": "“百元控慢病”背后：集采如何兼顾民生、临床与产业 - 经济观察网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpRUhzQ0NRWk1FampvZHNxUVpSOVJJX19FOWNHOG9GUmpCVnVPdDlfYThxaVdOLUo2SUpkMkNPYkhpM1pGT1ZvQkZsOTZWU0tCTm00M0lkNW8?oc=5"
     },
     {
-      "date": "2026-12-24",
-      "text": "创新药首发定价机制重大调整 行业有望迎内需修复+出海加速共振 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1SSHBmaWhkZ1BtSnNCdktHU2xJYUhWYW02QzluX250RmRDaWoyX0c3b05xblJidnZ6TmlUWVQ0TTF3ZXdBNVZrdA?oc=5"
+      "date": "2026-12-25",
+      "text": "CIC灼识侯绪超：产业换轨，生物医药走向价值兑现 - 中国医药创新促进会",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hOFMwUGtGdXpCRHRkMDdZRE8wSjJWQnVFZjhxeGtEak83Y1gydk9MMnZrYVY2U2xCWFlBNDIyblV2UjlQXzkwLXpsalA2eEx2UXNEaWJvUl92LV9KZDdVSjZCYU9sbGVORlcxb0kyaVlsZWNSM1BRN3Nn?oc=5"
     }
   ],
   "ai_analysis": "",

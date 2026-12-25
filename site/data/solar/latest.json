@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-24",
-  "hs300": 3929.5,
-  "hs300_chg": 0.0,
-  "solar_etf": 0.626,
-  "solar_etf_chg": -0.16,
-  "newenergy_etf": 1.8,
-  "newenergy_etf_chg": -0.06,
-  "storage_etf": 1.282,
-  "storage_etf_chg": 1.26,
+  "date": "2026-12-25",
+  "hs300": 3902.84,
+  "hs300_chg": -0.68,
+  "solar_etf": 0.613,
+  "solar_etf_chg": -2.08,
+  "newenergy_etf": 1.785,
+  "newenergy_etf_chg": -0.83,
+  "storage_etf": 1.255,
+  "storage_etf_chg": -2.11,
   "tnx": 5.03,
-  "usdcny": 6.6683,
-  "excess": -0.16,
-  "dd_from_high": 0.4708,
-  "pb_ratio": 0.1333,
-  "turnover_ratio": 0.913,
+  "usdcny": 6.6702,
+  "excess": -1.4,
+  "dd_from_high": 0.4818,
+  "pb_ratio": 0.1667,
+  "turnover_ratio": 0.659,
   "stocks": {
     "tongwei": {
       "close": null,
@@ -46,44 +46,44 @@
   },
   "news": [
     {
-      "date": "2026-12-24",
-      "text": "光伏+新材料 | 晶瑞腾无锡晶澳卫蓝4.7MW分布式光伏项目成功并网 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TbTFlVlRIVExsSllTbktmZ1NpNGhhQ1BaYUZhOVpQbTUxZTA3NnJyWGhRN3BlaTB0ZjVEV2xRZDVfWkhSY1l4RWFnQjBXZkI4VG4yY0RUeEJFdWla?oc=5"
+      "date": "2026-12-25",
+      "text": "2026年12月23日光伏N型硅片现货价格行情 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBucGtwT2lDLUYxVEZzYU5xeGUtS0IzUV9seVNpbmkyRE5CVmo2SkY2dmhGX0dsWU5XRG40eE12NWYxWmxCQksxa2hhOXoyNTJBcG5CY1hxcjJVa0Zl?oc=5"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "土耳其单体规模最大工业自备光伏电站开工 - 中国能源新闻网",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvQ3R2LUZ3WHdaNzFza01ycW5vZmRtaTlobEhoVXUwSUx4UkotS2xCUzRpemVjNzNod2gtcWhhOHcxMmNFR0VacnpsTy14cGpfVld4YkZFNEN2b3FvNlNfN19ael9rRDI2Si1lX2t3?oc=5"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "TCL光伏科技光储产线落地广州南沙，两条逆变器产线率先投产 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTWFVMkJJdnNDWDlaYTZhY091ek5CQ0FXT3UwTU93R2RHaE90b0JkY05sOTFzSTNSVjdzMFRnbEFnWkc3M0FlbG1YMTZja1VsR1FnaGdJck44VzgxMWxzS3Z5SXUwaUJmb01vWEFERlFkMTg5c21SQjkyYnhMYWN5WmpQaTAzbzZxdVFRdg?oc=5"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "天山电子：拟与关联方签订光伏发电节能服务合同 按分时电价90%结算 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJMk5iQ3RzTWxNZ09Vamd5MFFNNXFTMklzQmEwRndRVHpVLUlCQUJudngxWGFINGNMVnF2YXJBM0NvYWZrejNLd3F5QUhIRkl2RmhERjR4azRvamkxYzFZUUJ2MA?oc=5"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "储能会重走光伏的老路吗？全产业链利润承压，未来五年谁能突围？ - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9obUVQUGZleU1sbzBENVNzSGRRSTFsV3ROWHVDYURHQVFleGtwbWI3YjhwSFV0TmhNMEZQNWVPQ2dPaVFZN2pHOE01NzFZVS1wOUpLaXByYVV3VXFnN3VwZQ?oc=5"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "浙江舟山：市场化竞价护航光伏产业高质量稳健发展 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FUkxaWjZ6bEUwOUVPbTQ5aDlHc05QS1VvQkt1QmJOUkhJNHE2Tl9GNjR2ZXZTeEo2QnpDS1lvZEtYdzBpek9lNlcyOEhnVWtpVVhJMmlzaE85SS00MExFVTZFYldNUzVMTnowdnl2aHY4ek1POEZN?oc=5"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "650W+之后，光伏组件开始卷“防遮挡”了 - 集邦新能源网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UdElpMnVjU2h5MURKTmpiUGlrMnp0NXN0djl1Y09IMTdrMVlXVXFiX2VlamFFTXlRb1RTMFZua2xUbjRpcHZqaUl0UFpjV1piNnB6YnpnQ2Rlckg1U1EyUmJn?oc=5"
     },
     {
       "date": "2026-12-24",
-      "text": "“光伏组件第一股”退市倒计时，23亿元重整投资尚未落定 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJSRjBpMDM4bVVyRFlWMVZ0djlGMVNHem5nbTN2WEFmanF3THNLNmp3MkFSRlVSVDJFVkRnVDZBbUFmY3dYaUc0aGlsS1dBMVlrR19fdmEtNE1xZkxDY2FzelZGbTRKMHE2eTE1YWZvc25uTk42aHFLQkRoVnFGRUd0cXZBWXEtY01RMg?oc=5"
-    },
-    {
-      "date": "2026-12-24",
-      "text": "光伏产业链的各环节分别有何特点？ - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOMFN6Rnl2Z3lZREdPd0ZSWnJLRFNuRDg2QmdjM21NVWpvYzlFQmF0WWMtQTVzeDZITzI4Y1pHOTFFZzB4N3VETw?oc=5"
-    },
-    {
-      "date": "2026-12-24",
-      "text": "TCL中环：到2031年前后国内12英寸硅片需求占比有望提升至40%左右 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sQjRNelBiaEd0X0J3ZFM1TGNrRllrai1KaUNPWWhYeWZKSWtabXhIbEZheGJWNGc0b3ZOcU5FV1lQS01rVUItSTBvRkZhMnR4V21ibHdUMHFjaWxyTHJtVg?oc=5"
-    },
-    {
-      "date": "2026-12-24",
-      "text": "陕西下发599MW光伏指标，大唐、华能、中广核、华电包揽 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYm1iQTU0UEY0VXZPay1ucllsTW5XM3duMTZSc0ZXRVc5NERqd1Q4dkxtYURtT3p3bGNncnZaMWRnU1NVR2lJTklhTlJPS094WF9fNmV4Wk94UHlZWW1ZWngzTThQLXJleUlSX0RSUWd0SFFqM0wyY3c2SGhlc0Z4c1dGSTNVbVRp?oc=5"
-    },
-    {
-      "date": "2026-12-24",
-      "text": "国家能源局：11月光伏新增装机18.31GW - 上海有色金属网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4ajRMVDJ2ZG9tU1Q3OHlsSGN2UG9TTUdCWFdHWU5XT1hPQjV6Si01Rkp5Y3BMbE81YUFWYm03VVlRZ3UwWVhRQ2liM0lYSHVDelNqa2poLUhMd21NMzBKVklidmI4MC1IdGhLYm5UV29CUQ?oc=5"
-    },
-    {
-      "date": "2026-12-24",
-      "text": "我校人工智能工业研究院王玉皞教授与经济管理学院田西教授团队在The Innovation发表研究成果 - 南昌大学",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tLWlzN0ZFaGViNVVBXzhXZy05dklFYkZvbjE4N2pRX3NZdU43Sk9oa29FZ0dZZkVPamh4aWlHVFFtVHF2MHVOSklUUmd4MjZrNzdfN01qN251YWdlODZvbEtweUdGMVU3d2haU3h1aVYwV00?oc=5"
-    },
-    {
-      "date": "2026-12-24",
-      "text": "再添殊荣！通威股份光伏商务部全球供应链中心 荣获DSMC\"数智工匠杯\"双项大奖 - 同花顺",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84c1dhYjh4UldPTnAxWTJNbE1rRGtESUg0NXp2RzdYOXJnc3NvTUo0OTdvRWtnN21NVkJScWVWR3pCNDB5RjdWRFZza21zZFZQLUUwUDBvX3BGMndPLXJjQlZn?oc=5"
+      "text": "着力破解需求不足 - 中国经济网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pMFNDS3o4aFI1bzZjWExuOXZOWXZnWVJGaE5tTjdITGx2dmJkMmZsYmJBeTQ5dm45VThEOTEwRndwS0xoR1g3elFvZ0pRYVp2bDVNRk0wMU9SUHgxZzNEaHNubEs4VV9QaVlBNA?oc=5"
     }
   ],
   "ai_analysis": "",
