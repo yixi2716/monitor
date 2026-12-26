@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "monthly_upfront": [
   {
    "month": "2026-09",
@@ -22,9 +22,9 @@
    },
    {
     "month": "2026-11",
-    "count": 20,
+    "count": 18,
     "manual": false,
-    "auto_clues": 20
+    "auto_clues": 18
    },
    {
     "month": "2026-12",

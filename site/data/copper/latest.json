@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "copper": 5.5125,
   "copper_chg": 0.0,
   "ma20": 5.5207250000000005,
   "ma50": 5.90659,
-  "dxy": 106.05999755859375,
+  "dxy": 105.96,
   "vix": 14.819999694824219,
   "tnx": 5.0279998779296875,
-  "wti": 80.93000030517578,
-  "cu_oil_ratio": 150.16641176538795,
+  "wti": 80.63,
+  "cu_oil_ratio": 150.72513642564803,
   "shfe_cu": 92830.0,
   "shfe_cu_date": "2026-12-25",
   "shfe_lme_ratio": 1.061,
@@ -17,12 +17,12 @@
   "shfe_stock": 8519,
   "shfe_stock_chg": 0,
   "shfe_stock_date": "2026-12-25",
-  "lymy": 12.52,
-  "lymy_chg": 0.0,
-  "tl": 4.36,
-  "tl_chg": 0.0,
-  "jxt": 28.9,
-  "jxt_chg": 0.0,
+  "lymy": 12.3,
+  "lymy_chg": -1.76,
+  "tl": 4.31,
+  "tl_chg": -1.15,
+  "jxt": 28.54,
+  "jxt_chg": -1.25,
   "cper": 32.75,
   "cper_chg": 0.0,
   "copx": 61.24,
@@ -36,7 +36,7 @@
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 106.06 > 103，压制铜价"
+      "text": "DXY 105.96 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
@@ -46,7 +46,7 @@
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 150.2，工业景气预期强"
+      "text": "铜油比 150.7，工业景气预期强"
     },
     {
       "name": "实际利率高企",
@@ -64,21 +64,15 @@
     },
     {
       "date": "2026-12-24",
-      "text": "Fed Rate Hikes and a Strong Dollar Converge, Keeping Pressure on Shanghai Copper Valuations",
-      "src": "Sunsirs",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QOEJpTHF6S2llUUc3eUFyZlNSQ2NOMFAtVmxSNVA5aWhFOWhCb0VGdGJRb1JFQkpuTUp2b3NLRE5rQkdiSUhCU1FoeGQ2NFBDWktqY1JDa3BCSy1jRGc?oc=5"
-    },
-    {
-      "date": "2026-12-24",
       "text": "Fed Rate Hike Plus Stronger Dollar Pushes SHFE Copper to Second Bottom Near 86,500 Yuan, While Spot Premium Surges to 3,500 Yuan",
       "src": "BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45d2I1eXEzR1hPV2hQalNxUjRyMk9TbGtpUHlmemVmT2tfQVZmRjNSRzJRVWZUMGNQcXlzVFQ2QjZjQ0c3eUk2aXNTXzVXaDVzTEI2bE40anIySDNGSWxWU3FvZURvYV9mMkV1aGFaYUN1WS0tZVE?oc=5"
     },
     {
-      "date": "2026-12-22",
-      "text": "Congo lifts temporary export restrictions for some copper firms",
+      "date": "2026-12-21",
+      "text": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
       "src": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTTVQUUVHdUd6cjdCdnlzQ2ZDWjd4cG9wNThnWDB5SzllQmhJN1BENHhyVkRHanRsWHZndS1RTjEza2tCM3dBUW83YXo2QnZ4bEtGUzkzeFdUb3RhQXRUZDNIQU82eUNIZjlzaEEtdU9KSlBEaWQyYS1yMU1aU3AwVjFLWmxXeGMxbm0zeFpKSk03azJPT2c?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2VQX2FyeDVld1JTZHhZS0ZuWTVVcURPLW9Ddl9CX1oxTFNJa19ja3VMZnlOOFY1OXI3aWVCNThQb0I3OGlwSGp0TjE5ZEpOQ0dHVXRFQThkSDV0cDZDNC1GYzVXZVlpcnJwRHVWMXlzcmdUcmJGWXZjaUloNnhSYmNBckFXRmlnSmtTSW1qOG5wLW1JZGd1ZWIyYW9FSVk0WTM1azNfSWxQRGtNeWl6eExHaw?oc=5"
     },
     {
       "date": "2026-12-24",
@@ -87,13 +81,13 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOekxfczRNWkRTRlFoek8yd242WmhsRnVVSTF6THQxOWVHNThPaWFBNkJRazB6OWNjWDRqcGVuX0tsNENxdGN1cDRya2wxNTRfRTZtTFBWVUtCZkUzbUdmZlMtdDJsbGJod0xBNjAwOG1FWXp5MFlUdTMwWkJ6YVdySGI3dFZxNXc?oc=5"
     },
     {
-      "date": "2026-12-18",
-      "text": "Copper price slump – TACO the key reason?",
-      "src": "Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnN3WW53VHk4NGRjeWVJRHZpeWZKeHdLVVo2c1Zvd1pGQjdFN2ExVFJKakVFUlpZWmNBWWJUWnAtbFhpbTY3bE1TVHlGNDZIQmozaDAzckxxZm90bHp2dEZ5aDBFdEd4aUgtQmhTTFRHUE43YnZJVElqQmdZTko4Vzg0aG1RSms0UndJQnFmYmtfaFNtUkk0VlBQMDc5QVJnRnpNdnBKSGZmSEUySTBnSG5RNE40QQ?oc=5"
+      "date": "2026-12-22",
+      "text": "Anglo American CEO arrives in Chile to face spill crisis",
+      "src": "Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOU9HWm8zb29FTE5lVXFhR0E4Rkx4N01GaWVTREZzMWJtMVpMNFphdGZISmVuRFp1SjQ5NTZBYlhGalc0cFNqc2x6YTF5SXVTay0tRl95ajNfTkxhLVJkWU9iSTdFOGdqWFdsSzhmeWUtNHlXMVI3Ykc2UUdhSzY2WXFIaWVKOUZTRWVJ?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-25"
+  "ai_date": "2026-12-26"
 }

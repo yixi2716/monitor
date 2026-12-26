@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "hs300": 3902.84,
   "hs300_chg": -0.68,
-  "med_etf": 0.384,
+  "med_etf": 0.381,
   "med_etf_chg": -0.78,
-  "inn_etf": 0.783,
+  "inn_etf": 0.773,
   "inn_etf_chg": -1.28,
-  "cxo_etf": 0.343,
+  "cxo_etf": 0.337,
   "cxo_etf_chg": -1.75,
-  "tcm_etf": 0.895,
+  "tcm_etf": 0.902,
   "tcm_etf_chg": 0.78,
-  "meddev_etf": 0.433,
+  "meddev_etf": 0.426,
   "meddev_etf_chg": -1.62,
-  "vaccine_etf": 1.8,
+  "vaccine_etf": 1.785,
   "vaccine_etf_chg": -0.83,
   "hsi_health": 22697.41,
   "hsi_health_chg": 0.0,
-  "hs_inn_etf": 1.258,
+  "hs_inn_etf": 1.257,
   "hs_inn_etf_chg": -0.08,
   "tnx": 5.03,
-  "usdcny": 6.6702,
-  "excess": -0.1,
+  "usdcny": 6.6803,
+  "excess": 0.0,
   "north_money": 124912.7,
   "north_date": "20261224",
   "news": [
     {
-      "date": "2026-12-25",
-      "text": "全球首个！顺义企业创新药获批上市 - 国际科技创新中心",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTEd4Y2NkR19keWZqNWdnZWZUWndwYlJIUXhnYUloQzFUU1ZwUG9TZWcxZUVwYXBnY2tGakd3YkhtVElRMkgzdHZhLXRfZ2VLUUxwTXowTEdKaHJNWXlnbnBYVWJvTC1PQ2dCcnRwMlZrQThxSXh5VHRCOEVPd19pdmlWZjh3UnR3Q0E?oc=5"
+      "date": "2026-12-26",
+      "text": "亚盛医药(06855)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBQa3EwSjVtRkIwTW1Xa09uamV3cDA2X0NKSGZQbjh6d2t5V3pDWnJCOGpxT2U0RzdPaFpmTl9JMEd4dkRF?oc=5"
     },
     {
-      "date": "2026-12-25",
-      "text": "专家解读丨我国首部中医药传统知识保护行政法规将施行 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WLU56ejhZTzJTU3kyTlZfRzdYUDVlbmFVbE83SkJzMTI4MlNHVGtLV0E5SFlQdUQ0alNkQUtyRGF0VU11VlVmeTFSYlUwMWlSLWNPaGtydmthUnFGb0FpLWJUV1ZLMzAzWGlXSV9TQl9aZFdIeC1V?oc=5"
+      "date": "2026-12-26",
+      "text": "四川省第一中医医院首届中医药文化夜市暨全民大健康体验活动在蓉启幕 - 经济参考报",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTE9oNjVFQkwtTVVGMl9VbTJoUW10UjZuMlRabS1KU01BVEZjUF9zMjMtSEk4TzVVcE1sMlVEQlJyT1ZCQW85SllNR0h5WEs2ZldrcGxIYW5aTm5menpjT01QdzJHX1U0bGhza2tEVHVHVG9TUmNmemI0aHd1YWwydQ?oc=5"
     },
     {
-      "date": "2026-12-25",
-      "text": "湖北召开新闻发布会解读《湖北省中医药发展“十五五”规划》 - 湖北省人民政府",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LQ2Jramc3bEZUUGVycFNaRVFkbWN2RVRWc1VjSEI1U090eUJJNkF5cW1XX3otdjB1UTZDc2YwcV9ia1Ffcy13NElXbVBlR21Vdzc0TXNMcHVibHVFZkw1M3Z5X0tLM0I0WU1EY3BCMEQ3SWQ0?oc=5"
+      "date": "2026-12-26",
+      "text": "藏医药文化论坛在青海举行 数智赋能古籍文献活化利用 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rR1dFWFdwT3JBTG9aWmRQZ2txV2lBTU1ncVBHMXlfbVRCTFpSZk55S2E5V1prR2E1WjVCcXB5dTdXbzVpUndSbHVWM2YtNHIxNXh2N2p1VjBNYy16SXVMOXpWeWxSX0Js?oc=5"
     },
     {
-      "date": "2026-12-25",
-      "text": "创新药指数近一个月涨1.77% 机构普遍关注业绩兑现对板块表现影响 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZW5FTG9PbjZmXzFzQk5tY19EcEtFejlRT2pBQUNZNVFqNHhuSkxfXzBqXzU1UkEtWjNGVzlsZ2x2bm1uU25DQkc4SkxJczN1VzYzWGtWUExOUVJGcXN6V0RCV0ZVbW9TOHpRLXkwRkpvSG9YaUEtT0hfeGJqWDJuZ1J1a1lfalllQUIwZw?oc=5"
+      "date": "2026-12-26",
+      "text": "探访日记：一场音乐盛典，凭什么推广中医药文化 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvTktSdTRfeUF0ODY4dVQxaDZWMjBqN0NjRXJfVEFaZE8yVnFseHRZdHQtS0o1OFNtbGJSUTBZOHhqb2tJTk9tOU1UczdfRWJ2bDhWM1B0R01CTTZ6TXlGXzloSk9lNVZhdjJrOTQyMkpIU0ZFQVl6QUVR?oc=5"
     },
     {
-      "date": "2026-12-25",
-      "text": "两批商保创新药目录公布之后，保险公司要接的活是什么？ - 上观",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00bVhXc3JwTUFaRVBJTnNNY01UQmxNLWQtaWhYaU56Wm9UbTdLM1VfNGQ0OXBPNTQ4LTJyMWtCaS1CZ0ZkbzFIWGNZMll1Z1J6Rlk4VVZENHhWdw?oc=5"
+      "date": "2026-12-26",
+      "text": "皓元医药回应Anthropic使用旗下MCE试剂：正常采购业务 不蹭AI概念 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JX3BSQlduTjhtUHpUT283WW9nMVdhaVBvZnc4VmxqNkVNU3I0cVZIUWRhX29xbXpXczBzbzBoTWhGajQ0c0sxdmttbXBwZDJvSUdoVVVEQzV0d28tYmlkOA?oc=5"
     },
     {
-      "date": "2026-12-25",
-      "text": "医保目录“上新” 这些药纳入报销范围 - 求是",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KUlIzbE1BM3VuclBtRERYN0tPc2xuQWhYUng0b2xiVndBU3E3T0FmSjhrUng5MWRYN1pjX0VYbnNndGR5V21jeFhfTWdOUmZENU15Uy02WF9XdF95d094R3Jhd2FkMGx4cDQwLTB5S2oxbnFfWGlUY2NWTWQ?oc=5"
+      "date": "2026-12-26",
+      "text": "我国建立新药首发价格形成机制 让创新药更快惠及百姓 - 央视网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzaS1mczlwbFBNRTRQam9oNGN2eWtSb2ZtaVJMNFM5RnVWVUkxSTd5TTUtZHB3dUJyOUVoUGRqNEJPZU1abk9JTkFsMnFSSHdCSmQ2QlBhWjlLaTIzQjFhdV9zS3JDWEM2ZW41cmpqRTZVNTZGUjlTMw?oc=5"
     },
     {
-      "date": "2026-12-25",
-      "text": "“百元控慢病”背后：集采如何兼顾民生、临床与产业 - 经济观察网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpRUhzQ0NRWk1FampvZHNxUVpSOVJJX19FOWNHOG9GUmpCVnVPdDlfYThxaVdOLUo2SUpkMkNPYkhpM1pGT1ZvQkZsOTZWU0tCTm00M0lkNW8?oc=5"
+      "date": "2026-12-26",
+      "text": "“下班后逛中医药集市，顺便把个脉” 四川中医药文化集市正式启动 - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02cnJpZ1BTSHptM1l3bHJFSVRua3V4OXJxMlMwUGdKQTY2bmZDYURRVmRVMVFYZDRJQ283RDNhMTNWTjlZMjNsQWlTSFRrQVY5X2ZZNGhvWllVNXQxTDJoS0NwWlFjNXhJUTR6NEl3?oc=5"
     },
     {
-      "date": "2026-12-25",
-      "text": "CIC灼识侯绪超：产业换轨，生物医药走向价值兑现 - 中国医药创新促进会",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hOFMwUGtGdXpCRHRkMDdZRE8wSjJWQnVFZjhxeGtEak83Y1gydk9MMnZrYVY2U2xCWFlBNDIyblV2UjlQXzkwLXpsalA2eEx2UXNEaWJvUl92LV9KZDdVSjZCYU9sbGVORlcxb0kyaVlsZWNSM1BRN3Nn?oc=5"
+      "date": "2026-12-26",
+      "text": "跨国生物医药巨头为何加注无锡？ - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ybC1EbkdrMC1LNnZMamY4VmtrcDhSRl9VUDV1VmhORFlKQlNoeXY4SXVlcXlFM2tQWHRBLXRhZGRPTE4ta2FVaEFyQmh6ZGZiX0ZoNFBVMnNUalBycWc5Qw?oc=5"
     }
   ],
   "ai_analysis": "",
