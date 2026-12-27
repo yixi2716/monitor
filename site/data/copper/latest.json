@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-26",
-  "copper": 5.5125,
+  "date": "2026-12-27",
+  "copper": 5.512499809265137,
   "copper_chg": 0.0,
-  "ma20": 5.5207250000000005,
-  "ma50": 5.90659,
-  "dxy": 105.96,
+  "ma20": 5.445049977302551,
+  "ma50": 5.859619998931885,
+  "dxy": 106.05999755859375,
   "vix": 14.819999694824219,
   "tnx": 5.0279998779296875,
-  "wti": 80.63,
-  "cu_oil_ratio": 150.72513642564803,
+  "wti": 80.62999725341797,
+  "cu_oil_ratio": 150.72513634479793,
   "shfe_cu": 92830.0,
   "shfe_cu_date": "2026-12-25",
   "shfe_lme_ratio": 1.061,
@@ -29,14 +29,14 @@
   "copx_chg": 0.0,
   "signals": [
     {
-      "name": "铜价低于MA20",
-      "dir": "bear",
-      "text": "$5.51 < MA20 $5.52"
+      "name": "铜价站上MA20",
+      "dir": "bull",
+      "text": "$5.51 > MA20 $5.45"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 105.96 > 103，压制铜价"
+      "text": "DXY 106.06 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
@@ -54,8 +54,14 @@
       "text": "10Y 5.03%，压制金属估值"
     }
   ],
-  "score": -2,
+  "score": 0,
   "news": [
+    {
+      "date": "2026-12-24",
+      "text": "Fed Rate Hikes and a Strong Dollar Converge, Keeping Pressure on Shanghai Copper Valuations",
+      "src": "Sunsirs",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QOEJpTHF6S2llUUc3eUFyZlNSQ2NOMFAtVmxSNVA5aWhFOWhCb0VGdGJRb1JFQkpuTUp2b3NLRE5rQkdiSUhCU1FoeGQ2NFBDWktqY1JDa3BCSy1jRGc?oc=5"
+    },
     {
       "date": "2026-12-22",
       "text": "US tariff measures shift to four trade laws as Section 232 remains central to aluminium duties",
@@ -79,15 +85,9 @@
       "text": "Why electrification remains copper’s biggest demand driver",
       "src": "Mining.com.au",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOekxfczRNWkRTRlFoek8yd242WmhsRnVVSTF6THQxOWVHNThPaWFBNkJRazB6OWNjWDRqcGVuX0tsNENxdGN1cDRya2wxNTRfRTZtTFBWVUtCZkUzbUdmZlMtdDJsbGJod0xBNjAwOG1FWXp5MFlUdTMwWkJ6YVdySGI3dFZxNXc?oc=5"
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Anglo American CEO arrives in Chile to face spill crisis",
-      "src": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOU9HWm8zb29FTE5lVXFhR0E4Rkx4N01GaWVTREZzMWJtMVpMNFphdGZISmVuRFp1SjQ5NTZBYlhGalc0cFNqc2x6YTF5SXVTay0tRl95ajNfTkxhLVJkWU9iSTdFOGdqWFdsSzhmeWUtNHlXMVI3Ykc2UUdhSzY2WXFIaWVKOUZTRWVJ?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-26"
+  "ai_date": "2026-12-27"
 }

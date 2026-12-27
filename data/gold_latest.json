@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "fetched_at": "2026-12-26 23:57",
+  "date": "2026-12-27",
+  "fetched_at": "2026-12-28 00:43",
   "gold": 3651.5,
   "gold_chg": 0.0,
   "ma20": 3706.37,
@@ -20,8 +20,8 @@
   "vol20": 23.4,
   "gold_silver_ratio": 85.3,
   "usdcny": 6.6803,
-  "shfe_au": 781.72,
-  "shfe_au_date": "2026-12-25",
+  "shfe_au": null,
+  "shfe_au_date": null,
   "cftc_gold_net": null,
   "cftc_gold_date": null,
   "mode": "M",
@@ -135,7 +135,7 @@
       "tip": 104.12
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "gold": 3651.5,
       "gold_chg": 0.0,
       "dxy": 105.96,
@@ -148,7 +148,7 @@
     "last_change": "2026-09-16 加息 25bp",
     "next_label": "10/27–28 议息会议",
     "next_date": "2026-10-28",
-    "days_to_next": -59,
+    "days_to_next": -60,
     "upcoming": [
       {
         "date": "2026-10-28",
@@ -187,28 +187,28 @@
         "src": "AFP.com"
       },
       {
+        "date": "2026-12-25",
+        "text": "Trump suggests US, Iran could work together to remove 'nuclear dust' - ABC News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQejlhSnBXQUU0cmRGbThqcnBWbXMzRXJsdm1uVnByZVRKTWRYcUZKSjhsQ0pmVVNUT0tfa2JRY09iXy11bHM4RzNmWTU0b0UzVlQyeU5zbDl1QV9lX1dKQ0o0LWZ6OGVWQVpJa2pTa3o5WG9weXFBTDRFdGlFbnhJQ2dHNzlUMjhNSnlrZGZKc3BGQWxrc01LWWlVQdIBoAFBVV95cUxQZkg1S212N0FSRmJoMnNZUnNpMWtaU3hDQVJGeTh0WHc0d2lzNjUtWHU2cHp3ZWZmcUZ3bHFKem5nbWxueEZYRjNEWGUxZVh3UkFCMU8yNm5pVThkVTFiRlhpRDlnYmhjbTlLT252QTY2TEFydXFqcVphRUtKOTRwV3pITnpDUGF5MUctRDBLMWRhNG1LWXd1YWZyOTMtZWo1?oc=5",
+        "src": "Breaking News, Latest News and Videos"
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Iran will continue nuclear activities 'stronger than before' despite U.S.-Israeli strikes",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMmNQZE9sQkp2RFJSbERxNVhBbmMxOEZRbnVnYTVhZy0zemZPV29kRUtZT3U4WFFiTnZDSEdUNENSdGE2SkVxeVVFb1VaMWVZNGM3SzdDY1g5S21yYnMyeC1DLVJtbXVieDYtd3NZeUdZNmhZWXhCVmNpN0tQZWtzVjZFSFhRSDVNa0x1UVJpMTFCVXNfcEZWMHpvSXYtakR5Sm1HQ3NILWdlVlBRZFpPT2pMVQ?oc=5",
+        "src": "The Detroit News"
+      },
+      {
         "date": "2026-12-22",
         "text": "US-Iran 2027: Another round of war or a Trump deal?",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUnpOd3Rsc1o2U09UeV8zd1JnU0tySU5PcERETUZtNFFOMWZDLUhLMENEalNLWWhaSDY3TXZVZHN2em9sbnJWeFotNktsc0t3QVRGYzExeDdFRGdBa2pXczFzRjNTNmduaXRyNGNuajR3T05WWE4wUDBHY0tBQUcyLWNyaw?oc=5",
         "src": "Middle East Eye"
       },
       {
-        "date": "2026-12-23",
-        "text": "Russia, China, and the Iran War",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbF9nUkRSTlNmdTVKaXBJYjR6dFNBb2JGRFF6SVczMU5ReDQ4NWVxcDI3eWx1OERzSUxTS09LdnBNOU1ZZ2otUndNYUQtd2ZHcThWYVNQbTR5ay1scXZiOHp4OGpJeURKcXlLUmdaZ3J4X1BRVUE4Z2gxNU9rUDVnQTk4Qzl4VThMSlBmNHlYVFpMSXNCcDlxTDQ0Yw?oc=5",
-        "src": "Atlantic Council"
-      },
-      {
-        "date": "2026-12-22",
-        "text": "2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nTzlhOGZTS180cWNtVG91c2VWRVJFYlk0cW5Ba1RHUEFOSEtldU15QktQT0EzRVY1ZVdZZ0VTRHVWTVhyN1IzeU1wbmlDMUhrQ3Roc1YxcmdMUQ?oc=5",
-        "src": "Britannica"
-      },
-      {
-        "date": "2026-12-21",
-        "text": "Hundreds Of Billions Later: The Costs And Goals Of The Iran War",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNG80d2hfYnVwZi03bEhFMXJqSS1XSGF1T05OR19CWVk4SGlhRGoxOUxrSXlUTVZvQTMzT0ZFSlRDN1NMUmo4X3gwRnQ2VXdZcGwtTFdxN09WVFFTRDNWYmJXQWNrNXBvNzJPNmZCbE1zNzJkRFV0TVlUcXFrOXZlanBMaXpQSHhUUUdfUzRtZ1NOSVdZbHZPMDdDVzhmRUhSLUpGMVQzbWNCaEJpTnVQQWdzb0g?oc=5",
-        "src": "Forbes"
+        "date": "2026-12-27",
+        "text": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXBVNGFheU5CWHE5ZHdVSWo5SFAxT2docUlRaE5kME5jdlBxX1lRVEVKZm82a3FpTF9TUU9YNUFQemJXei1RMzA3MDh5Tk1zbFZNXzNVMVJWejNVZ1Vtb0wta1VuRnFGcXA1Q2ZUUWdJZzM4MHdMNGtlYTY3WkctVVIyNmNTZmNkSnFnS3FKZFMyWEdtWlphX2ptb0VnUHNaeWtzc9IBqgFBVV95cUxQYlc5dkJnMGRjaUtQbkJZTDhJUm5oZjZmZTJrLXFaYkJEVnpnUXBEQWtoZXR4SW9UckhXWm1BdndaQmdGWm9CT0F3Rmphekl1Z1ZtY3V5M1FjOTU1Yy1vMk9pb2p5WTFMZnN2ZzBtcXY1bnp5MnFIODdqcmV3cTlQY2RGSWt1RHJFZlVQc1cxZHE5b0xCVnRUeVJ3dlpCejAyWFFXWWp0QVBKdw?oc=5",
+        "src": "CNBC"
       }
     ],
     "gold_impact": "双重作用：局势升级→避险买盘利多黄金；但同时油价飙升→通胀预期→美联储更难降息→利空黄金。当前谈判窗口期，油价波动会直接传导到金价。",
@@ -218,5 +218,5 @@
   },
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-26"
+  "ai_date": "2026-12-27"
 }
