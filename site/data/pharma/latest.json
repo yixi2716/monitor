@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-27",
-  "hs300": 3902.84,
-  "hs300_chg": -0.68,
+  "date": "2026-12-28",
+  "hs300": 3899.96,
+  "hs300_chg": -0.07,
   "med_etf": 0.381,
-  "med_etf_chg": -0.78,
-  "inn_etf": 0.773,
-  "inn_etf_chg": -1.28,
+  "med_etf_chg": -0.26,
+  "inn_etf": 0.764,
+  "inn_etf_chg": -1.11,
   "cxo_etf": 0.337,
-  "cxo_etf_chg": -1.75,
+  "cxo_etf_chg": -1.19,
   "tcm_etf": 0.902,
-  "tcm_etf_chg": 0.78,
+  "tcm_etf_chg": -0.33,
   "meddev_etf": 0.426,
-  "meddev_etf_chg": -1.62,
-  "vaccine_etf": 1.785,
-  "vaccine_etf_chg": -0.83,
+  "meddev_etf_chg": -0.47,
+  "vaccine_etf": 1.793,
+  "vaccine_etf_chg": 0.47,
   "hsi_health": 22697.41,
   "hsi_health_chg": 0.0,
   "hs_inn_etf": 1.257,
-  "hs_inn_etf_chg": -0.08,
-  "tnx": 5.03,
-  "usdcny": 6.6803,
-  "excess": 0.0,
-  "north_money": 124912.7,
-  "north_date": "20261224",
+  "hs_inn_etf_chg": -3.18,
+  "tnx": 5.04,
+  "usdcny": 6.6815,
+  "excess": -0.19,
+  "north_money": 143175.62,
+  "north_date": "20261228",
   "news": [
     {
-      "date": "2026-12-27",
-      "text": "火线评论｜[回眸与展望] 高歌猛进创新药 制度短板需补齐 - 财新",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwQm9wUmZ1Q2hNR3lBc2ljLTVtYXdRaTRSWFc4djFGWjU3bHlYeEhDa0wxanZlUTN6N0hHTkcyM0hybmQ2YUlRZ1JLMmxleFZsc3REWXg5c0djQ3owWmo1Nkdn?oc=5"
+      "date": "2026-12-28",
+      "text": "创新药商保转医保支付探路 - 中国医药创新促进会",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90NVBhYW1KdGpuOUxXVkk3aGcwSURYODNySDJLUEJIaXUtWUxDNG1TTEZFMFBfR25wb1U3QnFDNDZIa3QtS1lob0ZNbk12S0pLN1h3NWYxWFU5cDV0YmpVNDdPNF8xM01TTFJRcUtJSVBtWGVfMUoxYTJB?oc=5"
     },
     {
-      "date": "2026-12-27",
-      "text": "我国建立新药首发价格形成机制 让创新药更快惠及百姓 - 中国青年网",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJTnU4bWlxWWp5RVdBaFBzdi1Wb2pTOVNUNU15OERPSjhpWk50aWxVdzRaWDNZRVNyTHN5dmFkcXJyeEhfT2V0cDhVOHNWOU1XOTFUUDR4NkNhOUlDN2VwR1p6Y18?oc=5"
+      "date": "2026-12-28",
+      "text": "深化中乌医药产业交流合作，乌兹别克斯坦医药代表团到访大兴生物医药产业基地 - 北京市投资促进服务中心",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY1RIanhJMnFlYjNHeDc1T2lRUFRoTS03YXVjWkxHTDdROGtVcE5DMTFXTnZ0X2RHa05JbGluWHhUZC1fNTBEMUphV0VRWUl1X3JlR3pFMDM2ai01Z041RXVLVXl5Z05CcFYzbkZsZjRuN0d0NzE1OG5PS1JBMi1YMw?oc=5"
     },
     {
-      "date": "2026-12-27",
-      "text": "全球首款双抗ADC拿下医保 创新药的“支付账”怎么算？ - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43XzA4dWpxOGxVcG1kSTN6a21wZF9SQkNqbDRzdG5XQVhNNHhMRFNwMHN6R1llZWxBT3ZMR3YtUGxacmI4Qlo1bEdjWkM1NWsyNC12RDJ5X29uZWF1d2Q5bXU3RzhlQQ?oc=5"
+      "date": "2026-12-28",
+      "text": "《中华医药发展史》研讨会在京举行 - 经济参考报",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbkRNX0ZleXdVTzI5eEFYV21uLUgzVXRKNU05TGtiSHNOM0lVa3I3T3hVazRkeW1NRmVKeGxZR3Y4dFBoTHF5TXFCczlySkdzNkpfcEpTVk9oMVFuM0RhdUQwLUdyRlA4ME1fcE9FZXpFd0NwVE91ZU1DbDN0b3hKcA?oc=5"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
+      "text": "《中华医药发展史》研讨会在京举行 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLYm1BQlo0NV9DQVBmY1BrREVCaEp0bWk3TkpWOXl5NFlrczZRWWhIalMwU2F2ekl1NnRYcW5POGpqeUJiUmJKMkVYWGtYWGotWklleTVseTQ5VURFcmJSMkhlSC1mc05PX0Z2TkRIbDRVMVpYeVlVeEltaVJ2ZzQ?oc=5"
+    },
+    {
+      "date": "2026-12-28",
+      "text": "2026年医保药品目录新增品种“医药保学面对面”（第九站山东济南-走进山东大学）活动在济南举行 - 中国网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wNE1OZWdvbTFFWUJmc19VOGJGclhoRENUWWswQUNHWi1ZV0ZWRDVQUjlHMEdsc216Vk9KTy1JYVg3TVNmOVlya3NwMnA5d1k5S0E4dlN5N3RkUHRJM0VKc3J0NFFjN1Y1?oc=5"
+    },
+    {
+      "date": "2026-12-28",
+      "text": "英特集团：预计2027年度向华润医药商业采购药品和医疗器械不超过50000万元 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LOGF3dlJXRzlWeEpNQXhvZm9LOW1CWTVwWGRySndYRTZFMkpJVGRWNTNkNlZzeXVPVFN1aXFoVWl1aUo2Nm5UR195OWZGYmRNcW1qMDFTdHo3dnZTVFZTYnJMdEZLZw?oc=5"
+    },
+    {
+      "date": "2026-12-28",
       "text": "恒瑞医药(01276)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9kb09MTUJDYVlZUXhNU2FOVEdCWlNTU2Q2WjJKOVFfLVJIcl9vckxpZDdtLUl6Rm5aUng0UHdSR0JsdWsw?oc=5"
     },
     {
-      "date": "2026-12-26",
-      "text": "2026中国医药分化时刻：一半过冬，一半收成|年终特稿 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fa01zYWRQMng0YmFMa25NaDJjV25jNGN6Y083NWtUNkZ0eGdPa0kwMlUyZzJEMy1Fcm81UzFyWVBBblhPWERtdA?oc=5"
-    },
-    {
-      "date": "2026-12-26",
-      "text": "四川3家民营药企上市创新药获政府补助 - 四川日报",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nZXg2R1Q2elZmTlJZVks3ZXRQTy1ld20tX3dvMUV6ajE0aHREMjIyV25EdThELWI4WVZoaGZrYlRIaUxpOEZyV0NBZi01dzBCalRmY1g4OVN4cEVpZ25lQm0wbVB3ZTJqNHc?oc=5"
-    },
-    {
-      "date": "2026-12-27",
-      "text": "陕西中医药大学举办首届陕西化妆品产业高质量发展大会暨现代中药产业学院揭牌仪式 - 中国教育在线",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53eVp3S0VUaElRbHZST0gyemhtWGk5X1J4NkotZldqRDZZdGNYa1lSMzdDNUdBLTdMV1JQRVFCNW9vd291RjdTcFJqamxwMEMwMzdaRUJEMWU4SVBNZWJBWDJNU2dzTnpWWUhz?oc=5"
-    },
-    {
-      "date": "2026-12-27",
-      "text": "百洋医药集团与华为云联合发布医疗垂直大模型创新平台 - 中国科技网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DU3JSTmkzbmJvOGVrV2dZZU43N3ZZZXh5bHc5SDhFdk9hY2NJaWhJMnlMSE5xOV9sd2V3eVdmLVUwUTFUMFJVRnpoNW92aFBkY2RNSVNUaHpCaTNZZ2dyUXRHcTc3ZUY3d2ZTRWloeEc?oc=5"
+      "date": "2026-12-28",
+      "text": "国家药监局：确保脑机接口领域高质量发展，防止“一哄而上” - 大河财立方",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzbExJNTdLdmRUbXl1akloR2FldkdveEE3dXZjVXFNTmVLcmd3MzBwcXhVRWNZR0FEeW9JNlJ5WktTTFNES0ZCR2k5dDllbUpzWlE?oc=5"
     }
   ],
   "ai_analysis": "",

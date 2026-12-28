@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-25",
-  "hs300": 3902.84,
-  "hs300_chg": -0.68,
-  "solar_etf": 0.613,
-  "solar_etf_chg": -2.08,
-  "newenergy_etf": 1.785,
-  "newenergy_etf_chg": -0.83,
-  "storage_etf": 1.255,
-  "storage_etf_chg": -2.11,
-  "tnx": 5.03,
-  "usdcny": 6.6702,
-  "excess": -1.4,
-  "dd_from_high": 0.4818,
-  "pb_ratio": 0.1667,
-  "turnover_ratio": 0.659,
+  "date": "2026-12-28",
+  "hs300": 3899.96,
+  "hs300_chg": -0.07,
+  "solar_etf": 0.615,
+  "solar_etf_chg": 0.33,
+  "newenergy_etf": 1.793,
+  "newenergy_etf_chg": 0.45,
+  "storage_etf": 1.257,
+  "storage_etf_chg": 0.16,
+  "tnx": 5.04,
+  "usdcny": 6.6815,
+  "excess": 0.4,
+  "dd_from_high": 0.4801,
+  "pb_ratio": 0.1333,
+  "turnover_ratio": 0.665,
   "stocks": {
     "tongwei": {
       "close": null,
@@ -46,44 +46,44 @@
   },
   "news": [
     {
-      "date": "2026-12-27",
-      "text": "岱勒新材路演披露转型进展：金刚线非光伏板块收入占比近五成 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UcjFkN2lkMzZOWVYzUk5uOWl5RVh3S0l4LWkzaE54Y0VJV2ZFamlXcnJPUTF6bFFVaDRxd3JkTndUT3pLN3dISTdrU1F2UzRoNnBtbFVvbnF2cGg0WWlIOUpNSENJQQ?oc=5"
+      "date": "2026-12-28",
+      "text": "光伏行业：在周期寒冬里锚定2027新增长 - 国际金融报",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qd1NFemxfTkwwUDZQUVBYNmV4TjZwRXk3TXBjcWswNThSNm5PVmEwZHJWazRmeEYwOUsyaEtxOEtza3huZDk2UHlXck42aVg0Y3BmS1UyZ1lxdXFRQ2dfU1psOA?oc=5"
+    },
+    {
+      "date": "2026-12-28",
+      "text": "四川柯拉二期光伏项目正全面进行支架组件安装 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyU1hHYmEzR0JubXJKSlk5YnVPUDl4cDZhdElOZ3Jld2dVemxtZF9jbHJSd0tpV3plTDFUT01PRXo2V0pSUWtnNjYzVE9SdXJQVjVBczljamhjNnFMb0E?oc=5"
     },
     {
       "date": "2026-12-27",
-      "text": "2026光伏装机降速、主产业链续亏，产能调控成2027年主线 - 新浪新闻_手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42T2pCSy1EOUU5WU9pQW1nNmxjRXhiSHlMblp6NHVGX0RYNDZnWmJBUXdxdzhubm82ejktd1djbUVCNnk0aUJROXRmb2JOLVMyZFZ6Mk9KQjVaS3N0NDJiTHRNN1pKV09wMzB0NnMtT0w?oc=5"
+      "text": "工信部强调做好光伏产能调控 行业出清有望持续推进 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51ZG9Xa0Q5RE5Vam1URDlyRGc5cTZuR3NYNVllRzRXWFBTQ3gwcUcwbHcwUlR0d0JQbDB3bF92VldvRU5acGVFMA?oc=5"
     },
     {
-      "date": "2026-12-26",
-      "text": "光伏产业链的各环节分别有何特点？ - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOMFN6Rnl2Z3lZREdPd0ZSWnJLRFNuRDg2QmdjM21NVWpvYzlFQmF0WWMtQTVzeDZITzI4Y1pHOTFFZzB4N3VETw?oc=5"
+      "date": "2026-12-28",
+      "text": "金晶科技以TCO助力钙钛矿光伏量产应用 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kRXNReTRZcUQ0REphUFBLWUFQVWNZUnhRSHY5VnVKQkZVTjdjQVlLdi1JTzV4Q0lMbFRmcHVscUtIVzB4eGhXcnVUU2hHalZ3MG9KOUdNa0R4NXp4Nl90NXJJcmpEUQ?oc=5"
     },
     {
-      "date": "2026-12-27",
-      "text": "光储融合探路，宜宾如何抢跑？丨市州观察 - 四川新闻",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZV1ctejk1Qm5VUEduc1FJcktKRFVmc01DRlZXZnlGRkE5a2xhZ3YtVksxa2pnOEFhSGdBQkhLNWlHSVplU2FnUlFqWXhKYm8xbUtsLW0yWXkyVzBqSWg0VnJVYw?oc=5"
+      "date": "2026-12-28",
+      "text": "工信部部署2027年重点任务 明确做好光伏、锂电池等产能调控 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ITGdPekRiZHYzUVBHSktUWElqb01uM0J6dVVueE1TaEl4WUpqTlJveDVPb0VPT3lzVl9KWlVnV2tmSHd1aDYtb0VjbTgwcWJfZFluNg?oc=5"
     },
     {
-      "date": "2026-12-27",
-      "text": "岱勒新材：金刚线业务非光伏板块业务收入近年快速增长 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wTU1fOERNUXMyOGlzMXJpZ05RTjJBT3JMQ1NORHFwTllUSWRRYm9wMkFVU0xSeUF0RjN5OWlOWWRSRk5zS05WTGY3RmF2cjc5b2EwdFY0QmdCWHRqRzYwTjln?oc=5"
+      "date": "2026-12-28",
+      "text": "菲律宾光伏市场分析：政策支持持续加强，电网建设及项目落地仍是主要挑战【SMM 分析】 - 上海有色金属网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBib3VZVEhwLV9XVVVUMlNZSlVJYy0tZ3FpQ2xoVTg0TS0zYjFhd2haeW9nTk5NUEgxc0xJWFJ5YUtLSWFIZmdtRlNKaWxlbUxZLThJZzJHOURRUXpDRWp3WHB0T1RfSXN0dXVSMzE0RmNCdw?oc=5"
     },
     {
-      "date": "2026-12-27",
-      "text": "光伏装机降五成 工信部为何仍要调控产能 - 同花顺",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85T194TnVrUlQ1emZpX1E5TE10MWpwcV92eXBkVmd3WkZwZ2dzTnZfVVRBN2NWaXRveWtDcmN0OHJEQm1qR3ZwWE1ERlRsVXk2ZlJqRjF1R1RkUElHeXlhTQ?oc=5"
+      "date": "2026-12-28",
+      "text": "SEG Solar计划在得克萨斯州建设自动化异质结组件工厂 - pv magazine China",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNN05Hak9HX1U2a3BpRFZrT1dVdHMyVEdXaC1OcnQ5WDBER04wZEU3SldmSnFxOWQ3ZnF0eTdUaDRUN1Q2cHB1RDd0VWZLNGRUellTVFBQeENuOGpJQkhCdHNmelFTeUtsVmxQOGZLTHpKT2w3YmVZYW93c0NfOUgySFpXY0cwRFFMTEc5UjJaSTdQMmRSc21Jc3g5WTJjYk5sdGY3NXFOV1J0bzEycTAzRlFyVDA2RE5XSUVNUElxZ19TZjFYcjg3cFF6c3FUOHgtUjlPbG9ZQi1LQmw3MzlIOVhrSUM2VTVEQkt2bjFkNTJTcWI0ME5kampIRVZqd1QyWUQ2Z3UzMHdVUDZhM2k4WkJibkVfOWktSG9hdzl6VFpMUndERHBsM2NocEFMRU1qWmk5Vmlzd3dRei1WbjdjUGItaFFRdGI2VGpfV1Q5azF3OWx1MVE?oc=5"
     },
     {
-      "date": "2026-12-27",
-      "text": "武汉北湖街道获评中国生态文明奖先进集体，屋顶光伏让老旧小区一年节约电费4万元 - 武汉市人民政府",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qVk5MZ0E5NDU0S3MwV3BJZHEwcE04d1MwWlNQaHNtZDI3Nmk4X2V1UFZwWG0wYTNBaEFISGpwNE51MmthNUFRSEYwV09HVjQzbW1jQ0xuaUl2SnlUYmRya3M2NDExd2R4MFdBR3pURW0?oc=5"
-    },
-    {
-      "date": "2026-12-27",
-      "text": "岱勒新材(300700.SZ)：非光伏金刚线业务收入占比将会进一步得到提升 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yWHViM0M5WkZqbzZpX0owT0trQThoMWFTTzVDUjZLV0gteW1SbDJacDFJNGhxM2x0YUJDVWtidXFBQjR0aWFjZVl3aDRPLWYxS25wZ0FwaG1qR0RyeXJYZ1NuR2NCOUJ6ZHc?oc=5"
+      "date": "2026-12-28",
+      "text": "中国光伏设备助力古巴能源转型 北京被指借古巴监听美国 - 美国之音",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa1JOZ2Z6Y2tDN1ViYl9lRzZYM0ZIOE9NTVFIMHJ4X1lYYXBodWFmSjJkc2o4RkwxakpRMXJzVlVIX3A4aGJ0MmdsY3RFUTBZSmxkUWtqbV9DYV91dU55WE9KNkVCTXdpS1FwZlQwajY2dU9URUducTVjM21DcjFqSUdmXzhjUWt6LTVkOdIBjwFBVV95cUxQUnh2cndTYk92UXk1ODVwZE9wTUh2RHBFOVFjOHBSMjZHSjBERTVMXzlhd2VlZHJ3MEJ1TWl1YXpxb1ZiMHltd1VwbEoxeFJ5aHhBc3JuX1JQaWcxUkVyR0dPUjB1UFZxejJUNXFOdWt1c2ZVeFhnZy00TWJMM0U2dnVlYzN5NGdBaVlfRzdrTQ?oc=5"
     }
   ],
   "ai_analysis": "",
