@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-29",
-  "hs300": 3912.01,
-  "hs300_chg": 0.31,
-  "solar_etf": 0.601,
-  "solar_etf_chg": -2.28,
-  "newenergy_etf": 1.759,
-  "newenergy_etf_chg": -1.9,
-  "storage_etf": 1.246,
-  "storage_etf_chg": -0.88,
+  "date": "2026-12-30",
+  "hs300": 3950.52,
+  "hs300_chg": 0.98,
+  "solar_etf": 0.599,
+  "solar_etf_chg": -0.33,
+  "newenergy_etf": 1.779,
+  "newenergy_etf_chg": 1.14,
+  "storage_etf": 1.251,
+  "storage_etf_chg": 0.4,
   "tnx": 5.06,
-  "usdcny": 6.6599,
-  "excess": -2.59,
-  "dd_from_high": 0.492,
-  "pb_ratio": 0.1667,
-  "turnover_ratio": 0.879,
+  "usdcny": 6.6617,
+  "excess": -1.31,
+  "dd_from_high": 0.4937,
+  "pb_ratio": 0.2,
+  "turnover_ratio": 0.694,
   "stocks": {
     "tongwei": {
       "close": null,
@@ -46,44 +46,44 @@
   },
   "news": [
     {
-      "date": "2026-12-29",
-      "text": "半导体硅片持续供不应求 TCL中环拟投建集成电路用半导体大硅片及其配套合肥项目 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80T0V0UEdFWkFKV1R0QkNvYlVja3N1Ym9sTElOTldlRHk3czhRR05RYTRzNU5hNl9HaW9DTjlCY004d3pMRjVmVW1HcXFyOGxBNm9UNjAydm9kU0hMY1lqYk1GYw?oc=5"
+      "date": "2026-12-30",
+      "text": "隆基绿能获CBC-CPVT首张组件企业一级能效证书 光伏行业转向“拼质量”阶段 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jMHQyTzhEZEt3dzc3MzQ5TDdacHRuVFlROHRnQ054S2JQZndfNkZ4MVpmOVhxWHdHejBqUUpXUHNoT25PWW9sQ0hFY055ZS0ya0NhZDhlcTBvU1lpV0t5N2x0MkhUdw?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "西藏华电那曲双湖光伏发电项目顺利并网发电 - 经济参考报",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRVlNbG50TWlIeFVNMUtPQmstSkoyTzNVdWZDaGo5dnFvU2lSdkd3bVlJSU9VUUkyR1pEMjBab05EdmZEQmR5QlgzMnFTS0phTHRRS1VIakZHZHRHSHlEbmhHS1ZQd2FXb010NThRdURzeVN0Z1ZGVHpIX3EwTmQtNw?oc=5"
+      "date": "2026-12-30",
+      "text": "光伏产业出海布局力求突破| 香港贸易发展局经贸研究 - HKTDC Research",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44dzAtQWlwcGt5cGhnWVB4RU5PRWc0ZDF0akZpSmxSWnJWT0pPLTBxeWVyeF9Sd256N0stSnZ4UnVvUmxnLVctYVpibXhQbWRBRy1zZTZaVHJpaE5QM2MtUEhn?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "2026年11月全国多晶硅进口统计数据表 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1reV9hU1N2QUJwRWZRSmxFR2FOSlRPVFExekN0Qy1ZbC1lUjdMYmw2SlRYOFFubFJBMlFsOEZlZFBmUmllVGFybS1tZjdjNjl6Wjk1R2NuV053dW1P?oc=5"
+      "date": "2026-12-30",
+      "text": "中企承建毛里塔尼亚内马光伏储能项目竣工 - 中国能源新闻网",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5QW5ZSjUxa0Q2SGM2bEhjRHp1VF9adWdzenRjdUlJYURBemIxY0NRZ0JnRjRXTzRjQ3RFUld3Nm01OFdIeVdCTkt6aU5yU2tHQkZKblUyNlFZUEZIWXBsUGg4dzRJMjYzTWxhWTZR?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "“中东热”退潮时分，百亿光伏龙头豪掷31亿元“逆行” - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPODBlaF9oTnJUV3RlTVpsOENZOGlURVJGMWRGYTBvWWlONjR4TU5zZHB6ZFVaWnRleGZ1aDN5NXZWUF9VbUgxUGFUbWlGRDVzWjA2am9mdnZBMnFTTWVycUgydzFMYk5lUXlpVmJ0VFl6eVZxNkhHSmF2WVJ0UG9EcDZaNDcyOVpJcU1ZTQ?oc=5"
+      "date": "2026-12-30",
+      "text": "2027反内卷：光伏、锂电启动产能调控，增量机会在哪？ - 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SOUExRjhkUkgwRHZGMGVMXzNDZFZfSnRQdFlLaU9GZVhlX2ZST2dBVVRpQkRCeTJuNWlUM2NzSHFIanZaMXQxbmFpSUpvRTJYWllDRGY1TFBNSS1xSEREM3JvZlo?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "立昂微拟斥资1000万元设立硅片销售子公司 完善产业布局 - 证券日报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DNUlZakZxY2Y3bFAwY0ZfcmJITjk0NkRGT1pHSEUtdk5MekdmT200MWt0N2l4MnFFbVU3VkNPa2kzbmdodzBKYjVzQkRZNFRGeF9faUlXVUg2Q1FJZ0pDUXkwcGtWaW5kaE1J?oc=5"
+      "date": "2026-12-30",
+      "text": "华能花都赤坭（一期）光伏发电项目实现全容量并网 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzVWFfN3V4ZzRKLVdtYVBzSGV3MXpGOTA5RmV5SHYzcFFTVnBnSVVFWGMtZWpab3RfS2VJVHllTTA0NzNMTUVOQ08zckVKbkVrMlE0WnhJTFhXaEM0?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "中企投资超31亿元光伏项目落地阿曼 - 同花顺财经",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FMnRCWEJuWjUzb0xMNUpCZ2tNUmdTZlhJTTdYanJWbEFYZG5Ed2tuS2tvYnNKSVNWaFRJR0JqQjIySHNZdWJvbFBtMEVBd3FZdTB6OG1hR0VSUU1sUjBKeEx3?oc=5"
+      "date": "2026-12-30",
+      "text": "绿电直连、零碳园区，广东光伏产业还有哪些落地场景 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbF9QczBKSHFRTFUzSXRhSGZzSUpWV2JCaWhoWmN1WjJtVjFqX3pfdmg4MlhuczNkbXpnUVpGQWFidG8wSXBDVzVONWJybllyWDNyNzVmNkRRM010M2VfMFd0MF9RN2lURkp5RUp5endQMzBKQkM3QzFVOVhXYUxwb3hzQjhYT2ZpMlhJQQ?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "四川雅江柯拉二期光伏项目推进支架组件安装 - 中国网",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKZXJRSk43aFZvRUMyZ3oyeklTd1g4Wk5PRVQ1bktlYWlrcnpjQjUzdW9SV2IyTTBzanJvZ3h4bkxMWVdiSlMtTURzTUJQakI4RFJQNjFCMjNhbHRNd3RUUURQMjVyXzUzOGRhbFEyMA?oc=5"
+      "date": "2026-12-30",
+      "text": "光伏协会：前11月组件产量394.7GW 同比降30.1% - 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fM3ZVTVlIM1ZlTlJURWVPZTE3eTgwMENpUmRmTnZWVUhzaHpVR2pvSk5OSjRnMVJmVHlLODhHXzVvY2VOSWd5WjJfZUNyWTdYRU5nV3hSS0FvNC1ISXJQZmpB?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "光伏能效强制标准即将实施，落后产能改造或面临资金压力_公司新闻 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40V19fRGhwa1dHTEdIbHNmWEdJUUNJODBNMnJnWGxBTkQzVlFMNEdjdVZoWFNqdll4U21EamI5S1dvYjhxMzg4Z2xneTlUYW5YT1lhS1RnNDdZMlB2VmlKMmFR?oc=5"
+      "date": "2026-12-30",
+      "text": "华能300MW光伏项目开工 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY0dnbkZ6R25yaW9YMlc2ckFRMTRqTW1tMi1wYWZLX0dPc3NYakIwREpOSWdMZ0VHdEdyX29tUGdJTHZVZEk0S2Q2MGIydWNNWGlBOVphNTNjWUdMLW5jWXVYR2FqMW1sM3hrNEZtUGRURXpVRjJyUElCOTN6dXpXR2Vpd1pON3Nf?oc=5"
     }
   ],
   "ai_analysis": "",

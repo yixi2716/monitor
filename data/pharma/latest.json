@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-29",
-  "hs300": 3912.01,
-  "hs300_chg": 0.31,
+  "date": "2026-12-30",
+  "hs300": 3950.52,
+  "hs300_chg": 0.98,
   "med_etf": 0.38,
-  "med_etf_chg": 0.0,
+  "med_etf_chg": 1.32,
   "inn_etf": 0.764,
-  "inn_etf_chg": 0.0,
-  "cxo_etf": 0.333,
-  "cxo_etf_chg": 0.3,
-  "tcm_etf": 0.899,
-  "tcm_etf_chg": -0.33,
-  "meddev_etf": 0.424,
+  "inn_etf_chg": 0.39,
+  "cxo_etf": 0.334,
+  "cxo_etf_chg": 0.0,
+  "tcm_etf": 0.896,
+  "tcm_etf_chg": 0.67,
+  "meddev_etf": 0.423,
   "meddev_etf_chg": -0.24,
-  "vaccine_etf": 1.793,
-  "vaccine_etf_chg": -1.9,
-  "hsi_health": 22383.55,
+  "vaccine_etf": 1.759,
+  "vaccine_etf_chg": 1.14,
+  "hsi_health": 22496.09,
   "hsi_health_chg": 0.0,
-  "hs_inn_etf": 1.217,
-  "hs_inn_etf_chg": 0.9,
+  "hs_inn_etf": 1.228,
+  "hs_inn_etf_chg": -0.08,
   "tnx": 5.06,
-  "usdcny": 6.6599,
-  "excess": -0.31,
-  "north_money": 143937.05,
-  "north_date": "20261229",
+  "usdcny": 6.6617,
+  "excess": 0.34,
+  "north_money": 156363.6,
+  "north_date": "20261230",
   "news": [
     {
-      "date": "2026-12-29",
-      "text": "新华鲜报｜8个单抗品种集采开标 将惠及更多肿瘤患者 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0lGR2RzSTBvR3JRZDVWN3JsUUtFLXFHWmtxakxGUWV4cTlyREN3bVgxeHNKT3FtWDIwNk41Mk5LRjcydmY1Ull1UktiQlBRb3VMX09lbldhemlFY1FFbjliTnVUQi1sVFZBT0ZheVQzR2JoRDNGd1RXMXVINmV6UFI1NA?oc=5"
+      "date": "2026-12-30",
+      "text": "单抗类生物药首次全国集采开标 - 西藏自治区科学技术厅",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10eFJkYlFfbm5DTzFoTXFybUJ2V1NzT2lSZHJkaG9Pd3ZaZnRaNGJpU2xkWDZjYmIzTy1VV3lySm5aZXZ1WUtJZjZuWFhxeW9DS0l6WGRER29uUnJia0ZVMUlTdGJYdXEwU0tVWW01ZWV5QQ?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "湖北召开新闻发布会解读《湖北省中医药发展“十五五”规划》 - 湖北省卫生健康委员会",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iV2JKcGhQOVZuNERVNHBETFNXUjNUNi1mdDlEaGFodGx3V2xmR1ZncnEzQTZuZ25CaGd1VWZONnZRS2tZU1JyT09nV2J3cFh6QVlwV2tHQ2RZV1A1YU1UcTYyeGNkMHNiMS1hTFBkMkpteTZ3ZERIZw?oc=5"
+      "date": "2026-12-30",
+      "text": "科学与健康丨百草“香”世界 守正开新局——2026年中医药振兴发展观察 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQdVJfbnVtYU1fVmpwVW5hTUhEelp2QVpHTjNDbjEtTk9CLWU0djZJcTV1RXU0XzVXay1UWE5xZGpqZE5POGRUWndGb2tJU0RwUmtZVzR6dW5meVdQdFRPdHduWlpLTzd4b3BIWVJxeS1ZTUVqNENxWnhKeWlaUQ?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "省中医药科学院门口，开了家“中药咖啡店” - 四川新闻",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Bd0R4YXdrdkZtdVk1TkVCZ3Z2dldGcjZtUjREbTBqaW53aG90U3FkZ3AzRGZmRHFDY2c0R3Fid21sSW43Z1N5TTE5UjhYNzBXRFFiWUdqSkUyWmFaVGw1MmNLOA?oc=5"
+      "date": "2026-12-30",
+      "text": "跨国药企，开始大降价争集采订单 - 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yWGtISUNCbnlnYzlSX0xFWXZaV2hhc1dEMjY4MHVqMGlCYU5VMURKZUFqdzgwQ3R5RHVkU3lWbDBsb2RxNEE3RzFISUdvVW1kekFjV2xyNjc0MEprWnlCOTJSdnRRU1BiTUJB?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "恒瑞医药(01276)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9kb09MTUJDYVlZUXhNU2FOVEdCWlNTU2Q2WjJKOVFfLVJIcl9vckxpZDdtLUl6Rm5aUng0UHdSR0JsdWsw?oc=5"
+      "date": "2026-12-30",
+      "text": "亚盛医药(AAPG)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1YZXVoTHlZX2xTa00tbGo1R0ZoQ3U5N2VPYUhBakpoMXY4TW13amF3bjN0SlhUdThhMVhBXzM3SVlUV00?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "第13批集采暂纳入28个品种，药企明日开始投标报名 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFOWhsc09pYzJWZ0tNTmJpdk0xbWVvUzJ1TUdIVjd5VnV5ZHlVdnhKUTBBZW42T0h4M29uVnBhT0hLMTRsVEo4dFA2eU4tZmdPc2VRWURLYlZ1amVNeVlTTQ?oc=5"
+      "date": "2026-12-30",
+      "text": "单抗类生物药首次全国集采开标 24家企业45个产品拟中选 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nWEdzQ3FVUHlBS1V4X1Q0SHZqWUIzN083NE5ZREhCaE9PX2RLUk1pb182NHJ4aVc4c2JXNFhPQlIxQV9lQWs2V3huZmFETUhpTE1ad3Q0MzBBWmdIN1VLdmRBUUZhZw?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "单抗生物药首次全国集采在安徽合肥开标 8个单抗类注射剂品种全部采购成功 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hNHhOaG9aUjE4ZVdNWDNFRWxBRFlnenF2M1VLdXlpR3dLSU1hMG9rc2laWDh2WmJPRTREclNSWnFGdFEzYkZWRmJyeWtXMXJKNjFLMQ?oc=5"
+      "date": "2026-12-30",
+      "text": "云南省中医医院：多维联动探索中医药发展的“云南经验” - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDJqd3BNRWxnT0dSa0pZMnNROVVJdHJXY0JrMzM1YjUwRzRpdGFFRVQzOFpyRERIdWx0cFd6T1FxR3EtdGwyNy1kZXQ0cGhjOGVydVJScVoxU1cxRmQ5SUllbUk2Z3k5RnU2VUxnQkJIenlCanlkZ190anRJR0p2VlFB?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "8类单抗类注射剂采购成功 入围有“门槛” 中选规则更温和 - 中国青年网",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hMm03VzhXSTBkZzZROFFPNm9oUWNJRVdQTzQ5eTZEU0txOXJhZEItTGV0Q1JOdmpmUTY3M19DQ295VWNpYnMxcmY2TVJFQUpURU53WFI3NEJjbzg2TGg5aEJvUEk?oc=5"
+      "date": "2026-12-30",
+      "text": "单抗集采开标：参照药“守擂”，正大天晴、复宏汉霖等丰收 - 中国医药创新促进会",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjaFJEc0llSkNLTmJTTlY4Nk5wY05aZFVJR2pLamQtcmotaFoxSUxpdUZKcEtzYnNSVDQwNHFvRUwtcWYtaUF5MmtNRGJDVFZ3dm9Na3l6emdXdjlBVjBkNlJQNHhGRVZmWnlBQjNiNHFKOGFSSkZzQnJB?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "2026年第52周12.21-12.27国内医药大健康行业政策法规汇总 - 摩熵医药",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3N09CWXJkeThVQV9oenBubmRSQ1ZyNUtwRFZ2RXBBVU83WEpGQ1IyVmJ4MDBWZVBGNFhaVmVzLVVvQ2M0eTloSGttclBxTGo5ZFZTVm5uaw?oc=5"
+      "date": "2026-12-30",
+      "text": "1688亿美元出海交易额之后，创新药BD进入“兑现大考” - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTEh0NHJxeElMUUdHck11RG1lWEh4QktIWU52V3pweGpfTUVwV0FUajJHLXBnUTdaTWV5LWc2RHBZa2tQY21VblpvYjlkUUNrZzNXanRrb1JmOHlMaDdaYWtCdXcxNkFLSEx6VXhselJqRDBTSEtXN2ZVYVNqWnJ4TmpvcWROVm51eVdtdQ?oc=5"
     }
   ],
   "ai_analysis": "",

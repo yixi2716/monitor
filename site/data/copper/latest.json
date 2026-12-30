@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-29",
-  "copper": 5.44950008392334,
-  "copper_chg": 1.0101965373402466,
-  "ma20": 5.433224987983704,
-  "ma50": 5.812119998931885,
-  "dxy": 106.69000244140625,
-  "vix": 15.760000228881836,
-  "tnx": 5.059999942779541,
-  "wti": 79.24,
-  "cu_oil_ratio": 151.61631593916044,
-  "shfe_cu": 91720.0,
-  "shfe_cu_date": "2026-12-29",
-  "shfe_lme_ratio": 1.06,
+  "date": "2026-12-30",
+  "copper": 5.482,
+  "copper_chg": 0.7720588235293979,
+  "ma20": 5.500750000000001,
+  "ma50": 5.839040000000001,
+  "dxy": 106.98600006103516,
+  "vix": 16.860000610351562,
+  "tnx": 5.056000232696533,
+  "wti": 76.3499984741211,
+  "cu_oil_ratio": 158.2937404261569,
+  "shfe_cu": 91680.0,
+  "shfe_cu_date": "2026-12-30",
+  "shfe_lme_ratio": 1.054,
   "lme_stock": null,
   "lme_stock_date": null,
-  "shfe_stock": 6662,
-  "shfe_stock_chg": -827,
-  "shfe_stock_date": "2026-12-29",
-  "lymy": 12.15,
+  "shfe_stock": 5965,
+  "shfe_stock_chg": -697,
+  "shfe_stock_date": "2026-12-30",
+  "lymy": 12.05,
   "lymy_chg": 0.0,
-  "tl": 4.25,
+  "tl": 4.22,
   "tl_chg": 0.0,
-  "jxt": 28.35,
+  "jxt": 28.27,
   "jxt_chg": 0.0,
-  "cper": 32.34,
-  "cper_chg": -0.68,
-  "copx": 59.86,
-  "copx_chg": -1.37,
+  "cper": 32.56,
+  "cper_chg": 0.79,
+  "copx": 58.63,
+  "copx_chg": -1.95,
   "signals": [
     {
-      "name": "铜价站上MA20",
-      "dir": "bull",
-      "text": "$5.45 > MA20 $5.43"
+      "name": "铜价低于MA20",
+      "dir": "bear",
+      "text": "$5.48 < MA20 $5.50"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 106.69 > 103，压制铜价"
+      "text": "DXY 106.99 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 15.8"
+      "text": "VIX 16.9"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 151.6，工业景气预期强"
+      "text": "铜油比 158.3，工业景气预期强"
     },
     {
       "name": "实际利率高企",
@@ -54,7 +54,7 @@
       "text": "10Y 5.06%，压制金属估值"
     }
   ],
-  "score": 0,
+  "score": -2,
   "news": [
     {
       "date": "2026-12-29",
@@ -63,22 +63,10 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TYmhTaHltSFZtLUZHTlM4dEVKU1FUMFpjQU5ETHV3ZjRzV2NuZVpiaWxJY3EzaEZNSUJ5UlpzMWYwVDZiTVdkQ25URThMRVZFMWg5SUZQaHFFc3ozclF0N2VQdG9yRDlNczVJbVNUR2R2bjBoWmJHVWYyVFM?oc=5"
     },
     {
-      "date": "2026-12-29",
-      "text": "SunSirs: China Copper Caught Between Macro Pressure and Industrial Backstop: Inventory Misalignment and U.S. Tariff Uncertainty Dominate Market Outlook",
-      "src": "Sunsirs",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRQnZCbUsxX05JLWoxOGdfbDRxQ3NfcVNtNDZ5U0RLZHVwZkZoZzBzZTNIWUVveTJvVjJKNnBpNDkxNjcyR0VFb3VfMWszSUFsRFNTZF80LXlnTVItZGc?oc=5"
-    },
-    {
       "date": "2026-12-24",
       "text": "Fed Rate Hike Plus Stronger Dollar Pushes SHFE Copper to Second Bottom Near 86,500 Yuan, While Spot Premium Surges to 3,500 Yuan",
       "src": "BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45d2I1eXEzR1hPV2hQalNxUjRyMk9TbGtpUHlmemVmT2tfQVZmRjNSRzJRVWZUMGNQcXlzVFQ2QjZjQ0c3eUk2aXNTXzVXaDVzTEI2bE40anIySDNGSWxWU3FvZURvYV9mMkV1aGFaYUN1WS0tZVE?oc=5"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Mexico-US Tariff Talks Face Constitutional Disputes",
-      "src": "Mexico Business News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFNKellMcTZWUHcwUU1ucjFJWGhMQU1GTjAxbEJOVERXRzhMamoxSmctVldEOWJWbl9ibGFXUGZfTHRDbGJwUXFuTUUyaW92UGhSNkh2aUdFSFgtWDNSQUZEeWdSZ1FRckxnNXpyV3hnV09SVlZGODVhTGF2SXhUcE9CNVBhLXJsOU5Zak1fc1lRNUxVSGpNbjlDX1RpdW9DMTVLUWppdVQ?oc=5"
     },
     {
       "date": "2026-12-24",
@@ -91,9 +79,15 @@
       "text": "Metal stocks guide to eight producers from Nucor to Nexa",
       "src": "Mugglehead Investment Magazine",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01bHZLc05LdTdNMFktazVmWFZHOFZqRHF6d0ZRWWJBeTV3eC13NWRmVTd3RzBVSUVJRHp3bEZNZU5kLUViSGxaeVk4ZE4?oc=5"
+    },
+    {
+      "date": "2026-12-27",
+      "text": "Seven Critical Minerals Could Choke the Clean Energy Boom, and China Holds the Keys",
+      "src": "Energy News Beat",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNckV3czhQRHJzUXNOU0dHSXN6RW5XRHk1YVNwSjNiajBSRjZONkV1QnNrcC1wanFpODJMbE5MaHFtUGdWcXlqYXEyTzd1cGxLamxHVVJobE9WOGZZUGw3cllRY2ZlUW1zWVlsMXN3NVV2NEhpZHpDSVc3Sy1FdGtrdUo5R0xRaFVHU1pjNXdwZnE3dXJzTnNqMjFEOEFNLW5tVDV5Z0FZdnBLdmI5UVF1RWphNjQtVFlxb0JpVC14U2VfbjI3SWc?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-29"
+  "ai_date": "2026-12-30"
 }
