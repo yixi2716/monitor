@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-30",
-  "hs300": 3950.52,
-  "hs300_chg": 0.98,
-  "med_etf": 0.38,
-  "med_etf_chg": 1.32,
-  "inn_etf": 0.764,
-  "inn_etf_chg": 0.39,
+  "date": "2026-12-31",
+  "hs300": 3985.8,
+  "hs300_chg": 0.89,
+  "med_etf": 0.385,
+  "med_etf_chg": 1.82,
+  "inn_etf": 0.767,
+  "inn_etf_chg": 2.22,
   "cxo_etf": 0.334,
-  "cxo_etf_chg": 0.0,
-  "tcm_etf": 0.896,
-  "tcm_etf_chg": 0.67,
-  "meddev_etf": 0.423,
-  "meddev_etf_chg": -0.24,
-  "vaccine_etf": 1.759,
-  "vaccine_etf_chg": 1.14,
-  "hsi_health": 22496.09,
+  "cxo_etf_chg": 2.4,
+  "tcm_etf": 0.902,
+  "tcm_etf_chg": 0.0,
+  "meddev_etf": 0.422,
+  "meddev_etf_chg": 2.13,
+  "vaccine_etf": 1.779,
+  "vaccine_etf_chg": 1.91,
+  "hsi_health": 22723.81,
   "hsi_health_chg": 0.0,
-  "hs_inn_etf": 1.228,
-  "hs_inn_etf_chg": -0.08,
-  "tnx": 5.06,
-  "usdcny": 6.6617,
-  "excess": 0.34,
-  "north_money": 156363.6,
-  "north_date": "20261230",
+  "hs_inn_etf": 1.227,
+  "hs_inn_etf_chg": 2.61,
+  "tnx": 5.19,
+  "usdcny": 6.6536,
+  "excess": 0.93,
+  "north_money": 156202.84,
+  "north_date": "20261231",
   "news": [
     {
-      "date": "2026-12-30",
-      "text": "单抗类生物药首次全国集采开标 - 西藏自治区科学技术厅",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10eFJkYlFfbm5DTzFoTXFybUJ2V1NzT2lSZHJkaG9Pd3ZaZnRaNGJpU2xkWDZjYmIzTy1VV3lySm5aZXZ1WUtJZjZuWFhxeW9DS0l6WGRER29uUnJia0ZVMUlTdGJYdXEwU0tVWW01ZWV5QQ?oc=5"
+      "date": "2026-12-31",
+      "text": "集采持续释放红利：慢病用药减负，创新药加速落地 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSlNFcWNnaDBpNWEzdlpYUDg2dVV2SVZtc0xTNG9XZFN5YmY2OXlZQVVIOVY2QzdkZ0kteW0yTVh1YjNJZzREN2R3NUUxc0FsYU9Ta1FOSXgybmhIYjdEbHF3eEdhdGdYa0c3VTU0WTlwQjg3OXU0OTU1WXJxdEVWd05LTnlGakxfSTFUeQ?oc=5"
     },
     {
-      "date": "2026-12-30",
-      "text": "科学与健康丨百草“香”世界 守正开新局——2026年中医药振兴发展观察 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQdVJfbnVtYU1fVmpwVW5hTUhEelp2QVpHTjNDbjEtTk9CLWU0djZJcTV1RXU0XzVXay1UWE5xZGpqZE5POGRUWndGb2tJU0RwUmtZVzR6dW5meVdQdFRPdHduWlpLTzd4b3BIWVJxeS1ZTUVqNENxWnhKeWlaUQ?oc=5"
+      "date": "2026-12-31",
+      "text": "​关于公布云南省中医药传统知识申报流程的公告 - 云南省卫生健康委员会",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yUVB0Uzg3TEtuX1BmQkNFWFNhM014T1pkdDBBV3F3dld6cjl1V2NuMTZfR0tDa3M4OGNNOHFwdHUwS0JsRW9nNDJNcF83TDNJY1Z4YW15cENTSFhuZjBiOGNraldBWG5CV0V1Vg?oc=5"
     },
     {
-      "date": "2026-12-30",
-      "text": "跨国药企，开始大降价争集采订单 - 观察者网",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yWGtISUNCbnlnYzlSX0xFWXZaV2hhc1dEMjY4MHVqMGlCYU5VMURKZUFqdzgwQ3R5RHVkU3lWbDBsb2RxNEE3RzFISUdvVW1kekFjV2xyNjc0MEprWnlCOTJSdnRRU1BiTUJB?oc=5"
+      "date": "2026-12-31",
+      "text": "京东健康优化部分原研药创新药线上零售价格，部分品种降幅达20%至60% - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VTXJJRWdvSk85eXpJMm41NklFOEJoRy1VRjFMd0Y2RXNoM1VyOVFNWlFZSTR5dGhEU0xxVmthQS1xTmlCbVk5eFZIbHpLdGRhdnBLUHZTLXljWGh2aFhNeQ?oc=5"
     },
     {
-      "date": "2026-12-30",
-      "text": "亚盛医药(AAPG)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1YZXVoTHlZX2xTa00tbGo1R0ZoQ3U5N2VPYUhBakpoMXY4TW13amF3bjN0SlhUdThhMVhBXzM3SVlUV00?oc=5"
+      "date": "2026-12-31",
+      "text": "麦科医药-B(02335)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1GRTVkdUhYU1pzUnBKaDJzdWgwMmNaY254VUtpeGxnUVNfbENTUGhycG15WTZzLTgwS1FzekJhRkJSdlJH?oc=5"
     },
     {
-      "date": "2026-12-30",
-      "text": "单抗类生物药首次全国集采开标 24家企业45个产品拟中选 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nWEdzQ3FVUHlBS1V4X1Q0SHZqWUIzN083NE5ZREhCaE9PX2RLUk1pb182NHJ4aVc4c2JXNFhPQlIxQV9lQWs2V3huZmFETUhpTE1ad3Q0MzBBWmdIN1VLdmRBUUZhZw?oc=5"
+      "date": "2026-12-31",
+      "text": "中医药出海联盟在厦门启动 多方共探中医药国际化新路径 - 东南网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52UkRvV0xiUDNYQ0RfbkFDS2V6c0VWZWNZTGo1ZTVYdWpydlY2WFlSS3k3ZmpyclRDN05TVG12dFV2VnlyOTVKQkJ1UXRPR3NSNUV2OXNmWHVkYlBLeTM4Qg?oc=5"
     },
     {
-      "date": "2026-12-30",
-      "text": "云南省中医医院：多维联动探索中医药发展的“云南经验” - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDJqd3BNRWxnT0dSa0pZMnNROVVJdHJXY0JrMzM1YjUwRzRpdGFFRVQzOFpyRERIdWx0cFd6T1FxR3EtdGwyNy1kZXQ0cGhjOGVydVJScVoxU1cxRmQ5SUllbUk2Z3k5RnU2VUxnQkJIenlCanlkZ190anRJR0p2VlFB?oc=5"
+      "date": "2026-12-31",
+      "text": "奋进中的南京生物医药谷 - 新华网江苏频道",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nQ1JBbEZJU1dOajVxYzZPUV82RFFpRzFHekFwNzJjcGVsZ09aMGxURXA0MDFOSkptTXR4ZndxeTJQUXdCZ09VSElkaE5zbnMwNUxZRy1JaE1BcHZXbHFxT0FqaEhXV0w2QmRvSFJYNTVWbGxO?oc=5"
     },
     {
-      "date": "2026-12-30",
-      "text": "单抗集采开标：参照药“守擂”，正大天晴、复宏汉霖等丰收 - 中国医药创新促进会",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjaFJEc0llSkNLTmJTTlY4Nk5wY05aZFVJR2pLamQtcmotaFoxSUxpdUZKcEtzYnNSVDQwNHFvRUwtcWYtaUF5MmtNRGJDVFZ3dm9Na3l6emdXdjlBVjBkNlJQNHhGRVZmWnlBQjNiNHFKOGFSSkZzQnJB?oc=5"
+      "date": "2026-12-31",
+      "text": "药监局向业界宣传《广告法》 完善监管制度共促产业发展– 澳门特别行政区政府入口网站 - 澳門特別行政區政府入口網站",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ydTFKVUpKaE1NRThFU3RTVE5rYnNUMU5RYndrdXF3OWdKVEJMbl85RTJhaTI4WFkwdkF3NlhROTY0clhwUDdoUWVjNGpaY1ZM?oc=5"
     },
     {
-      "date": "2026-12-30",
-      "text": "1688亿美元出海交易额之后，创新药BD进入“兑现大考” - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTEh0NHJxeElMUUdHck11RG1lWEh4QktIWU52V3pweGpfTUVwV0FUajJHLXBnUTdaTWV5LWc2RHBZa2tQY21VblpvYjlkUUNrZzNXanRrb1JmOHlMaDdaYWtCdXcxNkFLSEx6VXhselJqRDBTSEtXN2ZVYVNqWnJ4TmpvcWROVm51eVdtdQ?oc=5"
+      "date": "2026-12-31",
+      "text": "2026年12月中国采购经理指数运行情况 - 国家统计局",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UOUc1azU5eXFOV1VHakxiSk1nTEFTc2U1dGQxWVBISFg1YWJwZEt3alVfZFJKTzhwWVozajlxMC1WNUpzZG05NllkWHdibV9Ob2N5dVFQR2JPa05tTEg4SFhJdkZPdUJRT0lKYWR4SQ?oc=5"
     }
   ],
   "ai_analysis": "",

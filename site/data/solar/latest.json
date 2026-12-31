@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-30",
-  "hs300": 3950.52,
-  "hs300_chg": 0.98,
-  "solar_etf": 0.599,
-  "solar_etf_chg": -0.33,
-  "newenergy_etf": 1.779,
-  "newenergy_etf_chg": 1.14,
-  "storage_etf": 1.251,
-  "storage_etf_chg": 0.4,
-  "tnx": 5.06,
-  "usdcny": 6.6617,
-  "excess": -1.31,
-  "dd_from_high": 0.4937,
-  "pb_ratio": 0.2,
-  "turnover_ratio": 0.694,
+  "date": "2026-12-31",
+  "hs300": 3985.8,
+  "hs300_chg": 0.89,
+  "solar_etf": 0.61,
+  "solar_etf_chg": 1.84,
+  "newenergy_etf": 1.813,
+  "newenergy_etf_chg": 1.91,
+  "storage_etf": 1.281,
+  "storage_etf_chg": 2.4,
+  "tnx": 5.19,
+  "usdcny": 6.6536,
+  "excess": 0.95,
+  "dd_from_high": 0.4844,
+  "pb_ratio": 0.1667,
+  "turnover_ratio": 0.632,
   "stocks": {
     "tongwei": {
       "close": null,
@@ -46,44 +46,44 @@
   },
   "news": [
     {
-      "date": "2026-12-30",
-      "text": "隆基绿能获CBC-CPVT首张组件企业一级能效证书 光伏行业转向“拼质量”阶段 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jMHQyTzhEZEt3dzc3MzQ5TDdacHRuVFlROHRnQ054S2JQZndfNkZ4MVpmOVhxWHdHejBqUUpXUHNoT25PWW9sQ0hFY055ZS0ya0NhZDhlcTBvU1lpV0t5N2x0MkhUdw?oc=5"
+      "date": "2026-12-31",
+      "text": "绿能集团所属昆明长水机场分布式光伏项目顺利通过档案专项验收 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uTS10RDJSWUlMaE9TMTQxTHdxa2Zhd29EbjlaUTFYbnlRejVLdWhkalFjSV9SZ2ZlLUd5bEhMSVVWNmlyck9kUU5DdTFzbFNsb1c1X1EwNnNwZUFn?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "年末再添新绿福建高速四座分布式光伏项目相继并网投营- 社会 - 东南网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HMGhOREpSNFFtSXZpV1NfODJPVjFEZVMyNzNEOEQxNHJKcWFvUzhHSXpORFByMUhOOW9UTUMtN2VfdTM5bHpIN2R1clJxcW00MThFZjhHN0VnQTJwTnhQZHpFcUV0Zw?oc=5"
     },
     {
       "date": "2026-12-30",
-      "text": "光伏产业出海布局力求突破| 香港贸易发展局经贸研究 - HKTDC Research",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44dzAtQWlwcGt5cGhnWVB4RU5PRWc0ZDF0akZpSmxSWnJWT0pPLTBxeWVyeF9Sd256N0stSnZ4UnVvUmxnLVctYVpibXhQbWRBRy1zZTZaVHJpaE5QM2MtUEhn?oc=5"
+      "text": "深瞳丨装机超煤电，光伏产业迎来转型拐点 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUQjVFbURMRkg1ZktlVzJwTGVHSm14WDRuYXRtUllIY0lmRE9wakdMMFZuOHhjN2FaOXdfbUExbUh0RGd0bkdjOEpOQjZrNk5heGxudzk1Vzh2SURGc2xoWnJRVWxFTHdHbFFnLXd1c2Y?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "157亿元加码12英寸硅片，投资天弘创业板基金捕捉机会_基金动态 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pX1hOckVzOURNYmJzVFdhWWRQSTd4WW1kYVB5X1NyakZTU1pKUFBDcDZFby1venI4QWYxVXRMaVF6b0VEaHBQTGlLNmlJZlJfTG5SSm5TTTBsNloyQ3ZpQQ?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "碳讨｜光伏减产、锂电增产，2027年新能源产业产能调控有何看点？ - 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SVkJ6alcxX3RFd0pCemluZ080ZUs5czVrRmRtblNJRXd0X1U5LUkzTi1tMHNlTWhqWTluYlluQUN4Uk9VQkNmOWUwTGVmZjF0YXB0emlVV1owdVdLZVI5V3B0eV8?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "硅业分会：硅片暂稳、M10电池片周跌1.92% - 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BS3JObXhlRGVRSGdwWGx0TWVyVjIyc3dBcF9zeVdDa2hiTFNoNjRtT0pZQktYdGNEeC1nUW5wLVAzblhNVV9PY0tqbHBxcjNBZkJsWUdINzFOTUhTdl9ZS2VB?oc=5"
     },
     {
       "date": "2026-12-30",
-      "text": "中企承建毛里塔尼亚内马光伏储能项目竣工 - 中国能源新闻网",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5QW5ZSjUxa0Q2SGM2bEhjRHp1VF9adWdzenRjdUlJYURBemIxY0NRZ0JnRjRXTzRjQ3RFUld3Nm01OFdIeVdCTkt6aU5yU2tHQkZKblUyNlFZUEZIWXBsUGg4dzRJMjYzTWxhWTZR?oc=5"
+      "text": "山西太原杏花岭光伏项目（一期200兆瓦）并网发电 - 中国电力建设集团",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMVR3SXNWZ3hTRG1zVVM2MkNGOUl6NlVIdDh0T0ZwbHN5RWF5NDV4b3lRVWt3czV4cTdvc3lqMmdhWENMN21PSWItZ0hBWVRvNmpxeUhseXNqbFNuSDZUVlczcGVFMDM5SzZHdi1GVnZta0RDa3BNWHNGOXotdVV2cF9WWFR3ZnpsMmN2UEpscw?oc=5"
     },
     {
-      "date": "2026-12-30",
-      "text": "2027反内卷：光伏、锂电启动产能调控，增量机会在哪？ - 新京报",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SOUExRjhkUkgwRHZGMGVMXzNDZFZfSnRQdFlLaU9GZVhlX2ZST2dBVVRpQkRCeTJuNWlUM2NzSHFIanZaMXQxbmFpSUpvRTJYWllDRGY1TFBNSS1xSEREM3JvZlo?oc=5"
-    },
-    {
-      "date": "2026-12-30",
-      "text": "华能花都赤坭（一期）光伏发电项目实现全容量并网 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzVWFfN3V4ZzRKLVdtYVBzSGV3MXpGOTA5RmV5SHYzcFFTVnBnSVVFWGMtZWpab3RfS2VJVHllTTA0NzNMTUVOQ08zckVKbkVrMlE0WnhJTFhXaEM0?oc=5"
-    },
-    {
-      "date": "2026-12-30",
-      "text": "绿电直连、零碳园区，广东光伏产业还有哪些落地场景 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbF9QczBKSHFRTFUzSXRhSGZzSUpWV2JCaWhoWmN1WjJtVjFqX3pfdmg4MlhuczNkbXpnUVpGQWFidG8wSXBDVzVONWJybllyWDNyNzVmNkRRM010M2VfMFd0MF9RN2lURkp5RUp5endQMzBKQkM3QzFVOVhXYUxwb3hzQjhYT2ZpMlhJQQ?oc=5"
-    },
-    {
-      "date": "2026-12-30",
-      "text": "光伏协会：前11月组件产量394.7GW 同比降30.1% - 观点网",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fM3ZVTVlIM1ZlTlJURWVPZTE3eTgwMENpUmRmTnZWVUhzaHpVR2pvSk5OSjRnMVJmVHlLODhHXzVvY2VOSWd5WjJfZUNyWTdYRU5nV3hSS0FvNC1ISXJQZmpB?oc=5"
-    },
-    {
-      "date": "2026-12-30",
-      "text": "华能300MW光伏项目开工 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY0dnbkZ6R25yaW9YMlc2ckFRMTRqTW1tMi1wYWZLX0dPc3NYakIwREpOSWdMZ0VHdEdyX29tUGdJTHZVZEk0S2Q2MGIydWNNWGlBOVphNTNjWUdMLW5jWXVYR2FqMW1sM3hrNEZtUGRURXpVRjJyUElCOTN6dXpXR2Vpd1pON3Nf?oc=5"
+      "date": "2026-12-31",
+      "text": "甘肃公交建集团首个运营高速公路隧道“光伏+储能”示范项目成功并网年减碳1400吨节约成本130万元 - 每日甘肃网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOR1QzQjByMU5OeHhOYUJmcXZMcndnWXpEVDRvdXVsd05Ic3puTWlqRVBUVGZkNW1qRE1ESFNEcmN6QURERGpkS2VTejZEU0tVTGJHd0FQYW5YdHlYNVNETHlBaUJ2M1hrU3ZsMWNCNko5djQ?oc=5"
     }
   ],
   "ai_analysis": "",
