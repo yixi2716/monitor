@@ -1,66 +1,78 @@
 {
-  "date": "2026-12-31",
-  "copper": 6.047999858856201,
-  "copper_chg": 11.329958329741885,
-  "ma20": 5.443324947357178,
-  "ma50": 5.782189979553222,
-  "dxy": 107.38300323486328,
-  "vix": 18.739999771118164,
-  "tnx": 5.186999797821045,
-  "wti": 80.94000244140625,
-  "cu_oil_ratio": 164.73364278045236,
+  "date": "2027-01-01",
+  "copper": 5.981500148773193,
+  "copper_chg": 10.105849512735166,
+  "ma20": 5.439999961853028,
+  "ma50": 5.7808599853515625,
+  "dxy": 107.44000244140625,
+  "vix": 17.690000534057617,
+  "tnx": 5.199999809265137,
+  "wti": 80.87000274658203,
+  "cu_oil_ratio": 163.0633660210393,
   "shfe_cu": 98950.0,
   "shfe_cu_date": "2026-12-31",
-  "shfe_lme_ratio": 1.031,
+  "shfe_lme_ratio": 1.042,
   "lme_stock": null,
   "lme_stock_date": null,
   "shfe_stock": 5689,
   "shfe_stock_chg": -276,
   "shfe_stock_date": "2026-12-31",
-  "lymy": 12.16,
-  "lymy_chg": 0.0,
-  "tl": 4.26,
-  "tl_chg": 0.0,
-  "jxt": 28.55,
-  "jxt_chg": 0.0,
-  "cper": 35.81,
-  "cper_chg": 10.01,
-  "copx": 62.92,
-  "copx_chg": 7.36,
+  "lymy": 13.38,
+  "lymy_chg": 10.03,
+  "tl": 4.59,
+  "tl_chg": 7.75,
+  "jxt": 31.28,
+  "jxt_chg": 9.56,
+  "cper": 35.84,
+  "cper_chg": 10.11,
+  "copx": 62.87,
+  "copx_chg": 7.29,
   "signals": [
     {
       "name": "铜价站上MA20",
       "dir": "bull",
-      "text": "$6.05 > MA20 $5.44"
+      "text": "$5.98 > MA20 $5.44"
     },
     {
       "name": "美元偏强",
       "dir": "bear",
-      "text": "DXY 107.38 > 103，压制铜价"
+      "text": "DXY 107.44 > 103，压制铜价"
     },
     {
       "name": "风险偏好正常",
       "dir": "neutral",
-      "text": "VIX 18.7"
+      "text": "VIX 17.7"
     },
     {
       "name": "铜油比偏高",
       "dir": "bull",
-      "text": "铜油比 164.7，工业景气预期强"
+      "text": "铜油比 163.1，工业景气预期强"
     },
     {
       "name": "实际利率高企",
       "dir": "bear",
-      "text": "10Y 5.19%，压制金属估值"
+      "text": "10Y 5.20%，压制金属估值"
     }
   ],
   "score": 0,
   "news": [
     {
       "date": "2026-12-31",
+      "text": "Section 232 Refined Copper Tariff - What Does it Mean for the Copper Market?",
+      "src": "StoneX",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObFIwWXlWTzVLOEQ4aVBNZGw5YjkyQ3JnOHJpekVVQ3RZZHQtRU9GTUE5MWdMS1d0OUxGMW1VTzVuNUFzMUtMaV9HT0NQTkRHUFkySnJONmtGbDh1SXVXek9mMmpydk9hYzVjeFpVeE9qVm9sd3FKWm9NYzRlVEpBamJ2VG9QUU11UmYzWWtqV2RnQUVKVnFicVlIczdJQzhENHRNc1hyaHloLWJ4NEE?oc=5"
+    },
+    {
+      "date": "2026-12-31",
       "text": "Copper miners rally as Trump tariff surprise sends prices soaring",
-      "src": "Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGQ3OHpWOG5XSFNmVGtLSS10SV93QnhMRmNGMDJhUnJHUWU1WmxYOHZUc0RfMy1hMDVWbUk4eC1GR0dzOWZsWGR3emI0RVVmb3NlNzJqYlRaQm1mYy13WWVUc1haSk5FMjY0RGt1NERSTWY4ZE5wVnRLSERfaVFBVHNLQXpVc0xP?oc=5"
+      "src": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON2xsOWhuQlhveEl3NVF6RlFQbWN2WHdZbkRTVlROQUFzQmZmbnI0Mmozakw5VjVWYldIaHpVTUNIMGJXejhLVC1aXzdCY2JET1pfWmNKQTBCMUNEQ1YtYTBjb3ZqcGpWYXBiSlVnMzk0SEMwd1o3YlYyQy1obXZUalM3aTVoMHJPTjAzX0VqZVR4a1BJRGxuek9xaGRhR0NlRnJfUw?oc=5"
+    },
+    {
+      "date": "2027-01-01",
+      "text": "Copper Price Forecast: Will Trump's Tariffs Make the Metal More Expensive?",
+      "src": "Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaGpxU005Y0JkRUMxSW5odmhTQXdiTWRXWUZVbUNuaFlLS0p1SU9kMG9tWU5HT3lmbXdYeGJ4S0lNNURCT3pKMzE3ZFVRa3gwS1R5aXpSYkhobDhiRkhRXzJPazdmRDNzZXhSdVk3eWF2RWh3djRvZDBpSGhjanpObThVWlNjVktOWTUyZVQ2Mm1sOGYxdTVEOE5BczFEdlBia3c?oc=5"
     },
     {
       "date": "2026-12-31",
@@ -70,30 +82,18 @@
     },
     {
       "date": "2026-12-31",
-      "text": "U.S. to Impose 15% Tariff on Refined Copper Starting January 1; New York Copper Prices Surge 18% Intraday",
-      "src": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBheWU3RGNUM2pCNE5ZZTVGTFdVOXBsYjRkdDFOWUVxaVdjREpvRzBYN3diRXRIeEl3b1FIZU1aYTBPdWtwX2NhRXVoRTBMbjkwWm41MjNoc3ozbnNuRWNKQV9qLTluWjRNTUdUaTJON0hDWVkxZ3c?oc=5"
+      "text": "Trump’s surprise copper tariffs send mining stocks soaring",
+      "src": "Invezz",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmc4QVhKTEtlMjVxak4zWk0yblFuUEdwYl9QbXpoUEs3Mk1BdjBhdXp5eTB4aTA4NDYxR1htN2xoUkI1RUFsQjVnUF9LMklVQktTY3hOdDVpNWFSOUN1dGFIRlJwemUxTGtQajN6YjFZS1EtT3ZhWVNmakR3dEJZdGM2dHRmTHB1RU1YSjVHQW1ucm4wazc4bw?oc=5"
     },
     {
       "date": "2026-12-31",
-      "text": "Trump Copper Tariffs Lock In the 2026 Arbitrage Trade That Kept Prices Elevated",
-      "src": "Disruption Banking",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSkpENDVNdmF5WnFsSWM4RjFEMnFLUVp1RUpQeDhZWUtmcDlraExPWUYwWjlTdGZFQmZ6Z3BRTFZtVS1wTnZPWlcwbENNR0lmSVllODd0NWY0c2k1c20yOFh5ZEh4dnRBeXpUeGlIa254elJGb0JlSzU2VUdzVmlnMEV2bmd3QjNJR3dONkRZYW1VWW9fSmpSM0NUU2ZKZ29qQWxuUEJqWG1rQ2F0SnJ4cU5zTV9QSXgwanhBMTVYTDJJblE?oc=5"
-    },
-    {
-      "date": "2026-12-29",
-      "text": "SunSirs: China Copper Caught Between Macro Pressure and Industrial Backstop: Inventory Misalignment and U.S. Tariff Uncertainty Dominate Market Outlook",
-      "src": "Sunsirs",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRQnZCbUsxX05JLWoxOGdfbDRxQ3NfcVNtNDZ5U0RLZHVwZkZoZzBzZTNIWUVveTJvVjJKNnBpNDkxNjcyR0VFb3VfMWszSUFsRFNTZF80LXlnTVItZGc?oc=5"
-    },
-    {
-      "date": "2026-12-31",
-      "text": "Polycab shares jump 10% as Trump's tariff move sends copper price soaring",
-      "src": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcURicE1MNUlBeXVtMW80Z0lma1hzeGFKMFhvMklTYjZnTXZBcVA1QmZhVWc1YWV3VFJOZGVnUHRkS3NxUXR0YnFUUXFELTFoVkk3S3N5SkVOeW9WVXkya0xLUW5JcW1RSkZkNlNkb2x2VHo5ZzhkWkgxbEptaHZ2WXdzYmo4bnhXSmV0RU82b042VE02R3hWUEc2Y1B6dVVydW5NTC0tbEpLTDR4ZWs1MFFVSTVQamNVY2dkeVVHUndGeDNwWU1ESlpFVVFZWlhqeEczX05iSVdBVzVxTlHSAeMBQVVfeXFMTUlXdUVjRUtaelpYRGwyd0FWWHFDaVZyZTdiMUlISFhsLURRV2V5Wnh6RGJrNzBfT2pxODlCR1Zjd3R6RUQ5YS0tdENqdUpPRm9rQTAtSm95R0p2X1B6U3pyWEpMVnhxN18zSkFjWEt4Z1BxNU1qclduZW5LX3lCcnhoZ3BkMkh0eFlLYUZ5Qm8tMGdPY0N2Z2VFTUtGV2hHUXZVZVY3VUZHVTJiSzg1NVBmaDktRnBGS0pIQzViSXZ1Ry1NVllrWFE3cW1wWHcteG1xQUZWclQ0T1FTSUZQYWFDcHM?oc=5"
+      "text": "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",
+      "src": "CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnd0Vm9Mc3FiQ2VyRTBzTGpXTkJsLUhRTFdXMUdfQXo1bTdRemQxRzMzZndEVFp5aEs3b3QybmZHbUNGY1lVakxvTktKTmxZcmJOV1k1YXczNUpVQmdybXVydFdyQi1INGdMbUhIQjhOa2R6Z2xJQmpEQVRSbXRzNXVGMlhhN0N5cENnZXVMSDBjSko4M1VDR1hiUkVOclhJb3BR?oc=5"
     }
   ],
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-31"
+  "ai_date": "2027-01-01"
 }

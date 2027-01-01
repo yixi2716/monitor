@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-31",
-  "fetched_at": "2027-01-01 01:36",
-  "gold": 3593.7,
-  "gold_chg": 1.7,
-  "ma20": 3685.48,
-  "ma50": 3790.37,
+  "date": "2027-01-01",
+  "fetched_at": "2027-01-02 01:49",
+  "gold": 3596.7,
+  "gold_chg": 0.0,
+  "ma20": 3676.92,
+  "ma50": 3781.15,
   "above_ma20": false,
   "above_ma50": false,
-  "dxy": 107.39,
-  "dxy_chg": 0.36,
-  "vix": 18.75,
-  "vix_chg": 11.47,
+  "dxy": 107.44,
+  "dxy_chg": 0.0,
+  "vix": 17.69,
+  "vix_chg": 0.0,
   "tip": 103.46,
-  "tnx": 5.19,
-  "corr_gold_dxy": -0.59,
-  "corr_gold_tip": -0.31,
-  "corr_gold_vix": -0.12,
-  "basis": 32.11,
-  "vol20": 22.2,
-  "gold_silver_ratio": 84.02,
-  "usdcny": 6.6536,
+  "tnx": 5.2,
+  "corr_gold_dxy": -0.66,
+  "corr_gold_tip": -0.29,
+  "corr_gold_vix": -0.19,
+  "basis": 32.79,
+  "vol20": 20.1,
+  "gold_silver_ratio": 84.74,
+  "usdcny": 6.6543,
   "shfe_au": 769.8,
   "shfe_au_date": "2026-12-31",
   "cftc_gold_net": null,
@@ -28,8 +28,8 @@
   "mode_name": "M · 混合驱动",
   "confidence": "低",
   "evidence": [
-    "黄金与 TIP 相关性 -0.31，与 DXY 相关性 -0.59",
-    "VIX 18.8，与 VIX 相关性 -0.12",
+    "黄金与 TIP 相关性 -0.29，与 DXY 相关性 -0.66",
+    "VIX 17.7，与 VIX 相关性 -0.19",
     "多因子混合驱动，无单一主导逻辑"
   ],
   "signals": [
@@ -40,36 +40,28 @@
     },
     {
       "name": "利率信号",
-      "text": "TIP 5日 -0.74%，实际利率平稳",
+      "text": "TIP 5日 -0.63%，实际利率平稳",
       "dir": "neutral"
     },
     {
       "name": "避险信号",
-      "text": "VIX 18.8，中性",
+      "text": "VIX 17.7，中性",
       "dir": "neutral"
     },
     {
       "name": "情绪信号",
-      "text": "VIX 5日 +20%，情绪平稳",
+      "text": "VIX 5日 +19%，情绪平稳",
       "dir": "neutral"
     },
     {
       "name": "实物信号",
-      "text": "GLD 5日 -1.22% 弱于期货 -0.69%，期货投机偏热",
-      "dir": "bear"
+      "text": "GLD 与期货同步（5日 -1.67% vs -1.37%）",
+      "dir": "neutral"
     }
   ],
-  "score": -2,
-  "score_summary": "-2（偏空）",
+  "score": -1,
+  "score_summary": "-1（中性）",
   "recent10": [
-    {
-      "date": "2026-12-17",
-      "gold": 3734.6,
-      "gold_chg": 2.63,
-      "dxy": 106.05,
-      "vix": 20.38,
-      "tip": 104.55
-    },
     {
       "date": "2026-12-18",
       "gold": 3677.9,
@@ -136,10 +128,18 @@
     },
     {
       "date": "2026-12-31",
-      "gold": 3593.7,
-      "gold_chg": 1.7,
-      "dxy": 107.39,
-      "vix": 18.75,
+      "gold": 3596.7,
+      "gold_chg": 1.79,
+      "dxy": 107.44,
+      "vix": 17.69,
+      "tip": 103.46
+    },
+    {
+      "date": "2027-01-01",
+      "gold": 3596.7,
+      "gold_chg": 0.0,
+      "dxy": 107.44,
+      "vix": 17.69,
       "tip": 103.46
     }
   ],
@@ -148,7 +148,7 @@
     "last_change": "2026-09-16 加息 25bp",
     "next_label": "10/27–28 议息会议",
     "next_date": "2026-10-28",
-    "days_to_next": -64,
+    "days_to_next": -65,
     "upcoming": [
       {
         "date": "2026-10-28",
@@ -161,10 +161,10 @@
         "dot_plot": true
       }
     ],
-    "zq_price": 95.64,
-    "zq_implied_rate": 4.36,
-    "market_bp_vs_current": 36.0,
-    "market_expectation": "市场预期加息 36bp",
+    "zq_price": 95.93,
+    "zq_implied_rate": 4.07,
+    "market_bp_vs_current": 7.0,
+    "market_expectation": "市场预期下次会议维持不变",
     "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   },
   "geopolitics": {
@@ -175,48 +175,48 @@
     "updated": "2026-09-28",
     "events": [
       {
+        "date": "2027-01-01",
+        "text": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGRoUGhGV1JjTzY5RDBJNmM5b1VzbXVmamNOY0lSNmVyaWdEeUdwS290LXFtLVd2OHJIaWVRcW1jMXN2bENYUlZqUENKeGxpMW5ZUVNDVFBQYUowR08wejFaUHRMbnVvNkdKWHZBYXl3c2tSUmFGbndGLTc3U1NnaGs3TFZkQjZZcExsRGlYbFMxMFQ4WGoweXpFaTYxUmlueVctdzR0b2pBQ3pvbnZPcXI3QTZZczdRbEtjWEhZM3pqY3d5X2psaXJ5RzA0U01S?oc=5",
+        "src": "The Washington Post"
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Iran says it will continue nuclear activities 'stronger than before'",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+        "src": "Reuters"
+      },
+      {
         "date": "2026-12-27",
         "text": "The 2026 nuclear year in review: A world without guardrails",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSWtnYVBYNWhGbi1MRDc2TEl5WXpiTHhUVVgtMjg4VVdYNUhxRlFLQ21wZmp5YTl4eVRyMHZ3bVpoRF9ZTjJGVHhtMGhCMjhmSmpJbnVId2dlY0R1b2k0WmFHdnJ4TjNjUUlVMmg0UTJBNGg0YW44XzIySTZ5MGpKVnJ2czhISUIxM3hUZFVrT3lfS19DUnc?oc=5",
         "src": "Bulletin of the Atomic Scientists"
       },
       {
+        "date": "2026-12-31",
+        "text": "Renewed strikes would not destroy Iran’s nuclear or missile programs, US senator says",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3NjZES2NqUkdKQXFWUU1kei1aZXA1TVZKMElwek5BMUpIZFpyaWFuczdrMlNmVkJESGFraUNVeGEtZ0tvVTl0aC1PUFZ1N09zZUE?oc=5",
+        "src": "Iran International"
+      },
+      {
         "date": "2026-12-28",
-        "text": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-        "src": "Reuters"
-      },
-      {
-        "date": "2026-12-27",
-        "text": "Iran says it will continue nuclear activities 'stronger than before'",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGt3YzdtSDk3WkZMTW1yZkt2dndNd1NfNkJHWS1wN2ZQR1Z0SVluSS1hdlZ2MzF6a3Rud05TeGZKYWNOOFM0bG5rWWg2c2gwVGllRHpqdGFBUGlnaXB3ODVVd0J5TEFJV0xKZVd5XzNSZm92NUhLSjR6M2xpdE1TeXlvMmRZS3lYM2ZDOElDVFdHcVg1NC1jMGtINTBZQ0xkQkxrWTA5bUktQ29DdXIwWQ?oc=5",
-        "src": "Arab News"
-      },
-      {
-        "date": "2026-12-27",
-        "text": "Trump Responds as Iran Claims Nuclear Program ‘Stronger Than Before’",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRVJJMGc2d25HRDFPZ3YyN0lmcl91cnc5ZEpMV0FNcTNDU2x4ZTFrM0d1TDgwVVBTcGdsWkpia0xIbHQwcl9ocHdGQjR4ZklUZzBiVGowSmtadHV0eEUwU3MxTDJidDRuVXFSN0JQUEFpamxVVmtyNEVrTktSUDVxcFF0ZHNjMElubmV3ek9ZWHlFcndKUzdVTG9UbDI0dC1SU2c?oc=5",
-        "src": "Newsweek"
-      },
-      {
-        "date": "2026-12-26",
-        "text": "Opinion | The U.S. and Iran Are at a Stalemate. Here’s a Solution.",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFp2YVVLMjdEM1hVZ0ttZ2hTZm1ZMjF1TEZUUzNLSHYtUE1lZ1ByTTBUSHZNeHRleVV4c2VWSjdxazBQdXR6SUhscG54UEM4RlhITW9zODB1SUVqcU9fYjhFem9ia0doWk1yRUpGQ1BGWkVLLTN0MEtRRTI5ZkVQS1l6VkFHdFRs?oc=5",
+        "text": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNWVEemlESUhLcmJXLVBPQUVyMXdaVW1XeHRNek1tTDRtQlM3WVhGal9vVk1td1MweTVQZWhUSlVkODlxbFczdWRiRVNjQ1VNRXhfemR6c0cyMFNoaGcwR1N5Q2lFM3NOemZXZ2FZaUlCTTdwLWdhTTVQMkQyaTJaemJBaw?oc=5",
         "src": "The New York Times"
       },
       {
-        "date": "2026-12-31",
-        "text": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWUlaa3Fuem9tYmFjVGpPdjdMeHpoSWwxbGV2NVYzOHJvS0FCV0xsdHF1Y0hhRjV6WnhaelZNV05LaWpMcjN4VGJtUE5fTWllV3VROXlXVERZcmpXdTY3TXFzQ1N5cDl3TDNyUEhtZk9pZEpfZEN4bFVzVF9VQktZSVF3c28?oc=5",
-        "src": "The Guardian"
+        "date": "2026-12-25",
+        "text": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR19MSzBPNHoxQ3ROZ0NuWUdyQ0h5RVF3dlY2d3lna2xITGFuU1A0WlFZSVlrdDUzdHFhSTlzYUs4VlRZUVY0eDVkTW9HT0JmcUd5YkJlMmMyMVFWRmU2bjFYd25yb04wSUQyV1FhVUVjQ0M5SDhpeWVBOFFLZWNfYkRNWXgySi1iQmpLaHhGX2tQczdpUmQ1SE4wdVJlTVNKWktFOGZqR2pxeGvSAbABQVVfeXFMT2d4QXhHY1NQRl8zMWZYUjQ3MGZndkNzTVFVYTVvMkt6MHhjd2l4R1lTX0RYMHVoNjBERkd3Zm51MXlsd2V2bGFJUmtRYktFNDVHM2hlaFR5QWRQMTR3Z3hqNnlJcE4xblRHeHlNN3FsOHJvYkQyRGFWdEFWdnZodmkwc3UwOEpacERuV19SckpaWGtjMWRrWEViNmdpelBiUWV2UExhWVZLcExtNEVkWmU?oc=5",
+        "src": "Al Jazeera"
       }
     ],
     "gold_impact": "双重作用：局势升级→避险买盘利多黄金；但同时油价飙升→通胀预期→美联储更难降息→利空黄金。当前谈判窗口期，油价波动会直接传导到金价。",
-    "wti_price": 80.94,
-    "wti_chg": 6.0,
+    "wti_price": 80.87,
+    "wti_chg": 0.0,
     "news_auto": true
   },
   "ai_analysis": "",
   "ai_error": "未自动生成，点击按钮手动生成",
-  "ai_date": "2026-12-31"
+  "ai_date": "2027-01-01"
 }

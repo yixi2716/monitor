@@ -8,8 +8,8 @@
   "newenergy_etf_chg": 1.91,
   "storage_etf": 1.281,
   "storage_etf_chg": 2.4,
-  "tnx": 5.19,
-  "usdcny": 6.6536,
+  "tnx": 5.2,
+  "usdcny": 6.7052,
   "excess": 0.95,
   "dd_from_high": 0.4844,
   "pb_ratio": 0.1667,
@@ -46,24 +46,34 @@
   },
   "news": [
     {
-      "date": "2026-12-31",
-      "text": "绿能集团所属昆明长水机场分布式光伏项目顺利通过档案专项验收 - 国际太阳能光伏网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uTS10RDJSWUlMaE9TMTQxTHdxa2Zhd29EbjlaUTFYbnlRejVLdWhkalFjSV9SZ2ZlLUd5bEhMSVVWNmlyck9kUU5DdTFzbFNsb1c1X1EwNnNwZUFn?oc=5"
+      "date": "2027-01-01",
+      "text": "世界最大N型组件盐渔光储一体化项目并网发电 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzMW5xaHNBTlM5QXNDR1JmVnJSZC1FNzJra1JRX0kwbzZBaHowakpvNkF6WFhxUXg1NmhqNkRfRlZZUWdLcWVVdDhmRDh4MGpDVVlUUUxpYzBjOFhEYndlTzl6S1I2RXJUMjRZeWRheGM?oc=5"
+    },
+    {
+      "date": "2027-01-01",
+      "text": "绿电赋能！杭州生物科技谷三个光伏项目完工 - 国际太阳能光伏网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xVnhpakdncng5d210dkU4Z3dFd1c2UWUwNHFGcUJuZVdLaDgzTkNQYXJMalFJRFNxUVlKZkpUQkxjYmhZTXZVTEd2RGNDaWhtN25STGtCaUdMcXpi?oc=5"
+    },
+    {
+      "date": "2027-01-01",
+      "text": "正泰安能2027年拟出售15GW户用光伏电站资产 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWVJ4ODNkWkhDUWpHNnBqcjZTN1hJbHNmYlVDWGNJa3BTLWQtSmpoZGcxaVJpNElwOEZqa2FUVmgzWlhMN2haREJPaExnSmNBR1ZxbUdzTk5ELVM0MDA0aGtFZ0Y3MGwtdU5CRXdsT3FETUJPUUQ2S0tVT3RGcUtibVlSUXgwOW5Z?oc=5"
     },
     {
       "date": "2026-12-31",
-      "text": "年末再添新绿福建高速四座分布式光伏项目相继并网投营- 社会 - 东南网",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HMGhOREpSNFFtSXZpV1NfODJPVjFEZVMyNzNEOEQxNHJKcWFvUzhHSXpORFByMUhOOW9UTUMtN2VfdTM5bHpIN2R1clJxcW00MThFZjhHN0VnQTJwTnhQZHpFcUV0Zw?oc=5"
+      "text": "【一线调研】光伏三项强制性国标落地在即 能效门槛重塑行业竞争逻辑 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05bTFxZ0lHMzdlWDZ3akM4a3h6THJLSFlyNWVKQ18xNXNac0NxeWtBZ0hkUW5hVlFvN3ozbnJlbktJYmdXSjFmVGVxOUJ2MllDUE00cWFpTEU5WWx6bG9VX1RVSUJ2Zw?oc=5"
     },
     {
       "date": "2026-12-30",
-      "text": "深瞳丨装机超煤电，光伏产业迎来转型拐点 - 中国科技网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUQjVFbURMRkg1ZktlVzJwTGVHSm14WDRuYXRtUllIY0lmRE9wakdMMFZuOHhjN2FaOXdfbUExbUh0RGd0bkdjOEpOQjZrNk5heGxudzk1Vzh2SURGc2xoWnJRVWxFTHdHbFFnLXd1c2Y?oc=5"
+      "text": "四川分布式光伏装机突破1000万千瓦 - 四川日报",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yVVZCYVFOQXdvTzNmTm5DTnhSQjBVRi1GX3FsOV9rd0g1VHpkdHlpdTI4ZFpTbDRsZVdGM0w4bW9say1mWklYYUFjZGpXWGpHYUFUbEs1S1hMa29MbGVHU0Q5SFY3R1FsVkE?oc=5"
     },
     {
-      "date": "2026-12-31",
-      "text": "157亿元加码12英寸硅片，投资天弘创业板基金捕捉机会_基金动态 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pX1hOckVzOURNYmJzVFdhWWRQSTd4WW1kYVB5X1NyakZTU1pKUFBDcDZFby1venI4QWYxVXRMaVF6b0VEaHBQTGlLNmlJZlJfTG5SSm5TTTBsNloyQ3ZpQQ?oc=5"
+      "date": "2027-01-01",
+      "text": "3.9亿募资只花四成四 金辰把1.6亿从PVD搬进半导体 - 同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43WEl0Y0I3SHZSakpOR1F6cVh1NDJFVTF5SUQzWDIxdjFKYno5cUJ5VFRXWFM0R3doSzVzc2RmSkxVQlV1aVBVT1l6c0hMYk9kRExtbldWaFRYWHdpNVl1NQ?oc=5"
     },
     {
       "date": "2026-12-31",
@@ -72,18 +82,8 @@
     },
     {
       "date": "2026-12-31",
-      "text": "硅业分会：硅片暂稳、M10电池片周跌1.92% - 观点网",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BS3JObXhlRGVRSGdwWGx0TWVyVjIyc3dBcF9zeVdDa2hiTFNoNjRtT0pZQktYdGNEeC1nUW5wLVAzblhNVV9PY0tqbHBxcjNBZkJsWUdINzFOTUhTdl9ZS2VB?oc=5"
-    },
-    {
-      "date": "2026-12-30",
-      "text": "山西太原杏花岭光伏项目（一期200兆瓦）并网发电 - 中国电力建设集团",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMVR3SXNWZ3hTRG1zVVM2MkNGOUl6NlVIdDh0T0ZwbHN5RWF5NDV4b3lRVWt3czV4cTdvc3lqMmdhWENMN21PSWItZ0hBWVRvNmpxeUhseXNqbFNuSDZUVlczcGVFMDM5SzZHdi1GVnZta0RDa3BNWHNGOXotdVV2cF9WWFR3ZnpsMmN2UEpscw?oc=5"
-    },
-    {
-      "date": "2026-12-31",
-      "text": "甘肃公交建集团首个运营高速公路隧道“光伏+储能”示范项目成功并网年减碳1400吨节约成本130万元 - 每日甘肃网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOR1QzQjByMU5OeHhOYUJmcXZMcndnWXpEVDRvdXVsd05Ic3puTWlqRVBUVGZkNW1qRE1ESFNEcmN6QURERGpkS2VTejZEU0tVTGJHd0FQYW5YdHlYNVNETHlBaUJ2M1hrU3ZsMWNCNko5djQ?oc=5"
+      "text": "157亿元加码12英寸硅片，投资天弘创业板基金捕捉机会_基金动态 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pX1hOckVzOURNYmJzVFdhWWRQSTd4WW1kYVB5X1NyakZTU1pKUFBDcDZFby1venI4QWYxVXRMaVF6b0VEaHBQTGlLNmlJZlJfTG5SSm5TTTBsNloyQ3ZpQQ?oc=5"
     }
   ],
   "ai_analysis": "",

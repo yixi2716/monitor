@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "hs300": 3985.8,
   "hs300_chg": 0.89,
-  "med_etf": 0.385,
+  "med_etf": 0.392,
   "med_etf_chg": 1.82,
-  "inn_etf": 0.767,
+  "inn_etf": 0.784,
   "inn_etf_chg": 2.22,
-  "cxo_etf": 0.334,
+  "cxo_etf": 0.342,
   "cxo_etf_chg": 2.4,
   "tcm_etf": 0.902,
   "tcm_etf_chg": 0.0,
-  "meddev_etf": 0.422,
+  "meddev_etf": 0.431,
   "meddev_etf_chg": 2.13,
-  "vaccine_etf": 1.779,
+  "vaccine_etf": 1.813,
   "vaccine_etf_chg": 1.91,
-  "hsi_health": 22723.81,
+  "hsi_health": 22773.48,
   "hsi_health_chg": 0.0,
-  "hs_inn_etf": 1.227,
+  "hs_inn_etf": 1.259,
   "hs_inn_etf_chg": 2.61,
-  "tnx": 5.19,
-  "usdcny": 6.6536,
-  "excess": 0.93,
+  "tnx": 5.2,
+  "usdcny": 6.7052,
+  "excess": 0.0,
   "north_money": 156202.84,
   "north_date": "20261231",
   "news": [
     {
-      "date": "2026-12-31",
-      "text": "集采持续释放红利：慢病用药减负，创新药加速落地 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSlNFcWNnaDBpNWEzdlpYUDg2dVV2SVZtc0xTNG9XZFN5YmY2OXlZQVVIOVY2QzdkZ0kteW0yTVh1YjNJZzREN2R3NUUxc0FsYU9Ta1FOSXgybmhIYjdEbHF3eEdhdGdYa0c3VTU0WTlwQjg3OXU0OTU1WXJxdEVWd05LTnlGakxfSTFUeQ?oc=5"
+      "date": "2027-01-01",
+      "text": "北京市已建成148个中医药健康体验馆 实现16区全覆盖 - 北京市人民政府门户网站",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TTXYtTkMzNEVlQVJ6NERPYnlhdU1BX1ROTnY1WndRMjlqbHZ4b2R1dFU4czE3VFRMcUYzUHd0WkZCWXhSZjhRNlI4MGxlbUw1UmRGRzAwU1lmSV9uZjctMEhLdHduRTVndGlQWU5UNWdxQ0I5bHo1U3IxbFJaMDA?oc=5"
     },
     {
-      "date": "2026-12-31",
-      "text": "​关于公布云南省中医药传统知识申报流程的公告 - 云南省卫生健康委员会",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yUVB0Uzg3TEtuX1BmQkNFWFNhM014T1pkdDBBV3F3dld6cjl1V2NuMTZfR0tDa3M4OGNNOHFwdHUwS0JsRW9nNDJNcF83TDNJY1Z4YW15cENTSFhuZjBiOGNraldBWG5CV0V1Vg?oc=5"
+      "date": "2027-01-01",
+      "text": "同写意×君合律所战略合作启幕，生态共建护航中国新药出海 - 君合",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBhWktDSlRocDQtc2hTaGlOYjJLRGh6QnZhQ3YyOUZUVmpFUmp6VWJmc01qdXowd01RbDRPSEM1aUdpbzRN?oc=5"
     },
     {
-      "date": "2026-12-31",
-      "text": "京东健康优化部分原研药创新药线上零售价格，部分品种降幅达20%至60% - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VTXJJRWdvSk85eXpJMm41NklFOEJoRy1VRjFMd0Y2RXNoM1VyOVFNWlFZSTR5dGhEU0xxVmthQS1xTmlCbVk5eFZIbHpLdGRhdnBLUHZTLXljWGh2aFhNeQ?oc=5"
+      "date": "2027-01-01",
+      "text": "创新药新政落地：首发价格稳定期与医保商保支付衔接机制同步推进 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44MGdINUhObkM5SmlkWl9LeVVzYnhNNjc0M2wtOW1kcklxeWZzbmhEbFFzUm1fdUliX1F0bG1ZOGRZMkltSWM3SlMwNnpFTHkwWTRvUw?oc=5"
     },
     {
-      "date": "2026-12-31",
-      "text": "麦科医药-B(02335)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1GRTVkdUhYU1pzUnBKaDJzdWgwMmNaY254VUtpeGxnUVNfbENTUGhycG15WTZzLTgwS1FzekJhRkJSdlJH?oc=5"
+      "date": "2027-01-01",
+      "text": "全国赛场同台竞技 江西中医药队伍三战三捷 - 凤凰网江西",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSeFpUM19XcHpKbFVVREpTVWFuVnJKdmFUQk13Mk9hUkVWWkZhbGJibk9CQnAxWWpVYUlpaEtjNllhZWM4N2tBVUdB?oc=5"
     },
     {
-      "date": "2026-12-31",
-      "text": "中医药出海联盟在厦门启动 多方共探中医药国际化新路径 - 东南网",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52UkRvV0xiUDNYQ0RfbkFDS2V6c0VWZWNZTGo1ZTVYdWpydlY2WFlSS3k3ZmpyclRDN05TVG12dFV2VnlyOTVKQkJ1UXRPR3NSNUV2OXNmWHVkYlBLeTM4Qg?oc=5"
+      "date": "2027-01-01",
+      "text": "中国医药：拟出售三家医药商业流通资产 推动“创新驱动”战略转变 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yMTRRekRHakRJS19aLTlnbkZfUks0NzBBRkt4M1N2VjNCVmJQbUxjQ0FGQWExS1ZscnEydndQcHNSTFVZb1dqSnZkMzRZZ19pMG9ETVRLWm5IS1h3NGdrcg?oc=5"
     },
     {
-      "date": "2026-12-31",
-      "text": "奋进中的南京生物医药谷 - 新华网江苏频道",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nQ1JBbEZJU1dOajVxYzZPUV82RFFpRzFHekFwNzJjcGVsZ09aMGxURXA0MDFOSkptTXR4ZndxeTJQUXdCZ09VSElkaE5zbnMwNUxZRy1JaE1BcHZXbHFxT0FqaEhXV0w2QmRvSFJYNTVWbGxO?oc=5"
+      "date": "2026-12-30",
+      "text": "8个单抗品种集采开标 将惠及更多肿瘤患者 - 求是",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xT2FWRUlQQWp6Q2xaUVJFOE1aSkxydmdfNzFDVC0xUVNXTjZXYmppdWpJS1F4cFhZY2lQNnZ0SEdSWU9jOXE3NkVUOFBadmpWd09HdEh1d3hFMVJsWnFKQVJkY0p5RFlsTGlidzRyTkIwZzZsSW11dC1zdFE?oc=5"
     },
     {
-      "date": "2026-12-31",
-      "text": "药监局向业界宣传《广告法》 完善监管制度共促产业发展– 澳门特别行政区政府入口网站 - 澳門特別行政區政府入口網站",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ydTFKVUpKaE1NRThFU3RTVE5rYnNUMU5RYndrdXF3OWdKVEJMbl85RTJhaTI4WFkwdkF3NlhROTY0clhwUDdoUWVjNGpaY1ZM?oc=5"
+      "date": "2027-01-01",
+      "text": "创新药新篇章，从对外授权到商业化兑现 - ByDrug",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXZPMHRZZVV0U285d2JHS2lEX1JfclE2WlRtMWg3aGowZ2FGcVFqQVNLSm00UllIVGczdWxGRmtINkRaNkVOVV8tQ212UF9WUGRmekpvZjdRYXFSWTQzZHQwNTVxQmFxUnZSNUZDSWZ2V29EM1NHclNHQzQ1ME43Xw?oc=5"
     },
     {
-      "date": "2026-12-31",
-      "text": "2026年12月中国采购经理指数运行情况 - 国家统计局",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UOUc1azU5eXFOV1VHakxiSk1nTEFTc2U1dGQxWVBISFg1YWJwZEt3alVfZFJKTzhwWVozajlxMC1WNUpzZG05NllkWHdibV9Ob2N5dVFQR2JPa05tTEg4SFhJdkZPdUJRT0lKYWR4SQ?oc=5"
+      "date": "2027-01-01",
+      "text": "不再是“奢侈品”！这款炎症性肠病创新药今起正式进医保 - 上观",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hVVlhMG5iZlhvQ29ZNXVZZkEtdnVUekJiNTYzcDUxVGltT2piclB4RjIzSHNKTkNqbV9DeEdOZ2ZTY1NpcmZVZXNIVmNXLXVSQVc0SlB1cUxfZw?oc=5"
     }
   ],
   "ai_analysis": "",
